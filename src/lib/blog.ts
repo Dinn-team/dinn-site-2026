@@ -7,6 +7,7 @@ import { ptBR } from '@/i18n/locales/pt';
 import { enUS } from '@/i18n/locales/en';
 import { es419 } from '@/i18n/locales/es';
 import { cleanPostBody, cleanPostText } from '@/lib/blog-clean';
+import { inlineSvgFigures } from '@/lib/blog-figures';
 import { articlePath, blogPath, categoryKey, DATE_LOCALE, LANGS, type Lang } from '@/i18n/routes';
 import type { PresentationData } from '@/lib/presentations';
 
@@ -72,8 +73,9 @@ export function getPosts(lang: Lang) {
   return fetchPosts(postsByLanguageQuery, lang);
 }
 
-export function getArticles(lang: Lang) {
-  return fetchPosts(articlesByLanguageQuery, lang);
+/** Artigos com corpo. As figuras SVG do corpo já vêm prontas para entrar no HTML. */
+export async function getArticles(lang: Lang) {
+  return inlineSvgFigures(await fetchPosts(articlesByLanguageQuery, lang));
 }
 
 /** Versões da página (inclui a própria) para o hreflang e o seletor. */

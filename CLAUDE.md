@@ -22,6 +22,7 @@ Antes de criar ou mudar qualquer gráfico, leia `rules/DESIGN_SYSTEM_V2.md`, se�
 
 - Séries em `--chart-1` a `--chart-5`, sempre na mesma ordem. Cor e traço identificam o produto. A média da carteira é pontilhada e fica sempre visível.
 - Só a série em foco recebe preenchimento. Tooltip branco no tema claro. Filtro e botão ativo em roxo com texto branco.
+- Figura parada (diagrama ou gráfico de artigo, e-mail, PDF e card) segue a seção 11.12 e nasce de um dos oito modelos de `rules/figuras/`. Contínuo é o foco ou o confirmado, tracejado é o segundo ou o não confirmado, pontilhado é a média. Cor de status só em tela do produto.
 
 ## Atualização de páginas (padrão de 03/11/2026)
 

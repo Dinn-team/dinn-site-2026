@@ -355,7 +355,62 @@ Regra para todo gráfico de séries. A biblioteca já aplica tudo isto nos dois 
 - Os gráficos de `/clientes` migram um por vez para este padrão (lista de estado na seção 9).
 - **Estado do porte (05/11/2026).** `src/components/site/ChartKit.tsx` (SVG puro, sem Recharts) implementa linha, barras em pílula, rosca e mini linha, com estilos em `src/styles/site-charts.css` e tokens em `src/styles/charts-tokens.css`. Ligados em `/clientes` e nas páginas de cliente (`CaseViz.tsx`) e no ranking de laboratórios (`LabsRanking.tsx`). Faltam os demais gráficos do site e o porte para `ChartContainer` do shadcn.
 - Em outro projeto: copie `rules/charts-tokens.css`, mantenha os nomes dos tokens e siga as seções 11.1 a 11.10.
-- **Divergência com o app.** O roxo oficial é `#7008E7` (26/11/2026) e vale para `--chart-1` no site e no app. O Design System da plataforma (`dinn-os/products/dinn-platform/design-system.md`, seção 2.6) usa `--chart-2` a `--chart-5` do shadcn. O site usa a paleta desta seção. Decidir se o app adota essas quatro cores é uma pendência aberta.
+- **App e site com a mesma paleta (17/11/2026).** O Portal adotou `--chart-1` a `--chart-5` desta seção (`dinn-os/products/dinn-platform/design-system.md`, seção 2.6). A pendência de 05/11/2026 está fechada. Só no Portal: até 10 séries e tooltip em cartão cinza.
+
+### 11.12 Figuras paradas (30/11/2026)
+
+Figura parada é toda figura sem interação: diagrama e gráfico de artigo, de e-mail, de PDF e de card. As seções 11.1 a 11.10 descrevem o gráfico interativo do site. Esta seção é a regra da figura parada, no site e nos outros projetos da Dinn. Os oito modelos aprovados estão em `rules/figuras/` (SVG de 1200 px de largura, abra no navegador). Aprovação do Renan em 30/11/2026, com revisão de direção de arte pelo contrato do Alex.
+
+**Regras**
+1. **Toda figura nasce de um modelo aprovado.** Escolha entre M1 e M8. Não invente formato. Formato novo entra aqui antes de entrar em uma peça.
+2. **Fundo branco.** Sem bloco preto ou roxo liso atrás da figura. Destaque só com degradê de `public/gradients/web/` (nunca os `*-unsplash.avif`), com camada preta de 35% sob texto branco.
+3. **Um roxo só, `#7008E7`.** Séries na ordem fixa: roxo, lilás, preto, lime, laranja. Tom intermediário só por transparência do roxo ou pelos tokens `--chart-deep`, `--chart-soft` e `--chart-track`.
+4. **Traço de 2,5 px com ponta redonda.** Fio de separação de 1 px em `#E6E3EF`. Barra, selo e faixa em pílula. Sem borda de 2 px.
+5. **A cor nunca vai sozinha.** Traço, forma do marcador ou rótulo acompanham a cor.
+6. **Texto preto ou cinza.** Título em Roboto 400 com espaçamento negativo. Texto em Inter 400, 500 ou 600. Texto de apoio e de eixo em `#5C5A6E`. Nunca texto na cor da série. Texto branco só sobre roxo ou sobre degradê escuro.
+7. **Número só com rodapé.** A última linha da figura traz período, base de comparação, fonte e se o dado é observado ou estimado. Sem dado com fonte, use um diagrama de conceito (M1 a M5), sem número.
+8. **Valor do padrão anterior reprova a peça.** Cor, fonte, logo e espessura fora desta seção barram a figura no teste automático do gerador.
+9. **O Alex revisa toda figura antes da publicação.** Cada regra desta lista é um caso de avaliação no contrato dele (`dinn-os/agents/alex-diretor-de-arte.md`).
+
+**Sentido do traço (um só, em gráfico e em diagrama)**
+- Contínuo: a série em foco ou o dado confirmado.
+- Tracejado: a segunda série ou o dado não confirmado (estimado).
+- Pontilhado: a média.
+- Em linha fina, o lilás usa `--chart-2-line` (`#A97FF0`) e o laranja usa `--chart-5-line` (`#EE5A2F`).
+
+**Cor de status**
+- Vermelho, âmbar, amarelo e verde são cores de status do produto. Elas aparecem só em tela do produto (`ProductScreen` e prints).
+- Em figura de conteúdo, o nível usa a paleta da marca: laranja para o mais crítico, depois lilás, `--chart-soft` e `--chart-track`. O rótulo do nível vai escrito em preto.
+- Comparação de antes e depois: marca em laranja de linha para o lado de hoje e marca em roxo para o lado com a Dinn. Sem vermelho e verde.
+
+**Modelos**
+| Modelo | Arquivo | Quando usar | Limites |
+|---|---|---|---|
+| M1 Convergência | `m1-convergencia.svg` | Várias fontes entram na Dinn e saem como decisão | Até 3 entradas e 3 saídas. Entrada em lilás de linha com marcador vazado. Saída em roxo com marcador cheio. Centro em esfera (seção 11.9) com o logo v2 em PNG, sem recolorir. Legenda obrigatória |
+| M2 Antes e depois | `m2-antes-depois.svg` | Comparar a rotina de hoje com a rotina com a Dinn | 3 itens por lado. O lado de hoje não tem cartão. O lado novo fica sobre `#F6F4FB` |
+| M3 Passos | `m3-passos.svg` | Uma sequência no tempo | 3 a 5 passos. Trilha e anéis em lilás de linha. Só o último passo em roxo cheio. Colunas separadas por fio |
+| M4 Camadas | `m4-camadas.svg` | Camadas que se somam até a decisão | 3 a 4 faixas em pílula, de `--chart-track` ao roxo. Só a última faixa em roxo cheio, com texto branco |
+| M5 Prioridades | `m5-prioridades.svg` | Lista ordenada do que tratar primeiro | 3 a 5 linhas separadas por fio. Número da ordem em preto. Selo de nível na paleta da marca |
+| M6 Indicador | `m6-indicador.svg` | Um número com variação | Cartão padrão (branco, fio de 1 px, canto de 28 px) ou cartão em destaque sobre `web/roxo-noite`. Um destaque por peça. Selo de variação em lime com texto preto |
+| M7 Ranking | `m7-ranking.svg` | Comparar itens | Até 6 itens. Pílula de 12 px sobre trilha. O tom cai por transparência do roxo. Valor em preto, à direita |
+| M8 Linhas | `m8-linhas.svg` | Evolução no tempo | Até 3 séries e a média. Só a série em foco recebe preenchimento, em linhas verticais. Nome e valor na ponta de cada linha. Legenda com o traço |
+
+- M1 a M5 são diagramas de conceito: não levam número. M6 a M8 levam número e seguem a regra 7.
+- Nos arquivos de `rules/figuras/`, o texto de M5 e os dados de M6 a M8 são de exemplo.
+- Rótulo de até 28 caracteres e detalhe de até 90, como no gerador do Orion (`dinn-admin-app/src/lib/marketing/criacao/diagram.ts`).
+
+**Como o site mostra a figura do artigo**
+- O gerador grava a figura no Sanity como SVG. No build, `src/lib/blog-figures.ts` busca o arquivo, limpa e embute o SVG no HTML do artigo (`ArticleBody.tsx`). Em `<img>` o navegador não carrega fonte da web. Embutido, o texto usa Roboto e Inter do site.
+- O arquivo declara `font-family` começando por `Roboto` no título e por `Inter` no texto. O CSS do artigo troca pelas fontes do site (`.bp-svg` em `site-v2.css`).
+- A limpeza só aceita forma, texto, degradê, recorte, máscara, padrão e imagem em `data:` (PNG, JPEG, WebP ou AVIF). Saem `<script>`, `<style>`, `<foreignObject>`, atributo `on*`, `style` e endereço externo. Os `id` internos ganham prefixo por figura.
+- A figura precisa de `viewBox` e de `aria-label` (ou do texto alternativo no Sanity). Arquivo com mais de 400 KB, ou que falhe na busca, aparece como `<img>`, como antes.
+- No computador a figura sai da coluna de leitura e ocupa até 960 px. Em tela estreita ela mantém 640 px e rola de lado dentro da própria caixa. A página não rola de lado.
+- Cada idioma tem o seu arquivo. O texto da figura não traduz sozinho.
+
+**Pendências**
+- Versão estreita dos modelos para celular. Hoje o texto de 12 px do arquivo aparece com cerca de 10 px no computador e 6 px no celular.
+- Tema escuro: os modelos têm fundo branco fixo.
+- Porte dos modelos para o gerador do Orion e troca das 54 figuras publicadas antes de 26/11/2026.
 
 ### 10.9 Páginas de funcionalidade completas (09/11/2026)
 

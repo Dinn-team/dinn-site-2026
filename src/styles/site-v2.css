@@ -136,6 +136,15 @@
 .ap-body .bp-figure { margin: 40px 0; }
 .ap-body .bp-img { width: 100%; display: block; border-radius: 12px; }
 .ap-body .bp-caption { margin-top: 10px; font-size: 13px; color: var(--muted-foreground); text-align: left; }
+/* Figura SVG embutida (seção 11.12 do v2): sai da coluna de leitura até 960 px, para o texto
+   da figura não encolher. Em tela estreita a figura mantém 640 px e rola de lado dentro da
+   própria caixa; a página não rola. O texto usa as fontes do site, não a do arquivo. */
+.ap-body .bp-figure.is-svg { --fig-w: min(960px, calc(100vw - 2 * var(--h2-gutter, 24px))); width: var(--fig-w); margin-inline: calc((100% - var(--fig-w)) / 2); }
+.ap-body .bp-figure-scroll { overflow-x: auto; overscroll-behavior-x: contain; border-radius: 12px; }
+.ap-body .bp-svg { display: block; width: 100%; min-width: 640px; height: auto; }
+.ap-body .bp-svg text { font-family: var(--font, 'Inter Variable', ui-sans-serif, system-ui, sans-serif); }
+.ap-body .bp-svg text[font-family^="Roboto"] { font-family: var(--font-display, 'Roboto Variable', ui-sans-serif, system-ui, sans-serif); }
+.ap-body .bp-figure.is-svg .bp-caption { max-width: 720px; margin-inline: auto; }
 .ap-cta { padding: clamp(56px, 7vw, 96px) 0; }
 .ap-rec { padding-bottom: var(--h2-pad); }
 .ap-rec .h2-title { margin-bottom: 28px; }
