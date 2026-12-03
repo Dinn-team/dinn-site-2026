@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-19",
-  "reviewedUntil": "2026-10-15",
+  "updatedAt": "2026-12-03",
+  "reviewedUntil": "2026-10-16",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -444,6 +444,154 @@
       "source": {
         "repo": "dinn-site-2026",
         "pr": 11
+      }
+    },
+    {
+      "id": "dinn-manager-app-185-1-dinn-insights-novo-assistente-inteligent",
+      "date": "2026-10-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Dinn Insights: novo assistente inteligente",
+        "en": "Dinn Insights: new smart assistant",
+        "es": "Dinn Insights: nuevo asistente inteligente"
+      },
+      "summary": {
+        "pt": "Faça perguntas sobre seus dados em linguagem natural com atalhos rápidos e sugestões automáticas. Acesse análises detalhadas por categoria com links diretos para as áreas da plataforma.",
+        "en": "Ask questions about your data in natural language using quick buttons and automatic suggestions. Access detailed category analyses with direct links across the platform.",
+        "es": "Haga preguntas sobre sus datos en lenguaje natural con botones rápidos y sugerencias automáticas. Acceda a análisis detallados por categoría con enlaces directos a las áreas de la plataforma."
+      },
+      "highlights": {
+        "pt": [
+          "Perguntas rápidas com um clique",
+          "Navegação direta para as telas de análise",
+          "Detalhamento de indicadores por categoria"
+        ],
+        "en": [
+          "One-click quick questions",
+          "Direct navigation to analysis screens",
+          "Metric breakdown by category"
+        ],
+        "es": [
+          "Preguntas rápidas con un clic",
+          "Navegación directa a las pantallas de análisis",
+          "Desglose de indicadores por categoría"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 185
+      }
+    },
+    {
+      "id": "dinn-manager-app-185-2-nova-tela-de-oportunidades-de-mercado",
+      "date": "2026-10-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Nova tela de Oportunidades de Mercado",
+        "en": "New Market Opportunities screen",
+        "es": "Nueva pantalla de Oportunidades de Mercado"
+      },
+      "summary": {
+        "pt": "Identifique potenciais de venda por cidade e região com mapas de calor e visão da concorrência. Acompanhe projeções, histórico consolidado e receba recomendações de ação para o seu portfólio.",
+        "en": "Identify sales opportunities across cities and regions with heatmaps and competitive views. Track projections, history, and get actionable recommendations for your portfolio.",
+        "es": "Identifique oportunidades de venta por ciudad y región con mapas de calor y visión de la competencia. Siga proyecciones, historial consolidado y reciba recomendaciones de acción para su cartera."
+      },
+      "highlights": {
+        "pt": [
+          "Mapa de calor por cidade e região",
+          "Histórico, projeções e ações sugeridas",
+          "Exportação de dados e guia de uso"
+        ],
+        "en": [
+          "Heatmap by city and region",
+          "History, projections, and suggested actions",
+          "Data export and interactive guide"
+        ],
+        "es": [
+          "Mapa de calor por ciudad y región",
+          "Historial, proyecciones y acciones sugeridas",
+          "Exportación de datos y guía interactiva"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 185
+      }
+    },
+    {
+      "id": "dinn-manager-app-185-3-nova-tela-de-distribuicao",
+      "date": "2026-10-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Nova tela de Distribuição",
+        "en": "New Distribution screen",
+        "es": "Nueva pantalla de Distribución"
+      },
+      "summary": {
+        "pt": "Monitore a situação de estoque nos centros de distribuição e o abastecimento até os pontos de venda. Salve suas visualizações favoritas e analise o histórico de movimentação com facilidade.",
+        "en": "Monitor inventory levels across distribution centers and fulfillment to retail points. Save your favorite views and easily analyze historical movements.",
+        "es": "Monitoree el estado del inventario en los centros de distribución y el abastecimiento a los puntos de venta. Guarde sus vistas favoritas y analice el historial de movimientos con facilidad."
+      },
+      "highlights": {
+        "pt": [
+          "Acompanhamento de estoque nos CDs",
+          "Mapeamento entre CDs e pontos de venda",
+          "Visualizações personalizadas salvas"
+        ],
+        "en": [
+          "Stock tracking across distribution centers",
+          "Mapping between distribution centers and retail",
+          "Saved custom views"
+        ],
+        "es": [
+          "Seguimiento de existencias en los centros de distribución",
+          "Mapeo entre centros de distribución y puntos de venta",
+          "Vistas personalizadas guardadas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 185
+      }
+    },
+    {
+      "id": "dinn-manager-app-185-4-gestao-de-limites-e-plano-da-organizacao",
+      "date": "2026-10-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Gestão de limites e plano da organização",
+        "en": "Organization limits and plan management",
+        "es": "Gestión de límites y plan de la organización"
+      },
+      "summary": {
+        "pt": "Acompanhe com transparência o uso dos recursos contratados pela sua organização em um só lugar. Visualize o consumo de usuários, produtos, redes e pontos de venda cadastrados.",
+        "en": "Easily track the usage of contracted plan resources for your organization in one place. View consumption for users, products, chains, and points of sale.",
+        "es": "Siga con claridad el uso de los recursos contratados por su organización en un solo lugar. Visualice el consumo de usuarios, productos, cadenas y puntos de venta."
+      },
+      "highlights": {
+        "pt": [
+          "Visão clara de limites contratados",
+          "Tabela de funcionalidades disponíveis",
+          "Acompanhamento do consumo da conta"
+        ],
+        "en": [
+          "Clear view of contracted limits",
+          "Table of available features",
+          "Account consumption tracking"
+        ],
+        "es": [
+          "Visión clara de límites contratados",
+          "Tabla de funciones disponibles",
+          "Seguimiento del consumo de la cuenta"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 185
       }
     }
   ]
