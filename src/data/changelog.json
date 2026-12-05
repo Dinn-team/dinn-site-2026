@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04",
-  "reviewedUntil": "2026-10-19",
+  "updatedAt": "2026-12-05",
+  "reviewedUntil": "2026-10-21",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -592,6 +592,71 @@
       "source": {
         "repo": "dinn-manager-app",
         "pr": 185
+      }
+    },
+    {
+      "id": "dinn-manager-app-189-1-novo-visual-para-telas-de-carregamento",
+      "date": "2026-10-21",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo visual para telas de carregamento",
+        "en": "New look for loading screens",
+        "es": "Nuevo diseño para pantallas de carga"
+      },
+      "summary": {
+        "pt": "Atualizamos o indicador de carregamento de página inteira na plataforma com a identidade visual da Dinn. A transição entre telas agora está mais suave e agradável.",
+        "en": "We updated the full-page loading indicator on the platform with Dinn's visual identity. Screen transitions are now smoother and more consistent.",
+        "es": "Actualizamos el indicador de carga de página completa en la plataforma con la identidad visual de Dinn. La transición entre pantallas ahora es más fluida y consistente."
+      },
+      "highlights": {
+        "pt": [
+          "Visual alinhado à identidade da marca",
+          "Transições de carregamento mais suaves"
+        ],
+        "en": [
+          "Visuals aligned with brand identity",
+          "Smoother loading transitions"
+        ],
+        "es": [
+          "Diseño alineado con la identidad de la marca",
+          "Transiciones de carga más suaves"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 189
+      }
+    },
+    {
+      "id": "dinn-manager-app-190-1-ajuste-visual-na-tela-de-carregamento",
+      "date": "2026-10-21",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Ajuste visual na tela de carregamento",
+        "en": "Visual improvement on the loading screen",
+        "es": "Ajuste visual en la pantalla de carga"
+      },
+      "summary": {
+        "pt": "Corrigimos o alinhamento e padronizamos o indicador de carregamento exibido ao acessar as áreas da plataforma. A transição entre telas agora está mais consistente.",
+        "en": "We fixed the alignment and standardized the loading indicator displayed when accessing platform pages. Screen transitions are now more consistent.",
+        "es": "Corregimos la alineación y estandarizamos el indicador de carga mostrado al acceder a las secciones de la plataforma. La transición entre pantallas ahora es más consistente."
+      },
+      "highlights": {
+        "pt": [
+          "Indicador de carregamento centralizado e padronizado"
+        ],
+        "en": [
+          "Centered and standardized loading indicator"
+        ],
+        "es": [
+          "Indicador de carga centrado y estandarizado"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 190
       }
     }
   ],
