@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05",
-  "reviewedUntil": "2026-10-21",
+  "updatedAt": "2026-12-06",
+  "reviewedUntil": "2026-11-21",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -658,6 +658,812 @@
         "repo": "dinn-manager-app",
         "pr": 190
       }
+    },
+    {
+      "id": "dinn-manager-app-191-1-mensagens-de-acesso-e-seguranca-mais-dir",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "draft",
+      "title": {
+        "pt": "Mensagens de acesso e segurança mais diretas",
+        "en": "Simpler login and security messages",
+        "es": "Mensajes de acceso y seguridad más claros"
+      },
+      "summary": {
+        "pt": "Atualizamos os textos das telas de login, recuperação de senha e autorização de aplicativos para torná-los mais claros e objetivos. As orientações e alertas de segurança agora estão mais fáceis de ler.",
+        "en": "We updated the messages across login, password reset, and app authorization screens to make them clearer and more direct. Security notices and instructions are now easier to read.",
+        "es": "Actualizamos los textos de inicio de sesión, recuperación de contraseña y autorización de aplicaciones para hacerlos más directos. Los avisos e instrucciones de seguridad ahora son más fáciles de leer."
+      },
+      "highlights": {
+        "pt": [
+          "Textos mais objetivos no login e na verificação em duas etapas",
+          "Orientações simplificadas para troca e recuperação de senha",
+          "Avisos de bloqueio e contagem de tentativas mais claros"
+        ],
+        "en": [
+          "More concise wording during login and two-step verification",
+          "Simplified guidance for password changes and recovery",
+          "Clearer lockout notices and attempt counters"
+        ],
+        "es": [
+          "Textos más directos en el inicio de sesión y la verificación en dos pasos",
+          "Instrucciones simplificadas para cambio y recuperación de contraseña",
+          "Avisos de bloqueo y conteo de intentos más claros"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 191
+      }
+    },
+    {
+      "id": "dinn-manager-app-192-1-textos-e-explicacoes-mais-diretos-na-tel",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Textos e explicações mais diretos na tela inicial",
+        "en": "Clearer and more concise text across the home screen",
+        "es": "Textos y explicaciones más directos en la pantalla de inicio"
+      },
+      "summary": {
+        "pt": "Simplificamos as descrições e explicações de indicadores, gráficos e tabelas da tela inicial. As informações agora estão mais objetivas para agilizar sua navegação e tomada de decisão.",
+        "en": "We simplified the descriptions and tooltips across cards, charts, and tables on the home screen. Information is now more straightforward to speed up your navigation and decision-making.",
+        "es": "Simplificamos las descripciones y explicaciones de indicadores, gráficos y tablas en la pantalla de inicio. La información ahora es más directa para agilizar su navegación y toma de decisiones."
+      },
+      "highlights": {
+        "pt": [
+          "Explicações de cartões e gráficos mais curtas e fáceis de ler",
+          "Botões de ação e mensagens de aviso padronizados"
+        ],
+        "en": [
+          "Shorter, easier-to-read explanations on cards and charts",
+          "Standardized action buttons and notification messages"
+        ],
+        "es": [
+          "Explicaciones de tarjetas y gráficos más breves y fáciles de leer",
+          "Botones de acción y mensajes de aviso estandarizados"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 192
+      }
+    },
+    {
+      "id": "dinn-manager-app-193-1-textos-mais-claros-nas-telas-de-mercado-",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Textos mais claros nas telas de Mercado, Oportunidades e Mapa",
+        "en": "Clearer copy across Market, Opportunities, and Map screens",
+        "es": "Textos más claros en Mercado, Oportunidades y Mapa"
+      },
+      "summary": {
+        "pt": "Simplificamos as mensagens, explicações e guias nas telas de Mercado, Oportunidades e Mapa. Os avisos e orientações agora estão mais diretos e fáceis de ler no dia a dia.",
+        "en": "We simplified messages, explanations, and guides across the Market, Opportunities, and Map screens. Notices and guidance are now more direct and easier to read.",
+        "es": "Simplificamos los mensajes, explicaciones y guías en las pantallas de Mercado, Oportunidades y Mapa. Los avisos y orientaciones ahora son más directos y fáciles de leer."
+      },
+      "highlights": {
+        "pt": [
+          "Mensagens de erro padronizadas e mais diretas",
+          "Passos dos guias simplificados para facilitar a leitura",
+          "Termos mais consistentes em gráficos e tabelas"
+        ],
+        "en": [
+          "Standardized, more direct error messages",
+          "Simplified guide steps for easier reading",
+          "More consistent terminology in charts and tables"
+        ],
+        "es": [
+          "Mensajes de error estandarizados y más directos",
+          "Pasos de las guías simplificados para facilitar la lectura",
+          "Términos más consistentes en gráficos y tablas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 193
+      }
+    },
+    {
+      "id": "dinn-manager-app-194-1-textos-mais-claros-e-diretos-no-modulo-d",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Textos mais claros e diretos no módulo de Distribuição",
+        "en": "Clearer and more concise text in Distribution",
+        "es": "Textos más claros y directos en el módulo de Distribución"
+      },
+      "summary": {
+        "pt": "Simplificamos as explicações, dicas e mensagens de orientação na tela de Distribuição. As informações agora são mais rápidas de ler e trazem recomendações mais práticas.",
+        "en": "We simplified tooltips, guides, and insights across the Distribution screen. Key information is now faster to read and provides clearer next steps.",
+        "es": "Simplificamos las explicaciones, consejos y mensajes de orientación en la pantalla de Distribución. Ahora la información es más rápida de leer y ofrece recomendaciones más prácticas."
+      },
+      "highlights": {
+        "pt": [
+          "Análises e recomendações dos centros de distribuição mais diretas",
+          "Dicas de ferramentas e explicações de filtros simplificadas"
+        ],
+        "en": [
+          "More direct distribution center insights and guidance",
+          "Simplified tooltips and filter descriptions"
+        ],
+        "es": [
+          "Análisis y recomendaciones más directos para los centros de distribución",
+          "Consejos de herramientas y explicaciones de filtros simplificados"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 194
+      }
+    },
+    {
+      "id": "dinn-manager-app-195-1-textos-mais-claros-e-diretos-na-platafor",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Textos mais claros e diretos na plataforma",
+        "en": "Clearer and more concise text across the platform",
+        "es": "Textos más claros y directos en la plataforma"
+      },
+      "summary": {
+        "pt": "Revisamos mensagens, avisos e dicas em diversas telas para tornar a navegação mais simples e objetiva. As orientações sobre estimativas e disponibilidade de produtos agora são mais fáceis de ler.",
+        "en": "We updated messages, alerts, and tooltips across multiple screens to make navigation simpler and more objective. Guidance on product estimates and availability is now easier to read.",
+        "es": "Revisamos mensajes, avisos y cuadros de ayuda en varias pantallas para hacer la navegación más simple y directa. Las orientaciones sobre estimaciones y disponibilidad de productos ahora son más fáciles de leer."
+      },
+      "highlights": {
+        "pt": [
+          "Dicas e orientações visuais mais curtas e sem repetições",
+          "Explicações mais diretas sobre estimativas e confiabilidade",
+          "Avisos e mensagens de erro simplificados"
+        ],
+        "en": [
+          "Shorter tooltips and help text without repetition",
+          "More direct explanations for estimates and reliability",
+          "Simplified alerts and error messages"
+        ],
+        "es": [
+          "Cuadros de ayuda más breves y sin repeticiones",
+          "Explicaciones más directas sobre estimaciones y confiabilidad",
+          "Avisos y mensajes de error simplificados"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 195
+      }
+    },
+    {
+      "id": "dinn-manager-app-196-1-mensagens-mais-claras-no-dinn-insights",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Mensagens mais claras no Dinn Insights",
+        "en": "Clearer messages in Dinn Insights",
+        "es": "Mensajes más claros en Dinn Insights"
+      },
+      "summary": {
+        "pt": "Simplificamos os avisos e mensagens de erro no Dinn Insights. As orientações agora estão mais diretas e consistentes durante o uso.",
+        "en": "We simplified notifications and error messages across Dinn Insights. Guidance is now clearer and more consistent as you work.",
+        "es": "Simplificamos los avisos y mensajes de error en Dinn Insights. Las instrucciones ahora son más directas y consistentes durante el uso."
+      },
+      "highlights": {
+        "pt": [
+          "Mensagens de erro e conexão mais diretas",
+          "Instruções simplificadas para envio de anexos"
+        ],
+        "en": [
+          "More direct error and connection notices",
+          "Simplified guidance when attaching files"
+        ],
+        "es": [
+          "Mensajes de error y conexión más directos",
+          "Instrucciones simplificadas para adjuntar archivos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 196
+      }
+    },
+    {
+      "id": "dinn-manager-app-197-1-textos-mais-claros-e-objetivos-na-navega",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Textos mais claros e objetivos na navegação e perfil",
+        "en": "Clearer, more concise copy across navigation and profile",
+        "es": "Textos más claros y directos en navegación y perfil"
+      },
+      "summary": {
+        "pt": "Revisamos os textos do menu, perfil e gestão da organização para tornar a leitura mais direta. Avisos sobre limites do plano e mensagens de confirmação agora estão mais simples.",
+        "en": "We updated messages across navigation, profile, and organization settings to make them more direct. Plan limit alerts and confirmation messages are now simpler and clearer.",
+        "es": "Actualizamos los textos del menú, perfil y organización para que la lectura sea más directa. Los avisos de límites del plan y los mensajes de confirmación ahora son más simples."
+      },
+      "highlights": {
+        "pt": [
+          "Mensagens de confirmação e avisos de limites mais objetivos",
+          "Padronização de termos nas telas de perfil e organização",
+          "Textos do menu e avisos de acesso simplificados"
+        ],
+        "en": [
+          "More direct confirmation and limit notices",
+          "Standardized terminology across profile and organization views",
+          "Simplified navigation labels and access notices"
+        ],
+        "es": [
+          "Mensajes de confirmación y avisos de límites más directos",
+          "Estandarización de términos en perfil y organización",
+          "Textos del menú y avisos de acceso simplificados"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 197
+      }
+    },
+    {
+      "id": "dinn-manager-app-199-1-nova-central-de-suporte-direto-na-plataf",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Nova central de suporte direto na plataforma",
+        "en": "New in-platform support center",
+        "es": "Nuevo centro de soporte dentro de la plataforma"
+      },
+      "summary": {
+        "pt": "Agora você pode tirar dúvidas e solicitar ajuda diretamente pelo menu do seu perfil. A nova área permite conversar com a assistente virtual de suporte e acompanhar suas solicitações com facilidade.",
+        "en": "You can now ask questions and get help directly from your profile menu. The new area allows you to chat with the support virtual assistant and track your requests with ease.",
+        "es": "Ahora puede resolver dudas y solicitar ayuda directamente desde el menú de su perfil. La nueva sección le permite chatear con la asistente virtual de soporte y dar seguimiento a sus solicitudes con facilidad."
+      },
+      "highlights": {
+        "pt": [
+          "Conversa interativa com a assistente de suporte para abrir e acompanhar pedidos",
+          "Envio de até 3 imagens por mensagem para ilustrar dúvidas ou ocorrências",
+          "Atalhos rápidos para acionar o suporte diretamente de avisos e telas de erro"
+        ],
+        "en": [
+          "Interactive chat with the support assistant to open and track requests",
+          "Attach up to 3 images per message to illustrate questions or issues",
+          "Quick shortcuts to reach support directly from notices and error screens"
+        ],
+        "es": [
+          "Chat interactivo con la asistente de soporte para crear y seguir solicitudes",
+          "Envío de hasta 3 imágenes por mensaje para ilustrar dudas o problemas",
+          "Accesos directos para contactar a soporte desde avisos y pantallas de error"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 199
+      }
+    },
+    {
+      "id": "dinn-manager-app-200-1-nova-foto-de-perfil-da-zoe-no-suporte",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Nova foto de perfil da Zoe no Suporte",
+        "en": "Zoe's new profile picture in Support",
+        "es": "Nueva foto de perfil de Zoe en Soporte"
+      },
+      "summary": {
+        "pt": "Agora as mensagens da assistente Zoe no Suporte contam com sua foto de perfil oficial, substituindo o ícone anterior. Isso torna as conversas mais amigáveis e fáceis de acompanhar.",
+        "en": "Zoe's messages in Support now feature her official profile picture instead of the previous icon. This makes conversations friendlier and easier to follow.",
+        "es": "Ahora los mensajes de Zoe en Soporte muestran su foto de perfil oficial en lugar del ícono anterior. Esto hace que las conversaciones sean más cercanas y fáciles de seguir."
+      },
+      "highlights": {
+        "pt": [
+          "Foto de perfil nas mensagens e no aviso de digitação"
+        ],
+        "en": [
+          "Profile picture on messages and typing indicator"
+        ],
+        "es": [
+          "Foto de perfil en los mensajes y en el indicador de escritura"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 200
+      }
+    },
+    {
+      "id": "dinn-manager-app-203-1-mais-clareza-no-atendimento-com-a-zoe",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Mais clareza no atendimento com a Zoe",
+        "en": "Better visibility when chatting with Zoe",
+        "es": "Mayor claridad en la atención con Zoe"
+      },
+      "summary": {
+        "pt": "O canal de suporte agora mostra quando suas mensagens foram lidas e detalha as ações da Zoe enquanto ela prepara uma resposta. A experiência de conversa ficou mais transparente e intuitiva.",
+        "en": "Support now shows when your messages have been read and displays Zoe's active steps while preparing a response. This makes conversations clearer and more intuitive.",
+        "es": "El canal de soporte ahora muestra cuándo se leyeron sus mensajes y detalla las acciones de Zoe mientras prepara una respuesta. La conversación es ahora más clara e intuitiva."
+      },
+      "highlights": {
+        "pt": [
+          "Confirmação de envio e leitura nas mensagens",
+          "Acompanhamento do que a Zoe está fazendo na resposta",
+          "Visual renovado no chat de suporte"
+        ],
+        "en": [
+          "Sent and read message status indicators",
+          "Live updates on what Zoe is checking for your answer",
+          "Refreshed support chat interface"
+        ],
+        "es": [
+          "Confirmación de envío y lectura en los mensajes",
+          "Seguimiento de las acciones de Zoe para responder",
+          "Diseño renovado en el chat de soporte"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 203
+      }
+    },
+    {
+      "id": "dinn-manager-app-204-1-acesso-ao-suporte-direto-na-barra-latera",
+      "date": "2026-10-26",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Acesso ao suporte direto na barra lateral",
+        "en": "Direct access to support in the sidebar",
+        "es": "Acceso a soporte directo en la barra lateral"
+      },
+      "summary": {
+        "pt": "Ficou mais fácil falar com nossa equipe de atendimento. A opção de Suporte agora está visível diretamente no menu lateral da plataforma.",
+        "en": "Getting in touch with our support team is now easier. The Support option is now directly visible in the platform's sidebar menu.",
+        "es": "Ahora es más fácil comunicarse con nuestro equipo de atención. La opción de Soporte ahora está visible directamente en el menú lateral de la plataforma."
+      },
+      "highlights": {
+        "pt": [
+          "Acesso rápido sem precisar abrir o menu do perfil",
+          "Visível também com a barra lateral recolhida"
+        ],
+        "en": [
+          "Quick access without opening the profile menu",
+          "Available even when the sidebar is collapsed"
+        ],
+        "es": [
+          "Acceso rápido sin necesidad de abrir el menú de perfil",
+          "Visible también con la barra lateral contraída"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 204
+      }
+    },
+    {
+      "id": "dinn-manager-app-205-1-nova-interface-visual-em-toda-a-platafor",
+      "date": "2026-10-27",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Nova interface visual em toda a plataforma",
+        "en": "New visual interface across the platform",
+        "es": "Nueva interfaz visual en toda la plataforma"
+      },
+      "summary": {
+        "pt": "Atualizamos o visual de toda a plataforma para oferecer uma experiência mais moderna e fluida. Botões, filtros, painéis e formulários agora contam com um design padronizado e transições mais suaves.",
+        "en": "We updated the look and feel across the platform to deliver a more modern and seamless experience. Buttons, filters, panels, and forms now feature a unified design and smoother transitions.",
+        "es": "Actualizamos el aspecto de toda la plataforma para ofrecer una experiencia más moderna y fluida. Los botones, filtros, paneles y formularios ahora cuentan con un diseño unificado y transiciones más suaves."
+      },
+      "highlights": {
+        "pt": [
+          "Design renovado para botões, seletores e campos de busca",
+          "Painéis laterais flutuantes e filtros mais claros",
+          "Transições mais fluidas e telas de carregamento aprimoradas"
+        ],
+        "en": [
+          "Refreshed design for buttons, selectors, and search fields",
+          "Floating side panels and clearer filter controls",
+          "Smoother transitions and improved loading states"
+        ],
+        "es": [
+          "Diseño renovado en botones, selectores y campos de búsqueda",
+          "Paneles laterales flotantes y filtros más claros",
+          "Transiciones más fluidas y pantallas de carga mejoradas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 205
+      }
+    },
+    {
+      "id": "dinn-site-2026-13-1-correcao-na-exibicao-de-imagens-nos-arti",
+      "date": "2026-10-27",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Correção na exibição de imagens nos artigos do blog",
+        "en": "Fix for image display in blog articles",
+        "es": "Corrección en la visualización de imágenes en el blog"
+      },
+      "summary": {
+        "pt": "Corrigimos uma falha que exibia trechos de código em vez de ilustrações no corpo dos artigos do blog. Agora, diagramas e imagens aparecem devidamente formatados para a leitura.",
+        "en": "We fixed an issue where raw code was displayed instead of illustrations inside blog articles. Diagrams and images now render properly for a better reading experience.",
+        "es": "Corregimos un error que mostraba fragmentos de código en lugar de ilustraciones en los artículos del blog. Ahora, los diagramas e imágenes se muestran correctamente durante la lectura."
+      },
+      "highlights": {
+        "pt": [
+          "Visualização correta de imagens e diagramas",
+          "Melhoria na leitura dos conteúdos"
+        ],
+        "en": [
+          "Proper display of images and diagrams",
+          "Improved reading experience"
+        ],
+        "es": [
+          "Visualización correcta de imágenes y diagramas",
+          "Mejora en la experiencia de lectura"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 13
+      }
+    },
+    {
+      "id": "dinn-manager-app-212-1-novo-visual-para-o-dinn-insights",
+      "date": "2026-10-30",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo visual para o Dinn Insights",
+        "en": "New look for Dinn Insights",
+        "es": "Nueva apariencia para Dinn Insights"
+      },
+      "summary": {
+        "pt": "Atualizamos os elementos visuais e a experiência de uso do Dinn Insights em toda a plataforma. O carregamento de consultas agora traz uma animação interativa que indica o progresso das análises.",
+        "en": "We updated the visuals and overall experience of Dinn Insights across the platform. Query loading now features an interactive animation that indicates analysis progress.",
+        "es": "Actualizamos los elementos visuales y la experiencia de uso de Dinn Insights en toda la plataforma. La carga de consultas ahora incluye una animación interactiva que indica el avance del análisis."
+      },
+      "highlights": {
+        "pt": [
+          "Novo ícone animado nos menus e recomendações",
+          "Visual mais limpo durante as respostas no chat"
+        ],
+        "en": [
+          "New animated icon across menus and recommendations",
+          "Cleaner visual experience during chat responses"
+        ],
+        "es": [
+          "Nuevo ícono animado en menús y recomendaciones",
+          "Diseño más limpio durante las respuestas del chat"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 212
+      }
+    },
+    {
+      "id": "dinn-manager-app-212-2-melhorias-no-grafico-de-disponibilidade",
+      "date": "2026-10-30",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Melhorias no gráfico de disponibilidade",
+        "en": "Improvements to the availability chart",
+        "es": "Mejoras en el gráfico de disponibilidad"
+      },
+      "summary": {
+        "pt": "A visualização de disponibilidade nos pontos de venda por rede foi aprimorada para facilitar a leitura. As informações agora são apresentadas de forma mais compacta com detalhes sob demanda.",
+        "en": "The store availability chart by retail chain has been refined for easier reading. Information is now displayed in a more compact format with on-demand details.",
+        "es": "El gráfico de disponibilidad en puntos de venta por cadena fue mejorado para facilitar la lectura. Ahora la información se muestra de forma más compacta con detalles bajo demanda."
+      },
+      "highlights": {
+        "pt": [
+          "Identificação simplificada por rede",
+          "Nova janela de detalhes ao posicionar o cursor"
+        ],
+        "en": [
+          "Simplified chain identification",
+          "New detail tooltip on hover"
+        ],
+        "es": [
+          "Identificación simplificada por cadena",
+          "Nueva ventana de detalles al pasar el cursor"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 212
+      }
+    },
+    {
+      "id": "dinn-manager-app-212-3-filtro-de-brick-integrado-a-estado-e-cid",
+      "date": "2026-10-30",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Filtro de Brick integrado a Estado e Cidade",
+        "en": "Brick filter integrated with State and City",
+        "es": "Filtro de Brick integrado a Estado y Ciudad"
+      },
+      "summary": {
+        "pt": "Agora as opções de Brick se ajustam automaticamente às localidades selecionadas. Isso torna o refinamento geográfico mais rápido e intuitivo.",
+        "en": "Brick filter options now adjust automatically based on selected locations. This makes geographic refinement faster and more intuitive.",
+        "es": "Ahora las opciones de Brick se adaptan automáticamente a las ubicaciones seleccionadas. Esto agiliza la definición geográfica de forma más intuitiva."
+      },
+      "highlights": {
+        "pt": [
+          "Listas de regiões atualizadas dinamicamente"
+        ],
+        "en": [
+          "Dynamically updated regional lists"
+        ],
+        "es": [
+          "Listas de regiones actualizadas dinámicamente"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 212
+      }
+    },
+    {
+      "id": "dinn-manager-app-212-4-telas-de-acesso-e-login-redesenhadas",
+      "date": "2026-10-30",
+      "area": "platform",
+      "status": "draft",
+      "title": {
+        "pt": "Telas de acesso e login redesenhadas",
+        "en": "Redesigned login and access screens",
+        "es": "Pantallas de acceso e inicio de sesión rediseñadas"
+      },
+      "summary": {
+        "pt": "As páginas de entrada, cadastro e recuperação de senha ganharam um visual renovado. A navegação foi reorganizada para tornar o acesso à conta mais direto e agradável.",
+        "en": "Sign-in, registration, and password recovery pages now feature a refreshed look. Navigation was reorganized to make account access simpler and smoother.",
+        "es": "Las páginas de ingreso, registro y recuperación de contraseña tienen un diseño renovado. La navegación se reorganizó para que el acceso a la cuenta sea más directo y fluido."
+      },
+      "highlights": {
+        "pt": [
+          "Layout mais moderno e objetivo",
+          "Acesso facilitado para recuperação de conta"
+        ],
+        "en": [
+          "Modern and straightforward layout",
+          "Easier access to account recovery"
+        ],
+        "es": [
+          "Diseño más moderno y directo",
+          "Acceso más simple a la recuperación de cuenta"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 212
+      }
+    },
+    {
+      "id": "dinn-site-2026-9-1-documentacao-do-dinn-pharma-stock-em-por",
+      "date": "2026-10-30",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Documentação do Dinn Pharma Stock em português e espanhol",
+        "en": "Dinn Pharma Stock documentation in Portuguese and Spanish",
+        "es": "Documentación de Dinn Pharma Stock en portugués y español"
+      },
+      "summary": {
+        "pt": "A página de documentação do Dinn Pharma Stock agora está disponível em português e espanhol. Você também pode alternar facilmente entre os idiomas diretamente pela página.",
+        "en": "The Dinn Pharma Stock documentation page is now available in Portuguese and Spanish. You can also easily switch between languages directly on the page.",
+        "es": "La página de documentación de Dinn Pharma Stock ya está disponible en portugués y español. También puede cambiar fácilmente de idioma directamente desde la página."
+      },
+      "highlights": {
+        "pt": [
+          "Versões completas em português e espanhol",
+          "Seletor rápido de idioma na página"
+        ],
+        "en": [
+          "Full Portuguese and Spanish versions",
+          "Quick language selector on the page"
+        ],
+        "es": [
+          "Versiones completas en portugués y español",
+          "Selector rápido de idioma en la página"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 9
+      }
+    },
+    {
+      "id": "dinn-site-2026-15-1-melhoria-nos-links-de-agendamento-do-sit",
+      "date": "2026-11-08",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Melhoria nos links de agendamento do site",
+        "en": "Improvements to meeting scheduling links",
+        "es": "Mejoras en los enlaces de agendamiento del sitio"
+      },
+      "summary": {
+        "pt": "Atualizamos os botões de agendamento em todo o site para garantir que você fale diretamente com a nossa equipe. O direcionamento agora está padronizado em todas as páginas e artigos.",
+        "en": "We updated the scheduling buttons across the website to ensure you connect directly with our team. Meeting links are now standardized across all pages and articles.",
+        "es": "Actualizamos los botones de agendamiento en todo el sitio para asegurar que te comuniques directamente con nuestro equipo. El enlace ahora está estandarizado en todas las páginas y artículos."
+      },
+      "highlights": {
+        "pt": [
+          "Direcionamento correto para a agenda da nossa equipe em todos os botões",
+          "Links atualizados em todas as versões de idioma do site"
+        ],
+        "en": [
+          "Direct access to our team's calendar from all website buttons",
+          "Updated links across all language versions of the site"
+        ],
+        "es": [
+          "Acceso directo a la agenda de nuestro equipo en todos los botones",
+          "Enlaces actualizados en todas las versiones de idioma del sitio"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 15
+      }
+    },
+    {
+      "id": "dinn-manager-app-223-1-descontinuacao-da-versao-antiga-de-anali",
+      "date": "2026-11-10",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Descontinuação da versão antiga de Análise",
+        "en": "Retirement of the legacy Analysis view",
+        "es": "Desactivación de la vista anterior de Análisis"
+      },
+      "summary": {
+        "pt": "A versão antiga da tela de Análise foi removida do menu lateral. Links salvos para essa página agora direcionam você automaticamente para o painel principal.",
+        "en": "The legacy Analysis screen has been removed from the side menu. Any saved links to this page will now automatically direct you to your main dashboard.",
+        "es": "La versión anterior de la pantalla de Análisis fue retirada del menú lateral. Los enlaces guardados a esa página ahora le dirigirán automáticamente al panel principal."
+      },
+      "highlights": {
+        "pt": [
+          "Item Análise retirado do menu de navegação",
+          "Redirecionamento automático de links antigos para o painel"
+        ],
+        "en": [
+          "Analysis removed from the navigation menu",
+          "Automatic redirect of older links to the dashboard"
+        ],
+        "es": [
+          "Opción de Análisis retirada del menú de navegación",
+          "Redirección automática de enlaces anteriores al panel"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 223
+      }
+    },
+    {
+      "id": "dinn-site-2026-21-1-novo-visual-e-navegacao-no-site-da-dinn",
+      "date": "2026-11-18",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Novo visual e navegação no site da Dinn",
+        "en": "New look and navigation on the Dinn website",
+        "es": "Nuevo diseño y navegación en el sitio web de Dinn"
+      },
+      "summary": {
+        "pt": "O site da Dinn está com um visual totalmente reformulado, moderno e mais ágil para navegar. A experiência inclui um formulário de contato simplificado e um novo vídeo de apresentação das nossas soluções.",
+        "en": "The Dinn website has been completely redesigned with a modern look and smoother navigation. The experience includes a simplified contact form and a new video highlighting our solutions.",
+        "es": "El sitio web de Dinn se ha renovado por completo con un diseño moderno y una navegación más ágil. La experiencia incluye un formulario de contacto simplificado y un nuevo video de presentación de nuestras soluciones."
+      },
+      "highlights": {
+        "pt": [
+          "Design moderno e navegação intuitiva",
+          "Formulário de contato aprimorado",
+          "Novo vídeo de apresentação da plataforma"
+        ],
+        "en": [
+          "Modern design and intuitive navigation",
+          "Enhanced contact form",
+          "New platform introduction video"
+        ],
+        "es": [
+          "Diseño moderno y navegación intuitiva",
+          "Formulario de contacto mejorado",
+          "Nuevo video de presentación de la plataforma"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 21
+      }
+    },
+    {
+      "id": "dinn-site-2026-21-2-nova-area-de-apresentacoes-e-menu-de-rec",
+      "date": "2026-11-18",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Nova área de apresentações e menu de recursos",
+        "en": "New presentations section and resources menu",
+        "es": "Nueva sección de presentaciones y menú de recursos"
+      },
+      "summary": {
+        "pt": "Lançamos uma área dedicada ao download de apresentações e materiais visuais que complementam nossos artigos. O novo menu de recursos reúne conteúdos de apoio em um só lugar.",
+        "en": "We launched a dedicated section to access slide decks and visual materials supporting our articles. The new resources menu organizes key materials in one place.",
+        "es": "Lanzamos una sección dedicada a la descarga de presentaciones y materiales visuales complementarios de nuestros artículos. El nuevo menú de recursos reúne contenidos de apoyo en un solo lugar."
+      },
+      "highlights": {
+        "pt": [
+          "Acesso a decks e apresentações de artigos",
+          "Novo menu de recursos para consulta rápida",
+          "Rodapé com links úteis de navegação"
+        ],
+        "en": [
+          "Access to slide decks from articles",
+          "New resources menu for quick browsing",
+          "Footer with useful navigation links"
+        ],
+        "es": [
+          "Acceso a presentaciones de artículos",
+          "Nuevo menú de recursos para consulta rápida",
+          "Pie de página con enlaces útiles de navegación"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 21
+      }
+    },
+    {
+      "id": "dinn-site-2026-24-1-novo-visual-e-downloads-nas-apresentacoe",
+      "date": "2026-11-21",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Novo visual e downloads nas Apresentações",
+        "en": "New look and downloads for Presentations",
+        "es": "Nuevo diseño y descargas en Presentaciones"
+      },
+      "summary": {
+        "pt": "A seção de Apresentações foi renovada com slides maiores e leitura mais limpa. Agora também é possível baixar o conteúdo diretamente nos formatos PDF e PPTX.",
+        "en": "The Presentations section has been refreshed with larger slides and a cleaner layout. You can now also download presentations directly in PDF and PPTX formats.",
+        "es": "La sección de Presentaciones se renovó con diapositivas más grandes y lectura más clara. Ahora también es posible descargar el contenido directamente en formatos PDF y PPTX."
+      },
+      "highlights": {
+        "pt": [
+          "Opção de download em PDF e PPTX",
+          "Slides maiores e visualização aprimorada",
+          "Nova exibição de cartões na listagem"
+        ],
+        "en": [
+          "Download available in PDF and PPTX formats",
+          "Larger slides and improved viewing experience",
+          "Updated presentation cards in the content list"
+        ],
+        "es": [
+          "Opción de descarga en PDF y PPTX",
+          "Diapositivas más grandes y mejor visualización",
+          "Diseño renovado de tarjetas en la lista de contenidos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 24
+      }
     }
   ],
   "ignored": [
@@ -665,6 +1471,11 @@
       "repo": "dinn-manager-app",
       "pr": 186,
       "date": "2026-10-19"
+    },
+    {
+      "repo": "dinn-manager-app",
+      "pr": 198,
+      "date": "2026-10-26"
     }
   ]
 }
