@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06",
-  "reviewedUntil": "2026-11-21",
+  "updatedAt": "2026-12-07",
+  "reviewedUntil": "2026-11-24",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -1463,6 +1463,43 @@
       "source": {
         "repo": "dinn-site-2026",
         "pr": 24
+      }
+    },
+    {
+      "id": "dinn-site-2026-25-1-nova-area-de-estudos-e-relatorios-de-mer",
+      "date": "2026-11-24",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Nova área de estudos e relatórios de mercado",
+        "en": "New market studies and reports section",
+        "es": "Nueva sección de estudios e informes de mercado"
+      },
+      "summary": {
+        "pt": "Lançamos uma área dedicada a pesquisas e análises aprofundadas sobre o canal farmacêutico na seção de Recursos. Agora você pode folhear uma prévia de cada estudo e baixar o relatório completo.",
+        "en": "We launched a section dedicated to in-depth research and analysis on the pharmaceutical market within Resources. You can now browse a preview of each study and download the full report.",
+        "es": "Lanzamos una sección dedicada a investigaciones y análisis detallados del canal farmacéutico en Recursos. Ahora puedes explorar una vista previa de cada estudio y descargar el informe completo."
+      },
+      "highlights": {
+        "pt": [
+          "Leitor com amostra interativa das primeiras páginas de cada material",
+          "Download do relatório completo em múltiplos idiomas",
+          "Navegação facilitada a partir do menu principal de Recursos"
+        ],
+        "en": [
+          "Interactive reader previewing the first pages of each study",
+          "Download of full reports in multiple languages",
+          "Easy access directly from the main Resources menu"
+        ],
+        "es": [
+          "Lector con vista previa interactiva de las primeras páginas de cada estudio",
+          "Descarga del informe completo en varios idiomas",
+          "Acceso sencillo directamente desde el menú principal de Recursos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 25
       }
     }
   ],
