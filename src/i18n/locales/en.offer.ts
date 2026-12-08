@@ -1066,6 +1066,7 @@ export const offerEn = {
       label: "Which features interest you?",
       hint: "Pick as many as you need.",
       options: [
+        { value: "territorio", label: "Territory" },
         { value: "tempo_real", label: "Real-time stock" },
         { value: "estimado", label: "Estimated stock" },
         { value: "historico", label: "History and saved views" },

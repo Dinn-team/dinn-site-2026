@@ -1066,6 +1066,7 @@ export const offerEs = {
       label: "¿Qué funcionalidades te interesan?",
       hint: "Marca todas las que necesites.",
       options: [
+        { value: "territorio", label: "Territorio" },
         { value: "tempo_real", label: "Inventario en tiempo real" },
         { value: "estimado", label: "Inventario estimado" },
         { value: "historico", label: "Historial y vistas guardadas" },
