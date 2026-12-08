@@ -51,7 +51,7 @@ Propriedades de contato a criar no HubSpot e incluir no formulário (nomes em `s
 |---|---|---|
 | `dinn_tipo_contratacao` | lista | `conhecer`, `plano`, `funcionalidade`, `integracao`, `pesquisa` |
 | `dinn_plano_interesse` | lista | `starter`, `essential`, `professional`, `nao_sei` |
-| `dinn_funcionalidades_interesse` | seleção múltipla | `tempo_real`, `estimado`, `historico`, `giro_preco`, `distribuicao`, `insights`, `alertas`, `exportacoes` |
+| `dinn_funcionalidades_interesse` | seleção múltipla | `territorio` (08/12/2026), `tempo_real`, `estimado`, `historico`, `giro_preco`, `distribuicao`, `insights`, `alertas`, `exportacoes` |
 | `dinn_contexto_pedido` | texto | até 500 caracteres |
 
 Sem essas propriedades no formulário do HubSpot, o envio pode ser recusado: criar antes de publicar.

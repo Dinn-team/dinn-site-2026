@@ -50,7 +50,7 @@ export const DECISION_VALUES = ['disponibilidade_execucao', 'confianca_dado', 'l
 // pesquisa avulsa, funcionalidades ou integração) antes do primeiro contato.
 export const INTEREST_VALUES = ['conhecer', 'plano', 'funcionalidade', 'integracao', 'pesquisa'] as const;
 export const PLAN_VALUES = ['starter', 'essential', 'professional', 'nao_sei'] as const;
-export const FEATURE_VALUES = ['tempo_real', 'estimado', 'historico', 'giro_preco', 'distribuicao', 'insights', 'alertas', 'exportacoes'] as const;
+export const FEATURE_VALUES = ['territorio', 'tempo_real', 'estimado', 'historico', 'giro_preco', 'distribuicao', 'insights', 'alertas', 'exportacoes'] as const;
 
 export type Interest = { interest: string; plan?: string; features?: string[] };
 
@@ -70,6 +70,7 @@ export function interestFromSearch(search: string): Interest | null {
   }
   const MAP: Record<string, Interest> = {
     planos: { interest: 'plano' },
+    'funcionalidade-territorio': { interest: 'funcionalidade', features: ['territorio'] },
     pesquisas: { interest: 'pesquisa' },
     localizador: { interest: 'funcionalidade', features: ['tempo_real'] },
     funcionalidades: { interest: 'funcionalidade' },

@@ -1065,6 +1065,7 @@ export const offerPt = {
       label: "Quais funcionalidades interessam?",
       hint: "Marque quantas precisar.",
       options: [
+        { value: "territorio", label: "Território" },
         { value: "tempo_real", label: "Estoque em tempo real" },
         { value: "estimado", label: "Estoque estimado" },
         { value: "historico", label: "Histórico e visões salvas" },
