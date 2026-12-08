@@ -64,8 +64,9 @@ export const home2En = {
       ]
     },
     labs: {
-      "title": "Brands Dinn can serve",
-      "lead": "Client labs and what changed for them.",
+      "title": "What do the data reveal about your laboratory’s market?",
+      "lead": "Find your laboratory below and discover how Dinn can help your team spot opportunities in the pharmacy channel.",
+      "contact": "Can’t find your laboratory? Talk to us.",
       "all": "See all",
       "client": "See the case",
       "page": {

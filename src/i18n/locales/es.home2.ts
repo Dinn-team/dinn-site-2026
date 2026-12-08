@@ -64,8 +64,9 @@ export const home2Es = {
       ]
     },
     labs: {
-      "title": "Marcas que Dinn puede atender",
-      "lead": "Laboratorios clientes y lo que cambió para ellos.",
+      "title": "¿Qué revelan los datos sobre el mercado de tu laboratorio?",
+      "lead": "Encuentra tu laboratorio abajo y descubre cómo Dinn puede ayudar a tu equipo a identificar oportunidades en el canal farmacéutico.",
+      "contact": "¿No encuentras tu laboratorio? Habla con nosotros.",
       "all": "Ver todos",
       "client": "Ver el caso",
       "page": {
