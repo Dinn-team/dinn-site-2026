@@ -81,6 +81,7 @@ export function QuemAtende2({ labs }: { labs: Lab[] }) {
       </div>
       <div className="h2-wrap">
         <p className="lb-home-more"><a className="h2-link" href="/clientes">{t('home2.labs.all')} <ArrowRight size={15} aria-hidden="true" /></a></p>
+        <p className="lb-home-more"><a className="h2-link" href="/contato">{t('home2.labs.contact')} <ArrowRight size={15} aria-hidden="true" /></a></p>
       </div>
     </section>
   );
