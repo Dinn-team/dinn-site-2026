@@ -9,6 +9,8 @@ export type FeatureUi = {
   nav: { como: string; dinn: string; onde: string; dentro: string; ler: string; faz: string; usar: string; junto: string; duvidas: string };
   seeHow: string;
   illustrative: string;
+  /** Legenda das telas reais com mapa (Território). */
+  illustrativeMap: string;
   howTitle: string;
   whoUses: string;
   dinnLabel: string;
@@ -34,6 +36,7 @@ export const UI: Record<Language, FeatureUi> = {
     nav: { como: 'Como funciona', dinn: 'Pergunte ao Dinn', onde: 'Onde aparece', dentro: 'Por dentro', ler: 'Como ler', faz: 'O que faz e não faz', usar: 'Como usar', junto: 'Junto com outras', duvidas: 'Dúvidas' },
     seeHow: 'Ver como funciona →',
     illustrative: 'Dados e nomes ilustrativos.',
+    illustrativeMap: 'Dados e nomes ilustrativos. Mapa: © OpenStreetMap.',
     howTitle: 'Como funciona',
     whoUses: 'Quem usa',
     dinnLabel: 'Dinn, o assistente da plataforma',
@@ -57,6 +60,7 @@ export const UI: Record<Language, FeatureUi> = {
     nav: { como: 'How it works', dinn: 'Ask Dinn', onde: 'Where it appears', dentro: 'Inside', ler: 'How to read', faz: 'What it does', usar: 'How to use', junto: 'Related features', duvidas: 'FAQ' },
     seeHow: 'See how it works →',
     illustrative: 'Illustrative data and names.',
+    illustrativeMap: 'Illustrative data and names. Map: © OpenStreetMap.',
     howTitle: 'How it works',
     whoUses: 'Who uses it',
     dinnLabel: 'Dinn, the platform assistant',
@@ -80,6 +84,7 @@ export const UI: Record<Language, FeatureUi> = {
     nav: { como: 'Cómo funciona', dinn: 'Pregunta a Dinn', onde: 'Dónde aparece', dentro: 'Por dentro', ler: 'Cómo leer', faz: 'Qué hace y qué no', usar: 'Cómo usar', junto: 'Funciones relacionadas', duvidas: 'Preguntas' },
     seeHow: 'Ver cómo funciona →',
     illustrative: 'Datos y nombres ilustrativos.',
+    illustrativeMap: 'Datos y nombres ilustrativos. Mapa: © OpenStreetMap.',
     howTitle: 'Cómo funciona',
     whoUses: 'Quién la usa',
     dinnLabel: 'Dinn, el asistente de la plataforma',

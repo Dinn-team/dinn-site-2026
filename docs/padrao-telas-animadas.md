@@ -3,6 +3,8 @@
 Use este padrão em toda página que mostra uma tela do produto: home, Plataforma, funcionalidades, Soluções, Suporte e páginas novas.
 Base: prints reais em `referencia-plataforma/` (fora do git) e a skill `motion-de-produto` (ver `docs/motion-de-produto-skill.md`).
 
+Exceção: o **Território** usa telas reais capturadas e vídeo, não o RealKit. Ver `rules/DESIGN_SYSTEM_V2.md`, seção 10.12.
+
 ## Peças
 
 | Peça | Arquivo | Para quê |

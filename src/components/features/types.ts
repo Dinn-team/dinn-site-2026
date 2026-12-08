@@ -6,7 +6,17 @@
 export type ScreenKey = 'rupture' | 'turn' | 'price' | 'locator' | 'market' | 'opps' | 'dist' | 'dinn';
 
 /** Uma tela parada: a fase da demo e o alvo que a câmera enquadra. Sem `to`, mostra a tela inteira. */
-export type Shot = { screen: ScreenKey; phase: number; to?: string };
+export type ScreenShot = { screen: ScreenKey; phase: number; to?: string };
+
+/**
+ * Tela real capturada do portal, com o mundo de demonstração (Território, DS v2 10.12): a foto e, se houver,
+ * um trecho curto sem som que roda em laço. Use quando a tela não cabe no RealKit.
+ */
+export type CaptureShot = { capture: string; alt: string; clip?: string };
+
+export type Shot = ScreenShot | CaptureShot;
+
+export const isCapture = (s: Shot): s is CaptureShot => 'capture' in s;
 
 export type Door = {
   title: string;
@@ -31,6 +41,8 @@ export type FeatureContent = {
   slug: string;
   meta: { title: string; description: string };
   hero: { title: string; sub: string; note: string };
+  /** Vídeo de capa no lugar da tela em laço (Território: a apresentação guiada gravada). */
+  video?: { label: string; captions: string; chapters: string };
   steps: { title: string; text: string }[];
   /** Seção "Pergunte ao Dinn": a conversa animada e as perguntas de exemplo. */
   dinn: { lead: string; prompts: string[]; turns: ChatTurn[] };

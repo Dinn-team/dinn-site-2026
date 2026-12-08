@@ -111,3 +111,14 @@
 }
 .fx-doors.is-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1000px) { .fx-doors.is-3 { grid-template-columns: 1fr; } }
+
+/* Território: telas reais capturadas (DS v2, 10.12) e o vídeo da apresentação, gravado em 16:9. */
+.fx-capture img, .fx-capture video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; }
+.tv-stage { overflow: hidden; background: #f7f7f8 center / cover; }
+.tv-clip { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; transform-origin: 78% 30%; animation: tv-cam 13.2s cubic-bezier(.65, 0, .35, 1) infinite; }
+/* Câmera sobre a gravação, como nas outras telas: abre inteira, aproxima o cartão de sinais, abre de novo. */
+@keyframes tv-cam { 0%, 12% { transform: scale(1); } 34%, 48% { transform: scale(1.28); } 62%, 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .tv-clip { animation: none; } }
+.h2 .sl2-media.tv-media { max-height: none; justify-items: center; }
+.tv-media .sl2-screen.tv-frame { position: relative; width: min(100%, 1040px); aspect-ratio: 16 / 9; background: #f7f7f8; }
+.tv-frame .hv-video { background: #f7f7f8; }

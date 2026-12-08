@@ -74,7 +74,7 @@ export function PinStages({ id, title, sub, stages, slug }: { id: string; title:
               ))}
             </ul>
             <div className="sp2-pinshot fx-pinshot" style={{ backgroundImage: gradUrl(featureGrad(slug, 'stage', idx)) }}>
-              <div key={`${idx}-${stage.shot.screen}`} className="sp2-slide">
+              <div key={`${idx}-${'screen' in stage.shot ? stage.shot.screen : stage.shot.capture}`} className="sp2-slide">
                 <ShotView shot={stage.shot} eager />
               </div>
             </div>

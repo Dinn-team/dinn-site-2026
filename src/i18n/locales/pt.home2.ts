@@ -9,6 +9,15 @@ export const home2Pt = {
       play: "Assistir ao vídeo da Dinn",
       soon: "Vídeo em breve"
     },
+    territory: {
+      title: "Território: veja onde agir",
+      sub: "Um mapa com ruptura, giro, preço, demanda e concorrência. Peça ao Dinn e ele move o mapa.",
+      link: "Conhecer o Território",
+      play: "Assistir à apresentação do Território",
+      captions: "Português",
+      chapters: "Capítulos",
+      caption: "Dados e nomes ilustrativos. Mapa: © OpenStreetMap."
+    },
     customers: {
       title: "Clientes",
       story: "História de cliente",
@@ -16,15 +25,16 @@ export const home2Pt = {
     },
     features: {
       title: "Como a Dinn funciona",
-      sub: "Dez funcionalidades. Uma visão do canal.",
+      sub: "Onze funcionalidades. Uma visão do canal.",
       more: "Saiba mais",
       items: [
+        { id: "territorio", name: "Território", text: "Veja no mapa onde agir, farmácia por farmácia. Peça ao Dinn e ele move o mapa." },
         { id: "ruptura", name: "Ruptura", text: "Veja onde falta produto e quais lojas verificar primeiro." },
         { id: "giro", name: "Giro", text: "Veja o giro por loja e onde o estoque não se mexe." },
         { id: "preco", name: "Preço", text: "Veja o preço observado em cada loja." },
         { id: "localizador", name: "Localizador de Produtos", text: "Encontre as lojas que têm o seu produto. Dado diário ou ao vivo." },
         { id: "mercado", name: "Mercado", text: "Compare o seu laboratório com os concorrentes nas mesmas lojas." },
-        { id: "oportunidades", name: "Oportunidades", text: "Veja em que território a categoria cresce e você perde espaço." },
+        { id: "oportunidades", name: "Oportunidades", text: "Veja em que região a categoria cresce e você perde espaço." },
         { id: "distribuicao", name: "Distribuição", text: "Cruze o estoque do distribuidor com a disponibilidade nas lojas." },
         { id: "dinn", name: "Dinn", text: "Delegue acompanhamentos. O Dinn prepara o trabalho e chama você quando precisa decidir." },
         { id: "conecta", name: "Dinn Conecta", text: "Leve os dados da Dinn ao seu BI, à sua IA e às suas integrações." },

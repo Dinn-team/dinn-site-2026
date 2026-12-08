@@ -1,0 +1,19 @@
+'use client';
+
+// SÓ PARA GRAVAÇÃO LOCAL (vídeo do site). Nunca vai para o repositório do portal.
+// A apresentação guiada de verdade, com o mundo de demonstração. Nenhum pedido de dado sai do navegador.
+import * as React from 'react';
+import dynamic from 'next/dynamic';
+import { InsightsProvider } from '@/contexts/InsightsContext';
+
+const TerritoryTour = dynamic(() => import('@/components/territorio/onboarding/TerritoryTour'), { ssr: false });
+
+export default function CapturaApresentacao() {
+  return (
+    <InsightsProvider>
+      <div style={{ height: '100vh', display: 'flex', flexDirection: 'column' }}>
+        <TerritoryTour userKey={null} onClose={() => undefined} onFinish={() => undefined} />
+      </div>
+    </InsightsProvider>
+  );
+}

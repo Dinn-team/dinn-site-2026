@@ -9,6 +9,15 @@ export const home2Es = {
       play: "Ver el video de Dinn",
       soon: "Video próximamente"
     },
+    territory: {
+      title: "Territorio: ve dónde actuar",
+      sub: "Un mapa con quiebre, rotación, precio, demanda y competencia. Pídelo a Dinn y Dinn mueve el mapa.",
+      link: "Conocer Territorio",
+      play: "Ver la presentación de Territorio",
+      captions: "Español",
+      chapters: "Capítulos",
+      caption: "Datos y nombres ilustrativos. Mapa: © OpenStreetMap."
+    },
     customers: {
       title: "Clientes",
       story: "Historia de cliente",
@@ -16,9 +25,10 @@ export const home2Es = {
     },
     features: {
       title: "Cómo funciona Dinn",
-      sub: "Diez funcionalidades. Una vista del canal.",
+      sub: "Once funcionalidades. Una vista del canal.",
       more: "Más información",
       items: [
+        { id: "territorio", name: "Territorio", text: "Ve en el mapa dónde actuar, farmacia por farmacia. Pídelo a Dinn y Dinn mueve el mapa." },
         { id: "ruptura", name: "Quiebre", text: "Ve dónde falta producto y qué tiendas verificar primero." },
         { id: "giro", name: "Rotación", text: "Ve la rotación por tienda y dónde el inventario no se mueve." },
         { id: "preco", name: "Precio", text: "Ve el precio observado en cada tienda." },

@@ -4,7 +4,7 @@
 // nenhuma porta, etapa, herói ou conversa repete o degradê dentro da página nem entre funcionalidades.
 
 const PALETTE = ['web/roxo-noite', 'web/azul-noite', 'web/verde-noite', 'web/laranja-noite', 'web/vinho-noite', 'web/grafite', 'g11', 'g08'] as const;
-const ORDER = ['ruptura', 'giro', 'preco', 'localizador', 'mercado', 'oportunidades', 'distribuicao'];
+const ORDER = ['ruptura', 'giro', 'preco', 'localizador', 'mercado', 'oportunidades', 'distribuicao', 'territorio'];
 const START = { door: 0, stage: 4, hero: 7, dinn: 5 } as const;
 
 export type GradKind = keyof typeof START;

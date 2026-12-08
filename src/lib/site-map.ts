@@ -41,9 +41,10 @@ export const PATHS = {
 export const areaPath = (slug: string) => `/solucoes/${slug}`;
 export const guidePath = (slug: string) => `${PATHS.resources}/${slug}`;
 
-// As dez funcionalidades do Dinn. As oito com tela têm página em
+// As onze funcionalidades do Dinn, com o Território em primeiro. As nove com tela têm página em
 // /funcionalidades/<slug>. Dinn Conecta (com as integrações) usa /produtos/conecta e o Suporte usa /suporte.
 export const FEATURE_SLUGS = [
+  'territorio',
   'ruptura',
   'giro',
   'preco',

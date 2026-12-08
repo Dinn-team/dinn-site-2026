@@ -9,6 +9,15 @@ export const home2En = {
       play: "Play the Dinn video",
       soon: "Video coming soon"
     },
+    territory: {
+      title: "Territory: see where to act",
+      sub: "One map with stock-out, sell-through, price, demand and competition. Ask Dinn and Dinn moves the map.",
+      link: "See Territory",
+      play: "Watch the Territory presentation",
+      captions: "English",
+      chapters: "Chapters",
+      caption: "Illustrative data and names. Map: © OpenStreetMap."
+    },
     customers: {
       title: "Customers",
       story: "Customer story",
@@ -16,9 +25,10 @@ export const home2En = {
     },
     features: {
       title: "How Dinn works",
-      sub: "Ten features. One view of the channel.",
+      sub: "Eleven features. One view of the channel.",
       more: "Learn more",
       items: [
+        { id: "territorio", name: "Territory", text: "See on the map where to act, pharmacy by pharmacy. Ask Dinn and Dinn moves the map." },
         { id: "ruptura", name: "Stock-out", text: "See where products are missing and which stores to check first." },
         { id: "giro", name: "Sell-through", text: "See sell-through by store and where stock does not move." },
         { id: "preco", name: "Price", text: "See the price observed in each store." },

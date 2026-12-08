@@ -138,7 +138,7 @@ Cada página interna passa a seguir este fluxo:
 4. **Fechamento:** o chat flutuante já cobre dúvidas. Termine com o rodapé global.
 5. Migrar uma página por vez, junto com o texto em STE.
 
-Estado das páginas (atualize ao migrar): home ✅ · plataforma ✅ · funcionalidades ✅ (9 funcionalidades, 8 páginas, 03/11/2026) · soluções ✅ (+6 áreas ✅, 03/11/2026) · clientes ✅ · recursos (blog, casos, novidades, comparativos) · planos ✅ · confiança ✅ · sobre ✅ · contato ✅ · integrações · cobertura · pesquisas ✅.
+Estado das páginas (atualize ao migrar): Território ✅ (08/12/2026, seção 10.12) · home ✅ · plataforma ✅ · funcionalidades ✅ (9 funcionalidades, 8 páginas, 03/11/2026) · soluções ✅ (+6 áreas ✅, 03/11/2026) · clientes ✅ · recursos (blog, casos, novidades, comparativos) · planos ✅ · confiança ✅ · sobre ✅ · contato ✅ · integrações · cobertura · pesquisas ✅.
 Migradas depois: termos, privacidade e cookies, suporte (`LegalPage.astro`: índice lateral ou duas colunas), recursos, novidades, comparativos, casos (galeria) e blog. Suporte refeito do zero a partir de `dinn-manager-app/docs/suporte` (`src/components/support/*`: maquetes do portal em `.pt`, demonstrações animadas em `demos.tsx`, textos em `content.ts`; flag `ZOE_LIVE` a confirmar). Casos de uso (galeria e detalhe) ✅ em 03/11/2026, pelo padrão da seção 10. Ainda no layout antigo: guias (`/recursos/[slug]`) e artigo do blog.
 
 ### Maquetes animadas do produto (Suporte)
@@ -243,6 +243,7 @@ Para texto escuro (fechamento, cartão claro) use `g10` (amarelo), `g03` ou `lil
 
 ### 10.7 Plataforma e Funcionalidades (/plataforma, /funcionalidades e /funcionalidades/<id>)
 
+- **Território em primeiro (decisão do Renan, 08/12/2026).** É a funcionalidade principal: primeira no menu, no rodapé, na home, na Plataforma e nas listas. São onze funcionalidades: Território, as nove abaixo e o Suporte. Regras do vídeo e das telas dele em 10.12.
 - **As nove funcionalidades (decisão do Renan, 03/11/2026):** Ruptura, Giro, Preço, Localizador de Produtos, Mercado, Oportunidades, Distribuição, Dinn e Dinn Conecta. Não liste outras. Dinn junta o antigo Dinn e o Dinn Activities (a página aguarda a spec do Renan). Dinn Conecta junta as integrações (arquivo, API, BI, MCP) e leva a `/produtos/conecta`. A tela do Conecta (home, Plataforma e lista) não é uma tela do Dinn: é o mapa de conexões da página do Conecta, com os sinais em loop (`ConnectionMapDemo` em `offer/ConnectionMap.tsx`).
 - Fonte única: `features.items` (página e lista) e `home2.features.items` (home, menu Plataforma e rodapé), nos 3 idiomas, na mesma ordem. `/solucoes` ("Por funcionalidade") usa a mesma lista.
 - Código: `src/components/site/PlatformV2.tsx`, `src/components/site/FeaturesV2.tsx`, telas novas em `src/components/site/FeatureDemos.tsx`, estilos em `src/styles/site-features2.css` (prefixos `pf2-`, `ft2-` e `fd-` dentro das telas).
@@ -454,3 +455,14 @@ As sete funcionalidades com tela (Ruptura, Giro, Preço, Localizador, Mercado, O
 - **Página.** Palco escuro das apresentações (`.pr-band`): voltar, meta, título (h1), subtítulo e o botão **Baixar o estudo completo**. Abaixo, ainda no palco, a faixa da amostra: páginas A4 lado a lado, setas, deslizar, e clique abre a página grande. O último item da faixa diz quantas páginas faltam e leva ao download. Abaixo do palco: resumo em texto (busca e leitura), palavras-chave, nota de escopo com o revisor, fechamento para `/pesquisas` e "Outros estudos".
 - **Download.** Todo botão com `data-study-download` abre o mesmo modal (uma ilha por página). Quatro campos: nome, empresa, função (mesma lista do `/contato`) e e-mail corporativo, mais o idioma do arquivo. O botão só fica ativo com os 4 válidos. O envio usa o mesmo formulário do HubSpot do `/contato` (fluxo de atendimento nível 1 da Lia), com `dinn_conteudo_origem = relatorios-estudos-de-mercado:<slug>` e `dinn_contexto_pedido` dizendo qual estudo e idioma. Com o HubSpot aceitando, o PDF baixa no aparelho. Em produção, falha no envio mostra erro e não libera o arquivo.
 - **Arquivo completo.** O PDF fica em pasta com token, fora do `robots.txt` (`Disallow: /estudos/arquivos/`). O endereço está no código da página: quem procura acha. É uma barreira de cadastro, não um cofre.
+
+### 10.12 Território: telas reais capturadas e vídeo de capa (08/12/2026)
+
+Exceção à regra "tela redesenhada e animada" (10.7 e `docs/padrao-telas-animadas.md`). O mapa do Território (globo 3D, mancha de calor, prédios) não cabe no RealKit. Aprovada pelo Renan.
+
+- **Fonte única:** a apresentação guiada do portal, gravada da tela real com o mundo de demonstração. Como gravar: `docs/territorio-captura.md`.
+- **Vídeo de capa:** `FeatureVideo` (`src/components/features/FeatureVideo.tsx`). A janela do vídeo fica sempre sobre o degradê, como as telas do produto (`sl2-media` + `sl2-screen`): nunca de borda a borda. Prévia muda em laço, play redondo, vídeo com narração, legendas e capítulos no idioma do site. Formato 16:9 também no celular. Usado na página do Território, na home e na /plataforma.
+- **Telas das seções:** foto e trecho curto sem som (`CaptureShot` em `features/types.ts`). Nas listas de funcionalidade, `TerritoryDemo` (trecho `tela-*.mp4`: globo com sinais e voo até a farmácia, com a câmera em CSS `tv-cam`).
+- **Home:** seção `Territory2` depois da faixa de clientes e antes de "Como a Dinn funciona".
+- **Legenda obrigatória:** "Dados e nomes ilustrativos. Mapa: © OpenStreetMap."
+- **Não afirmar:** tempo real para todas as lojas, venda real, projeção (está em validação no portal), voz e busca de endereço (dependem de chave em produção).
