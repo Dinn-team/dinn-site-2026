@@ -65,6 +65,7 @@ export const offerEn = {
       title: "By feature",
       intro: "Use this when you know what you need.",
       items: [
+        { label: "Territory", text: "See on the map where to act, pharmacy by pharmacy.", href: "/funcionalidades/territorio" },
         { label: "Stock-out", text: "See where products are missing and which stores to check first.", href: "/funcionalidades/ruptura" },
         { label: "Sell-through", text: "See how fast products sell and where stock does not move.", href: "/funcionalidades/giro" },
         { label: "Price", text: "See the price observed in each store and chain.", href: "/funcionalidades/preco" },
@@ -369,6 +370,7 @@ export const offerEn = {
       otherTitle: "Other features",
       caption: "Illustrative data and names.",
       screens: {
+        territorio: "Territory",
         ruptura: "Home",
         giro: "Home and Locator",
         preco: "Locator and Home",
@@ -381,6 +383,16 @@ export const offerEn = {
       }
     },
     items: [
+      {
+        id: "territorio", name: "Territory", kind: "produto",
+        problem: "Where must I act first, and why?",
+        input: "State, city, neighborhood, Brick or radius. Product, market or chain.",
+        action: "Select the area on the map or ask Dinn. The map shows the signals and the indicators.",
+        output: "Risk, opportunity and competition signals, scores from 0 to 100 and priorities by pharmacy.",
+        decision: "Where the team acts first.",
+        limit: "Stock is from the previous day (D-1). Temperature, Competition, sell-through and share are estimates.",
+        href: "/solucoes/trade-kam-campo"
+      },
       {
         id: "ruptura", name: "Stock-out", kind: "produto",
         problem: "Which product is missing, and where do I start to check?",
@@ -433,10 +445,10 @@ export const offerEn = {
       },
       {
         id: "oportunidades", name: "Opportunities", kind: "produto",
-        problem: "In which territory does the category grow while I lose share?",
+        problem: "In which region does the category grow while I lose share?",
         input: "Question, market, state, city or Brick, and period.",
-        action: "Select the question. Dinn colors the map and sorts the territories by the signal.",
-        output: "Territories with share, category change and comparable stores.",
+        action: "Select the question. Dinn colors the map and sorts the regions by the signal.",
+        output: "Regions with share, category change and comparable stores.",
         decision: "Where to investigate first, and with which team.",
         limit: "Sales are estimated from stock movement. The share change has a margin of plus or minus 1.3 p.p.",
         href: "/solucoes/inteligencia-pricing"

@@ -64,6 +64,7 @@ export const offerPt = {
       title: "Por funcionalidade",
       intro: "Use quando você sabe o que precisa.",
       items: [
+        { label: "Território", text: "Veja no mapa onde agir, farmácia por farmácia.", href: "/funcionalidades/territorio" },
         { label: "Ruptura", text: "Veja onde falta produto e quais lojas verificar primeiro.", href: "/funcionalidades/ruptura" },
         { label: "Giro", text: "Veja a velocidade de venda e onde o estoque não se mexe.", href: "/funcionalidades/giro" },
         { label: "Preço", text: "Veja o preço observado em cada loja e rede.", href: "/funcionalidades/preco" },
@@ -368,6 +369,7 @@ export const offerPt = {
       otherTitle: "Outras funcionalidades",
       caption: "Dados e nomes ilustrativos.",
       screens: {
+        territorio: "Território",
         ruptura: "Início",
         giro: "Início e Localizador",
         preco: "Localizador e Início",
@@ -380,6 +382,16 @@ export const offerPt = {
       }
     },
     items: [
+      {
+        id: "territorio", name: "Território", kind: "produto",
+        problem: "Onde eu devo agir primeiro, e por quê?",
+        input: "Estado, cidade, bairro, Brick ou raio. Produto, mercado ou rede.",
+        action: "Escolha o recorte no mapa ou peça ao Dinn. O mapa mostra os sinais e os indicadores.",
+        output: "Sinais de risco, oportunidade e concorrência, notas de 0 a 100 e prioridades por farmácia.",
+        decision: "Onde o time age primeiro.",
+        limit: "O estoque é do dia anterior (D-1). Temperatura, Concorrência, giro e participação são estimados.",
+        href: "/solucoes/trade-kam-campo"
+      },
       {
         id: "ruptura", name: "Ruptura", kind: "produto",
         problem: "Qual produto está faltando, e por onde começo a verificar?",
@@ -432,10 +444,10 @@ export const offerPt = {
       },
       {
         id: "oportunidades", name: "Oportunidades", kind: "produto",
-        problem: "Em que território a categoria cresce e eu perco espaço?",
+        problem: "Em que região a categoria cresce e eu perco espaço?",
         input: "Pergunta, mercado, estado, cidade ou Brick e período.",
-        action: "Escolha a pergunta. A Dinn colore o mapa e ordena os territórios pelo sinal.",
-        output: "Territórios com participação, variação da categoria e lojas comparáveis.",
+        action: "Escolha a pergunta. A Dinn colore o mapa e ordena as regiões pelo sinal.",
+        output: "Regiões com participação, variação da categoria e lojas comparáveis.",
         decision: "Onde investigar primeiro, e com que time.",
         limit: "A venda é estimada pelo movimento de estoque. A variação de participação tem margem de mais ou menos 1,3 p.p.",
         href: "/solucoes/inteligencia-pricing"

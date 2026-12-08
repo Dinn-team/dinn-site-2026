@@ -12,6 +12,7 @@ import { useTranslation } from '@/i18n/useTranslation';
 import { contactUrl } from '@/lib/links';
 import { areaPath, featurePath, PATHS } from '@/lib/site-map';
 import { featureGrad } from './gradients';
+import { FeatureVideo } from './FeatureVideo';
 import { DinnChat } from './DinnChat';
 import { PinStages } from './PinStages';
 import { UI } from './ui';
@@ -91,10 +92,14 @@ export function FeatureDeepPage({ c: pt }: { c: FeatureContent }) {
               </div>
             </div>
           </div>
-          <div className="h2-media sl2-media" style={{ backgroundImage: gradUrl(featureGrad(c.slug, 'hero')) }}>
-            <div className="sl2-screen">{Demo && <ProductScreen demo={Demo} />}</div>
-          </div>
-          <p className="ft2-caption">{ui.illustrative}</p>
+          {c.video ? (
+            <FeatureVideo lang={lang} label={c.video.label} captionsLabel={c.video.captions} chaptersLabel={c.video.chapters} background={gradUrl(featureGrad(c.slug, 'hero'))} />
+          ) : (
+            <div className="h2-media sl2-media" style={{ backgroundImage: gradUrl(featureGrad(c.slug, 'hero')) }}>
+              <div className="sl2-screen">{Demo && <ProductScreen demo={Demo} />}</div>
+            </div>
+          )}
+          <p className="ft2-caption">{c.video ? ui.illustrativeMap : ui.illustrative}</p>
         </div>
       </header>
 

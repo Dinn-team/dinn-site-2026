@@ -7,16 +7,16 @@ export const oportunidades: FeatureContent = {
   slug: 'oportunidades',
   meta: {
     title: 'Oportunidades | Dinn',
-    description: 'Veja em que território a categoria cresce e o seu laboratório perde espaço. Mapa por estado, cidade e Brick, com venda estimada.',
+    description: 'Veja em que região a categoria cresce e o seu laboratório perde espaço. Mapa por estado, cidade e Brick, com venda estimada.',
   },
   hero: {
-    title: 'Em que território a categoria cresce e eu perco espaço?',
-    sub: 'Escolha a pergunta. A Dinn colore o mapa por estado e ordena os territórios pelo sinal. Depois abra o estado, a cidade ou o Brick.',
+    title: 'Em que região a categoria cresce e eu perco espaço?',
+    sub: 'Escolha a pergunta. A Dinn colore o mapa por estado e ordena as regiões pelo sinal. Depois abra o estado, a cidade ou o Brick.',
     note: 'A venda é estimada pelo movimento de estoque. A variação de participação tem margem de mais ou menos 1,3 p.p.',
   },
   steps: [
     { title: 'Escolha a pergunta e o recorte', text: 'Defina mercado, região, rede e período de 7, 30, 60 ou 90 dias. Depois escolha uma entre três perguntas.' },
-    { title: 'Leia o mapa e os territórios', text: 'Cada estado ganha um sinal. A tabela ordena os territórios e mostra a base de cada número.' },
+    { title: 'Leia o mapa e as regiões', text: 'Cada estado ganha um sinal. A tabela ordena as regiões e mostra a base de cada número.' },
     { title: 'Abra o detalhe e investigue', text: 'Veja redes, lojas, concorrência, histórico e projeção. Peça até 5 ações curtas ao Dinn.' },
   ],
   doors: {
@@ -53,7 +53,7 @@ export const oportunidades: FeatureContent = {
     ],
   },
   inside: {
-    title: 'O território por dentro',
+    title: 'A região por dentro',
     sub: 'Role para ver cada etapa.',
     stages: [
       {
@@ -140,7 +140,7 @@ export const oportunidades: FeatureContent = {
   },
   related: {
     title: 'Junto com outras funcionalidades',
-    intro: 'Oportunidades aponta o território. As outras funcionalidades ajudam a entender o motivo.',
+    intro: 'Oportunidades aponta a região. As outras funcionalidades ajudam a entender o motivo.',
     items: [
       { slug: 'mercado', name: 'Mercado', text: 'Para ver a participação por laboratório e as lojas onde só o concorrente vende.' },
       { slug: 'ruptura', name: 'Ruptura', text: 'Para ver se a perda de espaço vem de produto em falta.' },

@@ -31,6 +31,7 @@ const reveal = (i = 0) => ({
 /** Áreas (soluções) em que cada funcionalidade atua. A primeira dá o degradê. */
 // 'all' = todos os times usam: a página mostra "Todos os times" com link para /solucoes.
 export const FEATURE_AREAS: Record<string, string[] | 'all'> = {
+  territorio: ['trade-kam-campo', 'inteligencia-pricing', 'marketing-lancamentos'],
   ruptura: 'all',
   giro: 'all',
   preco: 'all',

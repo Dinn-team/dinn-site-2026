@@ -10,13 +10,13 @@ export const content: FeatureContent = {
     description: 'See where the category grows and your lab loses share. Map by state, city and Brick, with estimated sales.',
   },
   hero: {
-    title: 'In which territory does the category grow while I lose share?',
-    sub: 'Select the question. Dinn colors the map by state and sorts the territories by signal. Then open the state, the city or the Brick.',
+    title: 'In which region does the category grow while I lose share?',
+    sub: 'Select the question. Dinn colors the map by state and sorts the regions by signal. Then open the state, the city or the Brick.',
     note: 'Sales are estimated from stock movement. Share change has a margin of plus or minus 1.3 pp.',
   },
   steps: [
     { title: 'Select the question and the scope', text: 'Set the market, region, chain and period of 7, 30, 60 or 90 days. Then select one of three questions.' },
-    { title: 'Read the map and the territories', text: 'Each state gets a signal. The table sorts the territories and shows the base of each number.' },
+    { title: 'Read the map and the regions', text: 'Each state gets a signal. The table sorts the regions and shows the base of each number.' },
     { title: 'Open the detail and investigate', text: 'See chains, stores, competitors, history and projection. Ask Dinn for up to 5 short actions.' },
   ],
   doors: {
@@ -53,7 +53,7 @@ export const content: FeatureContent = {
     ],
   },
   inside: {
-    title: 'The territory up close',
+    title: 'The region up close',
     sub: 'Scroll to see each stage.',
     stages: [
       {
@@ -140,7 +140,7 @@ export const content: FeatureContent = {
   },
   related: {
     title: 'Together with other features',
-    intro: 'Opportunities points to the territory. The other features help you find the reason.',
+    intro: 'Opportunities points to the region. The other features help you find the reason.',
     items: [
       { slug: 'mercado', name: 'Market', text: 'See share by lab and the stores where only the competitor sells.' },
       { slug: 'ruptura', name: 'Stock-out', text: 'See if the loss of share comes from a missing product.' },

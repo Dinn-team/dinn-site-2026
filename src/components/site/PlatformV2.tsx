@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useTranslation } from '@/i18n/useTranslation';
+import { FeatureVideo } from '@/components/features/FeatureVideo';
 import { contactUrl } from '@/lib/links';
 import { PATHS } from '@/lib/site-map';
 import { useScrollProgress } from '@/components/home/useScrollProgress';
@@ -9,7 +10,6 @@ import { scrollToStage } from '@/components/home/scroll-to';
 import { ChatWidget2 } from '@/components/home2/ChatWidget2';
 import { ClosingCard, H2Head } from './PageShell';
 import { StageSteps } from './StageSteps';
-import { RuptureDemo } from './RealHomeDemos';
 import { CYCLE_SCREENS } from './FeatureDemos';
 import { ProductScreen } from './ProductScreen';
 import { FeaturePicker, type Feature } from './FeaturesV2';
@@ -87,7 +87,7 @@ function CycleStage() {
 }
 
 export function PlatformPageV2() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const data = (t('platform.data.items') as Info[]) ?? [];
   const features = (t('features.items') as Feature[]) ?? [];
 
@@ -105,10 +105,8 @@ export function PlatformPageV2() {
               </div>
             </div>
           </div>
-          <div className="h2-media sl2-media" style={{ backgroundImage: gradUrl('g08') }}>
-            <div className="sl2-screen"><ProductScreen demo={RuptureDemo} /></div>
-          </div>
-          <p className="ft2-caption">{t('features.page.caption')}</p>
+          <FeatureVideo lang={lang} label={t('home2.territory.play') as string} captionsLabel={t('home2.territory.captions') as string} chaptersLabel={t('home2.territory.chapters') as string} background={gradUrl('g08')} />
+          <p className="ft2-caption">{t('home2.territory.caption')}</p>
         </div>
       </header>
 

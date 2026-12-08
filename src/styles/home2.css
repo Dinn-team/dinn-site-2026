@@ -231,7 +231,7 @@
   .hv-play { width: 68px; height: 68px; }
 }
 
-/* Telas baixas (notebook com a barra do navegador): com dez funcionalidades a lista ainda cabe, com respiro em cima e embaixo. */
+/* Telas baixas (notebook com a barra do navegador): com onze funcionalidades a lista ainda cabe, com respiro em cima e embaixo. */
 @media (min-width: 1025px) and (max-height: 780px) {
   .h2-feat-stage { padding: 92px 0 44px; }
   .h2-head.is-stack.h2-feat-head { margin-bottom: 14px; }

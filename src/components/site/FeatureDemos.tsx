@@ -4,6 +4,7 @@ import { ConnectionMapDemo } from './offer/ConnectionMap';
 import { PriceDemo2, RuptureDemo, TurnDemo } from './RealHomeDemos';
 import { DistributionDemo2, DinnDemo2, LocatorDemo2, MarketDemo2, OpportunitiesDemo2 } from './RealMapDemos';
 import { SupportDemo } from './RealSupportDemo';
+import { TerritoryDemo } from './TerritoryDemo';
 
 // Qual tela do Dinn cada funcionalidade e cada área mostra. As telas são fiéis ao app
 // (RealHomeDemos.tsx, RealMapDemos.tsx e RealSupportDemo.tsx, prints de nov/2026).
@@ -13,6 +14,7 @@ type Demo = (p: DemoProps) => ReactElement;
 
 /** A tela de cada funcionalidade. Dinn Conecta usa o mapa de conexões da página /produtos/conecta. */
 export const FEATURE_DEMO: Record<string, Demo> = {
+  territorio: TerritoryDemo,
   ruptura: RuptureDemo,
   giro: TurnDemo,
   preco: PriceDemo2,
