@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07",
-  "reviewedUntil": "2026-11-24",
+  "updatedAt": "2026-12-09",
+  "reviewedUntil": "2026-12-08",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -1501,6 +1501,586 @@
         "repo": "dinn-site-2026",
         "pr": 25
       }
+    },
+    {
+      "id": "dinn-site-2026-26-1-nova-organizacao-na-pagina-de-recursos",
+      "date": "2026-11-25",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Nova organização na página de Recursos",
+        "en": "Redesigned Resources hub",
+        "es": "Nueva organización en la sección de Recursos"
+      },
+      "summary": {
+        "pt": "A página de recursos agora conta com seis categorias visuais para facilitar o acesso aos conteúdos. Encontre facilmente artigos, apresentações, estudos de mercado, casos de uso e novidades.",
+        "en": "The resources hub now features six visual categories to help you browse content. Easily find articles, presentations, market studies, case studies, and updates.",
+        "es": "La sección de recursos ahora cuenta con seis categorías visuales para facilitar el acceso al contenido. Encuentre fácilmente artículos, presentaciones, estudios de mercado, casos de uso y novedades."
+      },
+      "highlights": {
+        "pt": [
+          "Acesso direto a apresentações e estudos de mercado",
+          "Navegação aprimorada com novas ilustrações",
+          "Conteúdos disponíveis em três idiomas"
+        ],
+        "en": [
+          "Direct access to presentations and market studies",
+          "Improved navigation with new visual elements",
+          "Content available in three languages"
+        ],
+        "es": [
+          "Acceso directo a presentaciones y estudios de mercado",
+          "Navegación mejorada con nuevos elementos visuales",
+          "Contenido disponible en tres idiomas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 26
+      }
+    },
+    {
+      "id": "dinn-site-2026-26-2-melhorias-no-envio-de-formularios-e-mate",
+      "date": "2026-11-25",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Melhorias no envio de formulários e materiais",
+        "en": "Faster form and material access submissions",
+        "es": "Mejoras en el envío de formularios y materiales"
+      },
+      "summary": {
+        "pt": "O envio de mensagens na página de contato e o acesso a estudos ficaram mais rápidos e estáveis. A experiência foi aprimorada especialmente para quem usa o preenchimento automático do navegador.",
+        "en": "Sending messages on the contact page and accessing studies is now faster and more reliable. The experience has been optimized especially when using browser autofill.",
+        "es": "El envío de mensajes en la página de contacto y el acceso a estudios ahora son más rápidos y estables. Se mejoró la experiencia especialmente para quienes usan el autocompletado del navegador."
+      },
+      "highlights": {
+        "pt": [
+          "Envio mais rápido com preenchimento automático",
+          "Maior confiabilidade no recebimento das solicitações"
+        ],
+        "en": [
+          "Faster submission when using autofill",
+          "Greater reliability in request processing"
+        ],
+        "es": [
+          "Envío más rápido con autocompletado",
+          "Mayor fiabilidad en el procesamiento de solicitudes"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 26
+      }
+    },
+    {
+      "id": "dinn-manager-app-259-1-acesso-liberado-ao-dinn-insights",
+      "date": "2026-11-25",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Acesso liberado ao Dinn Insights",
+        "en": "Access unlocked to Dinn Insights",
+        "es": "Acceso habilitado a Dinn Insights"
+      },
+      "summary": {
+        "pt": "O Dinn Insights agora está disponível no menu principal para todos os usuários da plataforma. Quem tem acesso ao módulo de Oportunidades também pode utilizar recursos inteligentes integrados à tela.",
+        "en": "Dinn Insights is now available in the main menu for all platform users. Those with access to the Opportunities module can also use intelligent features integrated into the screen.",
+        "es": "Dinn Insights ahora está disponible en el menú principal para todos los usuarios de la plataforma. Quienes tienen acceso al módulo de Oportunidades también pueden utilizar funciones inteligentes integradas en la pantalla."
+      },
+      "highlights": {
+        "pt": [
+          "Dinn Insights liberado para todos os usuários no menu",
+          "Recursos inteligentes disponíveis na área de Oportunidades"
+        ],
+        "en": [
+          "Dinn Insights available to all users in the menu",
+          "Intelligent features available in the Opportunities section"
+        ],
+        "es": [
+          "Dinn Insights disponible para todos los usuarios en el menú",
+          "Funciones inteligentes disponibles en el área de Oportunidades"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 259
+      }
+    },
+    {
+      "id": "dinn-site-2026-28-1-atualizacao-visual-das-demonstracoes-no-",
+      "date": "2026-11-26",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Atualização visual das demonstrações no site",
+        "en": "Visual update across website demos",
+        "es": "Actualización visual de las demostraciones en el sitio"
+      },
+      "summary": {
+        "pt": "Padronizamos as cores e elementos visuais em todas as demonstrações de produtos e páginas do site. A navegação agora conta com maior harmonia e consistência estética.",
+        "en": "We standardized colors and visual elements across product demonstrations and website pages. Browsing now feels more harmonious and visually consistent.",
+        "es": "Estandarizamos los colores y elementos visuales en todas las demostraciones de producto y páginas del sitio. La navegación ahora cuenta con mayor armonía y consistencia estética."
+      },
+      "highlights": {
+        "pt": [
+          "Cores alinhadas nas demonstrações interativas da plataforma",
+          "Visual renovado no portal de suporte"
+        ],
+        "en": [
+          "Harmonized colors across interactive platform previews",
+          "Refreshed look on the support portal"
+        ],
+        "es": [
+          "Colores alineados en las demostraciones interactivas de la plataforma",
+          "Diseño renovado en el portal de soporte"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 28
+      }
+    },
+    {
+      "id": "dinn-site-2026-30-1-melhorias-na-visualizacao-de-diagramas-e",
+      "date": "2026-11-30",
+      "area": "site",
+      "status": "published",
+      "title": {
+        "pt": "Melhorias na visualização de diagramas e ilustrações do blog",
+        "en": "Improvements to blog diagrams and illustrations display",
+        "es": "Mejoras en la visualización de diagramas e ilustraciones del blog"
+      },
+      "summary": {
+        "pt": "Os diagramas e ilustrações dos artigos do blog agora contam com tipografia padronizada e maior legibilidade. O tamanho das imagens também foi ajustado para oferecer uma leitura mais confortável em qualquer tela.",
+        "en": "Diagrams and illustrations in blog articles now feature standardized typography and enhanced readability. Image sizing was also adjusted to provide a smoother reading experience on any screen.",
+        "es": "Los diagramas e ilustraciones de los artículos del blog ahora cuentan con tipografía estandarizada y mayor legibilidad. El tamaño de las imágenes también se ajustó para ofrecer una lectura más cómoda en cualquier pantalla."
+      },
+      "highlights": {
+        "pt": [
+          "Tipografia mais nítida e integrada ao padrão visual do site",
+          "Visualização expandida para telas maiores no computador",
+          "Navegação ajustada em celulares sem distorcer a página"
+        ],
+        "en": [
+          "Crisper typography aligned with the site's visual standard",
+          "Expanded view for larger desktop screens",
+          "Adjusted mobile view without distorting the page layout"
+        ],
+        "es": [
+          "Tipografía más nítida e integrada al diseño visual del sitio",
+          "Visualización ampliada para pantallas de computadora",
+          "Navegación adaptada a móviles sin desconfigurar la página"
+        ]
+      },
+      "source": {
+        "repo": "dinn-site-2026",
+        "pr": 30
+      }
+    },
+    {
+      "id": "dinn-manager-app-270-1-suporte-a-novos-formatos-de-planilha-no-",
+      "date": "2026-12-01",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Suporte a novos formatos de planilha no chat",
+        "en": "Support for new spreadsheet formats in chat",
+        "es": "Compatibilidad con nuevos formatos de hojas de cálculo en el chat"
+      },
+      "summary": {
+        "pt": "Agora você pode enviar mais tipos de arquivos para análise no chat. Adicionamos suporte direto a formatos como XLS, XLSM, ODS e TSV.",
+        "en": "You can now upload more file types for analysis directly in the chat. We added support for formats like XLS, XLSM, ODS, and TSV.",
+        "es": "Ahora puedes adjuntar más tipos de archivos para análisis en el chat. Agregamos compatibilidad con formatos como XLS, XLSM, ODS y TSV."
+      },
+      "highlights": {
+        "pt": [
+          "Envio de planilhas XLS e XLSM",
+          "Suporte a arquivos ODS e TSV",
+          "Análise facilitada de exportações de outros sistemas"
+        ],
+        "en": [
+          "Upload XLS and XLSM spreadsheets",
+          "Support for ODS and TSV files",
+          "Easier analysis of exports from other systems"
+        ],
+        "es": [
+          "Envío de hojas de cálculo XLS y XLSM",
+          "Soporte para archivos ODS y TSV",
+          "Análisis más fácil de exportaciones de otros sistemas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 270
+      }
+    },
+    {
+      "id": "dinn-manager-app-275-1-conheca-o-novo-assistente-inteligente-di",
+      "date": "2026-12-01",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Conheça o novo assistente inteligente Dinn",
+        "en": "Meet the new Dinn smart assistant",
+        "es": "Conozca al nuevo asistente inteligente Dinn"
+      },
+      "summary": {
+        "pt": "O Dinn agora conta com um espaço dedicado para acompanhar alertas, rotinas e relatórios por perfil. Você também pode conversar por voz e consultar o histórico completo de interações.",
+        "en": "Dinn now features a dedicated space to track alerts, routines, and role-based reports. You can also interact by voice and review your full conversation history.",
+        "es": "Dinn ahora cuenta con un espacio dedicado para dar seguimiento a alertas, rutinas e informes por perfil. También puede interactuar por voz y consultar el historial completo de interacciones."
+      },
+      "highlights": {
+        "pt": [
+          "Alertas e rotinas centralizados",
+          "Histórico de conversas e interação por voz",
+          "Relatórios sob medida por papel"
+        ],
+        "en": [
+          "Centralized alerts and routines",
+          "Conversation history and voice interaction",
+          "Tailored reports by role"
+        ],
+        "es": [
+          "Alertas y rutinas centralizadas",
+          "Historial de conversaciones e interacción por voz",
+          "Informes a la medida por función"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 275
+      }
+    },
+    {
+      "id": "dinn-manager-app-275-2-criacao-e-gestao-do-seu-proprio-mercado",
+      "date": "2026-12-01",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Criação e gestão do seu próprio mercado",
+        "en": "Create and manage your own market",
+        "es": "Creación y gestión de su propio mercado"
+      },
+      "summary": {
+        "pt": "Agora é possível configurar e ativar seu mercado diretamente na plataforma, inclusive com apoio de inteligência artificial. Acompanhe excedentes e confira as propostas exatamente como seu cliente as vê.",
+        "en": "You can now set up and activate your market directly on the platform, including assistance from artificial intelligence. Track surpluses and preview proposals exactly as your client sees them.",
+        "es": "Ahora puede configurar y activar su mercado directamente en la plataforma, con la ayuda de inteligencia artificial. Monitoree excedentes y revise las propuestas tal como las ve su cliente."
+      },
+      "highlights": {
+        "pt": [
+          "Criação assistida por inteligência artificial",
+          "Modo de visualização como cliente",
+          "Gestão de ativos e excedentes"
+        ],
+        "en": [
+          "AI-assisted market creation",
+          "View-as-client preview mode",
+          "Surplus and asset management"
+        ],
+        "es": [
+          "Creación asistida por inteligencia artificial",
+          "Modo de vista previa como cliente",
+          "Gestión de activos y excedentes"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 275
+      }
+    },
+    {
+      "id": "dinn-manager-app-275-3-novo-visual-para-localizador-e-distribui",
+      "date": "2026-12-01",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo visual para Localizador e Distribuição",
+        "en": "Fresh look for Locator and Distribution",
+        "es": "Nuevo diseño para Localizador y Distribución"
+      },
+      "summary": {
+        "pt": "Atualizamos o design da plataforma com novos elementos visuais, fontes e gráficos mais claros. As telas de Localizador e Distribuição ficaram mais modernas e intuitivas.",
+        "en": "We updated the platform design with new visual elements, fonts, and clearer charts. The Locator and Distribution screens are now more modern and intuitive.",
+        "es": "Actualizamos el diseño de la plataforma con nuevos elementos visuales, fuentes y gráficos más claros. Las pantallas de Localizador y Distribución ahora son más modernas e intuitivas."
+      },
+      "highlights": {
+        "pt": [
+          "Gráficos e visual renovados",
+          "Navegação mais simples",
+          "Informações mais fáceis de ler"
+        ],
+        "en": [
+          "Revamped charts and visuals",
+          "Simpler navigation",
+          "Easier-to-read information"
+        ],
+        "es": [
+          "Gráficos y diseño renovados",
+          "Navegación más sencilla",
+          "Información más fácil de leer"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 275
+      }
+    },
+    {
+      "id": "dinn-manager-app-275-4-nova-experiencia-de-login-e-acesso",
+      "date": "2026-12-01",
+      "area": "platform",
+      "status": "draft",
+      "title": {
+        "pt": "Nova experiência de login e acesso",
+        "en": "New login and account access experience",
+        "es": "Nueva experiencia de inicio de sesión y acceso"
+      },
+      "summary": {
+        "pt": "As telas de entrada, cadastro, troca de senha e verificação em duas etapas foram reformuladas. Todo o acesso à sua conta agora acontece de forma mais prática e unificada.",
+        "en": "The sign-in, registration, password reset, and two-step verification screens have been redesigned. Accessing your account is now simpler and unified.",
+        "es": "Las pantallas de inicio de sesión, registro, cambio de contraseña y verificación en dos pasos fueron rediseñadas. El acceso a su cuenta ahora es más práctico y unificado."
+      },
+      "highlights": {
+        "pt": [
+          "Acesso e cadastro unificados",
+          "Recuperação de senha simplificada",
+          "Nova verificação em duas etapas"
+        ],
+        "en": [
+          "Unified sign-in and sign-up",
+          "Simplified password recovery",
+          "Revamped two-step verification"
+        ],
+        "es": [
+          "Acceso y registro unificados",
+          "Recuperación de contraseña simplificada",
+          "Nueva verificación en dos pasos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 275
+      }
+    },
+    {
+      "id": "dinn-manager-app-278-1-conheca-o-dinn-seu-novo-assistente-de-in",
+      "date": "2026-12-03",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Conheça o Dinn: seu novo assistente de inteligência comercial",
+        "en": "Meet Dinn: your new commercial intelligence assistant",
+        "es": "Conozca a Dinn: su nuevo asistente de inteligencia comercial"
+      },
+      "summary": {
+        "pt": "O assistente Dinn agora está integrado à plataforma para apoiar sua rotina com alertas inteligentes e conversas guiadas. É possível consultar históricos, receber relatórios personalizados e configurar lembretes automáticos.",
+        "en": "The Dinn assistant is now integrated into the platform to support your routine with smart alerts and guided conversations. You can view chat history, receive tailored reports, and set up automated reminders.",
+        "es": "El asistente Dinn ahora está integrado en la plataforma para apoyar su rutina con alertas inteligentes y conversaciones guiadas. Puede consultar historiales, recibir informes personalizados y configurar recordatorios automáticos."
+      },
+      "highlights": {
+        "pt": [
+          "Alertas e rotinas personalizadas",
+          "Histórico de conversas e suporte a áudio",
+          "Relatórios direcionados ao seu perfil"
+        ],
+        "en": [
+          "Custom alerts and routines",
+          "Conversation history and audio support",
+          "Reports tailored to your role"
+        ],
+        "es": [
+          "Alertas y rutinas personalizadas",
+          "Historial de conversaciones y soporte para audio",
+          "Informes adaptados a su perfil"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 278
+      }
+    },
+    {
+      "id": "dinn-manager-app-278-2-criacao-e-configuracao-simplificada-de-m",
+      "date": "2026-12-03",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Criação e configuração simplificada de mercados",
+        "en": "Streamlined market creation and configuration",
+        "es": "Creación y configuración simplificada de mercados"
+      },
+      "summary": {
+        "pt": "Agora você pode criar, personalizar e ativar seus próprios mercados diretamente na plataforma com apoio de inteligência artificial. Também adicionamos a visualização antecipada para conferir a experiência antes de disponibilizá-la.",
+        "en": "You can now create, customize, and activate your own markets directly on the platform with AI assistance. We also added a preview mode so you can review the experience before publishing.",
+        "es": "Ahora puede crear, personalizar y activar sus propios mercados directamente en la plataforma con ayuda de inteligencia artificial. También agregamos una vista previa para revisar la experiencia antes de publicarla."
+      },
+      "highlights": {
+        "pt": [
+          "Criação de mercado auxiliada por inteligência artificial",
+          "Modo de visualização prévia da experiência",
+          "Ajustes rápidos de excedentes e itens ativos"
+        ],
+        "en": [
+          "AI-assisted market creation",
+          "Experience preview mode",
+          "Quick adjustments for surplus and active items"
+        ],
+        "es": [
+          "Creación de mercado asistida por inteligencia artificial",
+          "Modo de vista previa de la experiencia",
+          "Ajustes rápidos de excedentes y artículos activos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 278
+      }
+    },
+    {
+      "id": "dinn-manager-app-278-3-novo-visual-da-plataforma-e-telas-atuali",
+      "date": "2026-12-03",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo visual da plataforma e telas atualizadas",
+        "en": "Fresh platform design and updated screens",
+        "es": "Nuevo diseño de la plataforma y pantallas actualizadas"
+      },
+      "summary": {
+        "pt": "Atualizamos o design do sistema com novas cores, tipografia mais nítida e gráficos aprimorados. As páginas de Localizador e Distribuição também foram reformuladas para uma navegação mais fluida no dia a dia.",
+        "en": "We updated the system interface with new colors, sharper typography, and improved charts. The Locator and Distribution pages were also redesigned for smoother daily navigation.",
+        "es": "Actualizamos el diseño del sistema con nuevos colores, tipografía más clara y gráficos mejorados. Las páginas de Localizador y Distribución también se rediseñaron para una navegación diaria más fluida."
+      },
+      "highlights": {
+        "pt": [
+          "Nova paleta visual e tipografia mais legível",
+          "Gráficos aprimorados para acompanhamento de dados",
+          "Navegação renovada nas telas de Localizador e Distribuição"
+        ],
+        "en": [
+          "New visual palette and more readable typography",
+          "Enhanced charts for data tracking",
+          "Refreshed navigation in Locator and Distribution screens"
+        ],
+        "es": [
+          "Nueva paleta visual y tipografía más legible",
+          "Gráficos mejorados para el seguimiento de datos",
+          "Navegación renovada en las pantallas de Localizador y Distribución"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 278
+      }
+    },
+    {
+      "id": "dinn-manager-app-278-4-nova-experiencia-de-login-e-acesso-a-con",
+      "date": "2026-12-03",
+      "area": "platform",
+      "status": "draft",
+      "title": {
+        "pt": "Nova experiência de login e acesso à conta",
+        "en": "New login and account access experience",
+        "es": "Nueva experiencia de inicio de sesión y acceso a la cuenta"
+      },
+      "summary": {
+        "pt": "O acesso à plataforma foi unificado em uma experiência mais rápida e intuitiva para entrar, se cadastrar e recuperar senhas. A verificação em duas etapas também ficou mais simples e prática durante o acesso.",
+        "en": "Access to the platform has been unified into a faster, more intuitive experience for signing in, registering, and recovering passwords. Two-step verification is also simpler and more convenient during login.",
+        "es": "El acceso a la plataforma se unificó en una experiencia más rápida e intuitiva para iniciar sesión, registrarse y recuperar contraseñas. La verificación en dos pasos también es más sencilla y práctica durante el ingreso."
+      },
+      "highlights": {
+        "pt": [
+          "Interface unificada para entrar e cadastrar conta",
+          "Fluxo prático para recuperação e troca de senha",
+          "Verificação em duas etapas mais rápida"
+        ],
+        "en": [
+          "Unified interface to sign in and register",
+          "Practical flow for password recovery and updates",
+          "Faster two-step verification"
+        ],
+        "es": [
+          "Interfaz unificada para iniciar sesión y registrarse",
+          "Flujo práctico para recuperación y cambio de contraseña",
+          "Verificación en dos pasos más rápida"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 278
+      }
+    },
+    {
+      "id": "dinn-manager-app-291-1-novo-modulo-de-territorio-com-mapa-inter",
+      "date": "2026-12-08",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo módulo de Território com mapa interativo",
+        "en": "New Territory module with interactive map",
+        "es": "Nuevo módulo de Territorio con mapa interactivo"
+      },
+      "summary": {
+        "pt": "Chegou o Território, permitindo analisar dados de mercado diretamente no mapa. Converse com o assistente para aplicar filtros geográficos e localizar pontos de venda com facilidade.",
+        "en": "Introducing Territory, allowing you to analyze market data directly on the map. Chat with the assistant to apply geographic filters and locate points of sale with ease.",
+        "es": "Llega Territorio, permitiendo analizar datos de mercado directamente en el mapa. Converse con el asistente para aplicar filtros geográficos y localizar puntos de venta fácilmente."
+      },
+      "highlights": {
+        "pt": [
+          "Navegação por regiões, lojas e produtos no mapa",
+          "Controle e filtros do mapa direto pelas conversas",
+          "Destaque automático de pontos de venda nas respostas"
+        ],
+        "en": [
+          "Navigate regions, stores, and products on the map",
+          "Control and filter the map directly through chat",
+          "Automatic highlighting of points of sale in responses"
+        ],
+        "es": [
+          "Navegación por regiones, tiendas y productos en el mapa",
+          "Control y filtros del mapa directo desde las conversaciones",
+          "Puntos de venta destacados automáticamente en las respuestas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 291
+      }
+    },
+    {
+      "id": "dinn-manager-app-293-1-ajuste-no-assistente-de-criacao-de-anali",
+      "date": "2026-12-08",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Ajuste no assistente de criação de análises",
+        "en": "Improvements to the analysis creation assistant",
+        "es": "Mejoras en el asistente de creación de análisis"
+      },
+      "summary": {
+        "pt": "O assistente não solicita mais recortes desnecessários ao criar análises de lojas novas ou de resumo geral. A navegação na montagem dessas visões ficou mais rápida e direta.",
+        "en": "The assistant no longer asks for unnecessary breakdowns when creating new store or summary analyses. Building these views is now faster and more straightforward.",
+        "es": "El asistente ya no solicita segmentaciones innecesarias al crear análisis de tiendas nuevas o de resumen general. El armado de estas vistas ahora es más rápido y directo."
+      },
+      "highlights": {
+        "pt": [
+          "Fluxo mais ágil ao gerar visões de resumo",
+          "Criação simplificada para análises de lojas novas"
+        ],
+        "en": [
+          "Smoother workflow when generating summary views",
+          "Simplified setup for new store analyses"
+        ],
+        "es": [
+          "Flujo más ágil al generar vistas de resumen",
+          "Creación simplificada para análisis de tiendas nuevas"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 293
+      }
     }
   ],
   "ignored": [
@@ -1513,6 +2093,41 @@
       "repo": "dinn-manager-app",
       "pr": 198,
       "date": "2026-10-26"
+    },
+    {
+      "repo": "dinn-site-2026",
+      "pr": 27,
+      "date": "2026-11-25"
+    },
+    {
+      "repo": "dinn-site-2026",
+      "pr": 29,
+      "date": "2026-11-26"
+    },
+    {
+      "repo": "dinn-manager-app",
+      "pr": 277,
+      "date": "2026-12-01"
+    },
+    {
+      "repo": "dinn-site-2026",
+      "pr": 31,
+      "date": "2026-12-03"
+    },
+    {
+      "repo": "dinn-site-2026",
+      "pr": 32,
+      "date": "2026-12-03"
+    },
+    {
+      "repo": "dinn-manager-app",
+      "pr": 279,
+      "date": "2026-12-03"
+    },
+    {
+      "repo": "dinn-site-2026",
+      "pr": 33,
+      "date": "2026-12-08"
     }
   ]
 }
