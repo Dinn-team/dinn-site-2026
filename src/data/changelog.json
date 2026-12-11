@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09",
-  "reviewedUntil": "2026-12-08",
+  "updatedAt": "2026-12-11",
+  "reviewedUntil": "2026-12-09",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -2080,6 +2080,77 @@
       "source": {
         "repo": "dinn-manager-app",
         "pr": 293
+      }
+    },
+    {
+      "id": "dinn-manager-app-301-1-ajuste-nas-configuracoes-do-canal-de-e-m",
+      "date": "2026-12-09",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Ajuste nas configurações do canal de e-mail",
+        "en": "Improvement to email channel settings",
+        "es": "Ajuste en la configuración del canal de correo"
+      },
+      "summary": {
+        "pt": "Melhoramos a tela de configurações para evitar ações indevidas no canal de e-mail quando o envio não estiver disponível. Os controles permanecem desativados até que o canal esteja pronto para uso.",
+        "en": "We updated the settings screen to prevent unintended actions on the email channel when sending is unavailable. Controls now remain disabled until the channel is ready to use.",
+        "es": "Mejoramos la pantalla de configuración para evitar acciones involuntarias en el canal de correo cuando el envío no esté disponible. Los controles permanecen deshabilitados hasta que el canal esté listo para usar."
+      },
+      "highlights": {
+        "pt": [
+          "Controles de e-mail bloqueados quando o envio estiver indisponível",
+          "Mais clareza na tela de configurações"
+        ],
+        "en": [
+          "Email controls disabled when sending is unavailable",
+          "Clearer settings screen"
+        ],
+        "es": [
+          "Controles de correo bloqueados cuando el envío no esté disponible",
+          "Mayor claridad en la pantalla de configuración"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 301
+      }
+    },
+    {
+      "id": "dinn-manager-app-303-1-escolha-da-fonte-de-estoque-na-criacao-d",
+      "date": "2026-12-09",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Escolha da fonte de estoque na criação de rotinas",
+        "en": "Choose stock source when creating routines",
+        "es": "Selección de la fuente de inventario en rutinas"
+      },
+      "summary": {
+        "pt": "Agora você pode escolher se deseja acompanhar dados de estoque de e-commerce, estimados ou ambos ao configurar suas rotinas. Essa opção está disponível para os avisos de risco de saída do mix e estoque parado.",
+        "en": "You can now choose whether to track e-commerce stock, estimated stock, or both when configuring your routines. This option is available for risk of delisting and idle stock alerts.",
+        "es": "Ahora puede elegir si desea monitorear datos de inventario de e-commerce, estimados o ambos al configurar sus rutinas. Esta opción está disponible para las alertas de riesgo de salida del mix e inventario inmovilizado."
+      },
+      "highlights": {
+        "pt": [
+          "Filtre por estoque de e-commerce, estimado ou ambos",
+          "Disponível para rotinas de risco de mix e estoque parado",
+          "Configuração direta no formulário ou pelo assistente"
+        ],
+        "en": [
+          "Filter by e-commerce stock, estimated stock, or both",
+          "Available for delisting risk and idle stock routines",
+          "Configurable directly in the form or via the assistant"
+        ],
+        "es": [
+          "Filtre por inventario de e-commerce, estimado o ambos",
+          "Disponible para rutinas de riesgo de mix e inventario inmovilizado",
+          "Configurable directamente en el formulario o a través del asistente"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 303
       }
     }
   ],
