@@ -1,11 +1,142 @@
 [
   {
+    "id": "pq_2026-W50_mxcon1x7",
+    "slug": "impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura",
+    "token": "c1e768203ae5",
+    "hidden": false,
+    "gradient": "grafite",
+    "publishedAt": "2026-12-08",
+    "reviewer": "Renan Cavalheiro",
+    "langs": {
+      "pt": {
+        "title": "Impacto do Ajuste CMED no Canal Farma e a Gestão de Ruptura frente à Inflação de Medicamentos",
+        "subtitle": "Análise das projeções de reajuste de preços para 2027 e os reflexos na rentabilidade da indústria e abastecimento do varejo",
+        "abstract": [
+          "Este estudo analisa o impacto do reajuste anual de preços de medicamentos, regulado pela Câmara de Regulação do Mercado de Medicamentos, sobre a dinâmica de estoque, o risco de ruptura e as margens da indústria farmacêutica no varejo físico e digital brasileiro. O método baseou-se em pesquisa exploratória e documental de dados públicos do mercado farmacêutico nacional dos últimos cinco anos (2022 a 2026), estruturada por meio de buscas independentes e validação de fontes primárias. Os resultados demonstram que a diferença entre o teto autorizado para o Nível 1 em 2025, de 5,06%, e o reajuste médio efetivo setorial, de 3,48% a 3,83%, reflete pressões concorrenciais que limitam o repasse integral de preços. O comportamento de compra das redes promove a estocagem preventiva nos meses de janeiro e fevereiro, gerando risco de desabastecimento subsequente. Adicionalmente, a regra que limita o preço de medicamentos genéricos de entrada a 65% do valor do de referência reduz as margens de manobra dos fabricantes. Em contrapartida, a expansão do canal digital, que faturou R$ 17,1 bilhões no acumulado de 12 meses até março de 2026, eleva a necessidade de acurácia preditiva, sendo que o uso de algoritmos de inteligência artificial reduziu a ruptura em 1 ponto percentual e o tempo de estocagem em 15 dias em redes monitoradas. Conclui-se que o reajuste regulado exige planejamento rigoroso de abastecimento e adoção de inteligência preditiva para mitigar rupturas e preservar margens nos canais físicos e digitais do mercado brasileiro."
+        ],
+        "keywords": [
+          "Regulação farmacêutica",
+          "Ruptura de estoque",
+          "Canais digitais",
+          "Controle de preços",
+          "Varejo farmacêutico"
+        ],
+        "pages": 19,
+        "bytes": 30778,
+        "file": "/estudos/arquivos/c1e768203ae5/dinn-impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura-pt.pdf",
+        "cover": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/capa-pt.webp",
+        "sample": [
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-pt-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-pt-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-pt-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-pt-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-pt-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "en": {
+        "title": "Impact of the CMED Adjustment on the Pharma Channel and Out-of-Stock Management in the Face of Drug Inflation",
+        "subtitle": "Analysis of price adjustment projections for 2027 and their reflections on industry profitability and retail supply",
+        "abstract": [
+          "This study analyzes the impact of the annual drug price adjustment, regulated by the Câmara de Regulação do Mercado de Medicamentos, on inventory dynamics, out-of-stock risk, and pharmaceutical industry margins across Brazilian physical and digital retail. The methodology was based on exploratory and documentary research of national pharmaceutical market public data from the last five years (2022 to 2026), structured through independent searches and validation of primary sources. The results demonstrate that the difference between the authorized ceiling for Level 1 in 2025, at 5.06%, and the sector's actual average adjustment, from 3.48% to 3.83%, reflects competitive pressures that limit full price pass-through. The purchasing behavior of pharmacy chains promotes preventive stockpiling during the months of January and February, creating a subsequent risk of drug shortage. Additionally, the rule that limits the price of entry-level generic drugs to 65% of the reference drug value reduces manufacturers' margins of maneuver. In contrast, the expansion of the digital channel, which generated R$ 17.1 billion in the 12-month period ending in March 2026, increases the need for predictive accuracy, wherein the use of artificial intelligence algorithms reduced out-of-stocks by 1 percentage point and inventory holding time by 15 days in monitored chains. It is concluded that the regulated adjustment requires rigorous supply planning and the adoption of predictive intelligence to mitigate out-of-stocks and preserve margins across the physical and digital channels of the Brazilian market."
+        ],
+        "keywords": [
+          "Pharmaceutical regulation",
+          "Out-of-stock",
+          "Digital channels",
+          "Price control",
+          "Pharmacy retail"
+        ],
+        "pages": 19,
+        "bytes": 30353,
+        "file": "/estudos/arquivos/c1e768203ae5/dinn-impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura-en.pdf",
+        "cover": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/capa-en.webp",
+        "sample": [
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-en-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-en-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-en-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-en-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-en-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "es": {
+        "title": "Impacto del Ajuste CMED en el Canal Farma y la Gestión de Rotura de Stock frente a la Inflación de Medicamentos",
+        "subtitle": "Análisis de las proyecciones de reajuste de precios para 2027 y los reflejos en la rentabilidad de la industria y el abastecimiento del retail",
+        "abstract": [
+          "Este estudio analiza el impacto del reajuste anual de precios de medicamentos, regulado por la Câmara de Regulação do Mercado de Medicamentos, sobre la dinámica de stock, el riesgo de rotura de stock y los márgenes de la industria farmacéutica en el retail farmacéutico físico y digital brasileño. El método se basó en una investigación exploratoria y documental de datos públicos del mercado farmacéutico nacional de los últimos cinco años (2022 a 2026), estructurada mediante búsquedas independientes y la validación de fuentes primarias. Los resultados demuestran que la diferencia entre el tope autorizado para el Nivel 1 en 2025, del 5,06%, y el reajuste medio efectivo sectorial, del 3,48% al 3,83%, refleja presiones de competencia que limitan la repercusión íntegra de los precios. El comportamiento de compra de las cadenas de farmacias promueve el almacenamiento preventivo en los meses de enero y febrero, generando riesgo de desabastecimiento subsecuente. Adicionalmente, la regla que limita el precio de medicamentos genéricos de entrada al 65% del valor del de referencia reduce los márgenes de maniobra de los fabricantes. En contrapartida, la expansión del canal digital, que facturó R$ 17,1 mil millones en el acumulado de 12 meses hasta marzo de 2026, eleva la necesidad de precisión predictiva, siendo que el uso de algoritmos de inteligencia artificial redujo la rotura de stock en 1 punto porcentual y el tiempo de almacenamiento en 15 días en cadenas de farmacias monitorizadas. Se concluye que el reajuste regulado exige una planificación rigurosa de abastecimiento y la adopción de inteligencia de mercado predictiva para mitigar roturas de stock y preservar márgenes en los canales físicos y digitales del mercado brasileño."
+        ],
+        "keywords": [
+          "Regulación farmacéutica",
+          "Rotura de stock",
+          "Canales digitales",
+          "Control de precios",
+          "Retail farmacéutico"
+        ],
+        "pages": 20,
+        "bytes": 31937,
+        "file": "/estudos/arquivos/c1e768203ae5/dinn-impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura-es.pdf",
+        "cover": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/capa-es.webp",
+        "sample": [
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-es-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-es-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-es-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-es-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/impacto-do-ajuste-cmed-no-canal-farma-e-a-gestao-de-ruptura/amostra-es-5.webp",
+            "page": 9
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "pq_2026-W48_mwsogywc",
     "slug": "impacto-da-pressao-de-custos-e-reajustes-de-precos",
     "token": "4d693e3025bd",
     "hidden": false,
     "gradient": "roxo-noite",
-    "publishedAt": "2026-11-24",
+    "publishedAt": "2026-12-04",
     "reviewer": "Renan Cavalheiro",
     "langs": {
       "pt": {
@@ -22,7 +153,7 @@
           "Cadeia de suprimentos"
         ],
         "pages": 23,
-        "bytes": 38373,
+        "bytes": 38374,
         "file": "/estudos/arquivos/4d693e3025bd/dinn-impacto-da-pressao-de-custos-e-reajustes-de-precos-pt.pdf",
         "cover": "/estudos/impacto-da-pressao-de-custos-e-reajustes-de-precos/capa-pt.webp",
         "sample": [
@@ -62,7 +193,7 @@
           "Supply chain"
         ],
         "pages": 23,
-        "bytes": 37919,
+        "bytes": 37918,
         "file": "/estudos/arquivos/4d693e3025bd/dinn-impacto-da-pressao-de-custos-e-reajustes-de-precos-en.pdf",
         "cover": "/estudos/impacto-da-pressao-de-custos-e-reajustes-de-precos/capa-en.webp",
         "sample": [
@@ -131,12 +262,143 @@
     }
   },
   {
+    "id": "pq_2026-W47_mwnwskzc",
+    "slug": "o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca",
+    "token": "9c6c2fb20c12",
+    "hidden": false,
+    "gradient": "azul-noite",
+    "publishedAt": "2026-12-04",
+    "reviewer": "Renan Cavalheiro",
+    "langs": {
+      "pt": {
+        "title": "O Impacto da Vedação Regulatória de Medicamentos de Marca Própria no Varejo Farmacêutico",
+        "subtitle": "Análise dos limites regulatórios estabelecidos pela Anvisa e os reflexos nas estratégias de sortimento e disponibilidade das marcas",
+        "abstract": [
+          "Este estudo analisa o impacto da proibição de medicamentos de marcas próprias no varejo farmacêutico brasileiro sobre as estratégias de canal, distribuição e concorrência da indústria fabricante. O método empregado baseia-se em revisão documental e análise comparativa de dados regulatórios e de mercado, cobrindo o período de 2021 a 2026, com foco principal no Brasil e referências aos modelos norte-americano e europeu. Os resultados revelam que o Artigo 8º da Resolução da Diretoria Colegiada (RDC) nº 768/2022 da Anvisa veda a inclusão de identidades visuais de farmácias em embalagens e bulas, barreira reforçada pelo artigo 3º da Lei Federal nº 15.279/2025, que restringe a marca aos detentores de registro industrial de fabricação. Essa restrição direciona a concorrência nos pontos de venda exclusivamente para medicamentos de referência, genéricos e similares de fabricantes tradicionais, além de forçar as redes varejistas a buscarem alternativas de marcas próprias em categorias permitidas, como higiene, cosméticos e suplementos. O estudo conclui que a regulamentação brasileira se distancia dos modelos flexíveis dos Estados Unidos e da Europa, exigindo que as indústrias farmacêuticas estruturem estratégias de trade marketing e planejamento de demanda sem prever a concorrência direta de marcas de distribuidores."
+        ],
+        "keywords": [
+          "Varejo farmacêutico",
+          "Marcas próprias",
+          "Regulamentação sanitária",
+          "Planejamento de demanda",
+          "Canais de distribuição"
+        ],
+        "pages": 19,
+        "bytes": 29506,
+        "file": "/estudos/arquivos/9c6c2fb20c12/dinn-o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca-pt.pdf",
+        "cover": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/capa-pt.webp",
+        "sample": [
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-pt-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-pt-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-pt-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-pt-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-pt-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "en": {
+        "title": "The Impact of the Regulatory Prohibition of Private Label Drugs in Pharmacy Retail",
+        "subtitle": "Analysis of the regulatory limits established by ANVISA and the effects on brand assortment and availability strategies",
+        "abstract": [
+          "This study analyzes the impact of the ban on private-label drugs in Brazilian pharmacy retail on the channel, distribution, and competition strategies of the manufacturing pharmaceutical industry. The method employed is based on a documentary review and a comparative analysis of regulatory and market data, covering the period from 2021 to 2026, with a primary focus on Brazil and references to North American and European models. The results reveal that Article 8 of the Collegiate Directorate Resolution (RDC) No. 768/2022 of Anvisa prohibits the inclusion of visual identities of pharmacies on packaging and package inserts, a barrier reinforced by Article 3 of Federal Law No. 15,279/2025, which restricts the brand to the holders of the industrial manufacturing registration. This restriction directs competition at the points of sale (POS) exclusively toward reference drugs, generic drugs, and similar products from traditional manufacturers, in addition to forcing pharmacy chains to seek private-label alternatives in permitted categories, such as personal care, cosmetics, and supplements. The study concludes that Brazilian regulation distances itself from the flexible models of the United States and Europe, requiring the pharmaceutical industry to structure trade marketing strategies and demand planning without anticipating direct competition from wholesaler brands."
+        ],
+        "keywords": [
+          "Pharmacy retail",
+          "Private labels",
+          "Sanitary regulation",
+          "Demand planning",
+          "Distribution channels"
+        ],
+        "pages": 18,
+        "bytes": 28641,
+        "file": "/estudos/arquivos/9c6c2fb20c12/dinn-o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca-en.pdf",
+        "cover": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/capa-en.webp",
+        "sample": [
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-en-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-en-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-en-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-en-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-en-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "es": {
+        "title": "El impacto de la prohibición regulatoria de medicamentos de marca propia en el retail farmacéutico",
+        "subtitle": "Análisis de los límites regulatorios establecidos por la Anvisa y sus repercusiones en las estrategias de surtido y disponibilidad de las marcas",
+        "abstract": [
+          "Este estudio analiza el impacto de la prohibición de medicamentos de marcas propias en el retail farmacéutico brasileño sobre las estrategias de canal, distribución y competencia de la industria fabricante. El método empleado se basa en la revisión documental y el análisis comparativo de datos regulatorios y de mercado, abarcando el período de 2021 a 2026, con un enfoque principal en Brasil y referencias a los modelos norteamericano y europeo. Los resultados revelan que el Artículo 8.º de la Resolução da Diretoria Colegiada (RDC) n.º 768/2022 de Anvisa prohíbe la inclusión de identidades visuales de farmacias en envases y prospectos, barrera reforzada por el artículo 3.º de la Lei Federal n.º 15.279/2025, que restringe la marca a los titulares del registro industrial de fabricación. Esta restricción orienta la competencia en los puntos de venta (PDV) exclusivamente hacia medicamentos de referencia, genéricos y similares de fabricantes tradicionales, además de obligar a las cadenas de farmacias a buscar alternativas de marcas propias en categorías permitidas, como higiene, cosméticos y suplementos. El estudio concluye que la regulación brasileña se distancia de los modelos flexibles de los Estados Unidos y de Europa, exigiendo que las industrias farmacéuticas estructuren estrategias de trade marketing y planificación de la demanda sin prever la competencia directa de marcas de distribuidores mayoristas."
+        ],
+        "keywords": [
+          "Retail farmacéutico",
+          "Marcas propias",
+          "Regulación sanitaria",
+          "Planificación de la demanda",
+          "Canales de distribución"
+        ],
+        "pages": 20,
+        "bytes": 30330,
+        "file": "/estudos/arquivos/9c6c2fb20c12/dinn-o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca-es.pdf",
+        "cover": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/capa-es.webp",
+        "sample": [
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-es-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-es-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-es-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-es-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/o-impacto-da-vedacao-regulatoria-de-medicamentos-de-marca/amostra-es-5.webp",
+            "page": 9
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "pq_2026-W47_mwnszk7b",
     "slug": "impacto-de-transicoes-tributarias-na-cadeia-de-suprimentos",
     "token": "a35a125dfb22",
     "hidden": false,
     "gradient": "laranja-noite",
-    "publishedAt": "2026-11-24",
+    "publishedAt": "2026-12-04",
     "reviewer": "Renan Cavalheiro",
     "langs": {
       "pt": {
@@ -154,7 +416,7 @@
           "Disponibilidade de produtos"
         ],
         "pages": 22,
-        "bytes": 34021,
+        "bytes": 34022,
         "file": "/estudos/arquivos/a35a125dfb22/dinn-impacto-de-transicoes-tributarias-na-cadeia-de-suprimentos-pt.pdf",
         "cover": "/estudos/impacto-de-transicoes-tributarias-na-cadeia-de-suprimentos/capa-pt.webp",
         "sample": [
@@ -195,7 +457,7 @@
           "Product availability"
         ],
         "pages": 21,
-        "bytes": 32630,
+        "bytes": 32631,
         "file": "/estudos/arquivos/a35a125dfb22/dinn-impacto-de-transicoes-tributarias-na-cadeia-de-suprimentos-en.pdf",
         "cover": "/estudos/impacto-de-transicoes-tributarias-na-cadeia-de-suprimentos/capa-en.webp",
         "sample": [
@@ -259,6 +521,268 @@
           {
             "src": "/estudos/impacto-de-transicoes-tributarias-na-cadeia-de-suprimentos/amostra-es-5.webp",
             "page": 10
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pq_2026-W47_mwjqmka3",
+    "slug": "impacto-de-transicoes-tributarias-na-ruptura-do-varejo",
+    "token": "cbfc3b580c66",
+    "hidden": false,
+    "gradient": "vinho-noite",
+    "publishedAt": "2026-12-04",
+    "reviewer": "Renan Cavalheiro",
+    "langs": {
+      "pt": {
+        "title": "Impacto de Transições Tributárias na Ruptura do Varejo Farmacêutico",
+        "subtitle": "Análise da correlação entre flutuações macroeconômicas e a falta de visibilidade de estoque na ponta de 2021 a 2026",
+        "abstract": [
+          "Investiga-se o impacto de oscilações tributárias e regulatórias no desabastecimento do varejo farmacêutico brasileiro e a influência da ausência de visibilidade integrada de estoque em tempo real sobre esse risco de ruptura. Por meio de uma revisão sistemática e análise de dados públicos de fontes do setor entre 2021 e 2026, confrontam-se dados de disponibilidade com características estruturais do mercado nacional, como o controle de preços pela Câmara de Regulação do Mercado de Medicamentos e a dependência externa de matéria-prima. Os resultados mostram uma elevação na taxa de ruptura do varejo farmacêutico de 6,76% em 2021 para 11,17% em 2025, embora a série histórica apresente inconsistências metodológicas. Adicionalmente, constata-se que a indústria nacional possui uma dependência média de 72,6% na importação de insumos farmacêuticos ativos em 2026, o que amplia a sensibilidade a choques cambiais e logísticos. Conclui-se que inexistem dados científicos que comprovem uma relação direta de causa e efeito entre as transições fiscais e as taxas de ruptura na ponta, e que a falta de comunicação de dados de estoque em tempo real entre fabricantes e varejistas retarda respostas a crises logísticas, indicando a necessidade de monitoramento físico direto de giro e disponibilidade para mitigar perdas."
+        ],
+        "keywords": [
+          "Ruptura de estoque",
+          "Varejo farmacêutico",
+          "Cadeia de suprimentos",
+          "Insumos farmacêuticos ativos",
+          "Visibilidade de estoque"
+        ],
+        "pages": 18,
+        "bytes": 24737,
+        "file": "/estudos/arquivos/cbfc3b580c66/dinn-impacto-de-transicoes-tributarias-na-ruptura-do-varejo-pt.pdf",
+        "cover": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/capa-pt.webp",
+        "sample": [
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-pt-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-pt-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-pt-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-pt-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-pt-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "en": {
+        "title": "Impact of Tax Transitions on Out-of-Stock in Pharmacy Retail",
+        "subtitle": "Analysis of the correlation between macroeconomic fluctuations and the lack of inventory visibility at the end-point from 2021 to 2026.",
+        "abstract": [
+          "This study investigates the impact of tax and regulatory fluctuations on drug shortages in Brazilian pharmacy retail and the influence of the lack of integrated real-time inventory visibility on this out-of-stock risk. Through a systematic review and analysis of public data from industry sources between 2021 and 2026, availability data are compared with structural characteristics of the national market, such as price control by the Câmara de Regulação do Mercado de Medicamentos and external dependence on raw materials. The results show an increase in the pharmacy retail out-of-stock rate from 6.76% in 2021 to 11.17% in 2025, although the historical series presents methodological inconsistencies. Additionally, it is observed that the national industry has an average dependence of 72.6% on the importation of active pharmaceutical ingredients in 2026, which amplifies sensitivity to exchange rate and logistical shocks. It is concluded that there are no scientific data proving a direct cause-and-effect relationship between fiscal transitions and out-of-stock rates at the front end, and that the lack of communication of real-time inventory data between manufacturers and retailers delays responses to logistical crises, indicating the need for direct physical monitoring of sell-through and availability to mitigate losses."
+        ],
+        "keywords": [
+          "Inventory out-of-stock",
+          "Pharmacy retail",
+          "Supply chain",
+          "Active pharmaceutical ingredients",
+          "Inventory visibility"
+        ],
+        "pages": 18,
+        "bytes": 24304,
+        "file": "/estudos/arquivos/cbfc3b580c66/dinn-impacto-de-transicoes-tributarias-na-ruptura-do-varejo-en.pdf",
+        "cover": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/capa-en.webp",
+        "sample": [
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-en-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-en-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-en-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-en-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-en-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "es": {
+        "title": "Impacto de las transiciones tributarias en la rotura de stock del retail farmacéutico",
+        "subtitle": "Análisis de la correlación entre las fluctuaciones macroeconómicas y la falta de visibilidad del stock en el punto de venta de 2021 a 2026",
+        "abstract": [
+          "Se investiga el impacto de las oscilaciones tributarias y regulatorias en el desabastecimiento del retail farmacéutico brasileño y la influencia de la ausencia de visibilidad integrada de stock en tiempo real sobre este riesgo de rotura de stock. A través de una revisión sistemática y el análisis de datos públicos de fuentes del sector entre 2021 y 2026, se confrontan datos de disponibilidad con características estructurales del mercado nacional, como el control de precios por la Câmara de Regulação do Mercado de Medicamentos y la dependencia externa de materia prima. Los resultados muestran una elevación en la tasa de rotura de stock del retail farmacéutico del 6,76% en 2021 al 11,17% en 2025, aunque la serie histórica presente inconsistencias metodológicas. Adicionalmente, se constata que la industria nacional posee una dependencia media del 72,6% en la importación de insumos farmacéuticos activos en 2026, lo que amplía la sensibilidad a choques cambiarios y logísticos. Se concluye que no existen datos científicos que comprueben una relación directa de causa y efecto entre las transiciones fiscales y las tasas de rotura de stock en el punto de venta, y que la falta de comunicación de datos de stock en tiempo real entre fabricantes y minoristas retrasa las respuestas a crisis logísticas, lo que indica la necesidad de un monitoreo físico directo de la rotación y la disponibilidad para mitigar pérdidas."
+        ],
+        "keywords": [
+          "Rotura de stock",
+          "Retail farmacéutico",
+          "Cadena de suministro",
+          "Insumos farmacéuticos activos",
+          "Visibilidad de stock"
+        ],
+        "pages": 18,
+        "bytes": 25331,
+        "file": "/estudos/arquivos/cbfc3b580c66/dinn-impacto-de-transicoes-tributarias-na-ruptura-do-varejo-es.pdf",
+        "cover": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/capa-es.webp",
+        "sample": [
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-es-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-es-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-es-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-es-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/impacto-de-transicoes-tributarias-na-ruptura-do-varejo/amostra-es-5.webp",
+            "page": 9
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pq_2026-W49_mx2ovi9z",
+    "slug": "estoque-integrado-e-compras-estrategicas-no-varejo",
+    "token": "f904c00911f2",
+    "hidden": false,
+    "gradient": "verde-noite",
+    "publishedAt": "2026-12-02",
+    "reviewer": "Renan Cavalheiro",
+    "langs": {
+      "pt": {
+        "title": "Estoque integrado e compras estrategicas no varejo farmaceutico",
+        "subtitle": "Como a falta de visibilidade do sell-out por ponto de venda compromete o planejamento de compras e a disponibilidade de produtos",
+        "abstract": [
+          "Analisa o impacto da integracao de dados de sell-in, sell-out e estoque por ponto de venda na precisao do planejamento de compras e na reducao de rupturas no varejo farmaceutico do Brasil, com breves comparativos com os mercados da Espanha e dos Estados Unidos. O metodo consistiu em revisao bibliografica e levantamento documental com busca independente em fontes publicas de dados de mercado do periodo de 2020 a 2025, realizando a validacao e o cruzamento dos achados. Os resultados revelam que a ruptura consolidada no varejo farmaceutico brasileiro oscilou entre 10,81% em 2024 e 11,17% em 2025, apesar de a acuracia declarada nos estoques atingir 97,39% em 2025. Constatou-se que a industria fabricante perde diretamente a venda em 31% dos casos de ruptura na gondola e que os medicamentos vencidos sao a maior causa de quebra operacional, gerando perdas estimadas em R$ 1,4 bilhão ao ano no pais em 2025. Os dados internacionais de desabastecimento na Espanha mostram que problemas afetaram 3,5% do total nacional de apresentacoes em 2025, mas esses modelos integrados nao se aplicam diretamente ao Brasil devido a pulverizacao e ao saldo negativo de abertura de farmacias independentes. Conclui-se que a integracao de dados e o monitoramento granular de giro por loja sao essenciais para mitigar gargalos logisticos e perdas financeiras no cenario nacional."
+        ],
+        "keywords": [
+          "Varejo farmaceutico",
+          "Ruptura de estoque",
+          "Integracao de dados",
+          "Planejamento de compras",
+          "Cadeia de suprimentos"
+        ],
+        "pages": 21,
+        "bytes": 32911,
+        "file": "/estudos/arquivos/f904c00911f2/dinn-estoque-integrado-e-compras-estrategicas-no-varejo-pt.pdf",
+        "cover": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/capa-pt.webp",
+        "sample": [
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-pt-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-pt-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-pt-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-pt-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-pt-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "en": {
+        "title": "Integrated Inventory and Strategic Purchasing in Pharmacy Retail",
+        "subtitle": "How the lack of visibility of sell-out by point of sale (POS) compromises purchasing planning and product availability",
+        "abstract": [
+          "This study analyzes the impact of integrating sell-in, sell-out, and inventory data per point of sale (POS) on the accuracy of purchasing planning and the reduction of out-of-stock events in Brazilian pharmacy retail, with brief comparisons to the Spanish and United States markets. The methodology consisted of a literature review and documentary survey based on independent searches in public market data sources from 2020 to 2025, validating and cross-referencing the findings. The results reveal that consolidated out-of-stock rates in Brazilian pharmacy retail fluctuated between 10.81% in 2024 and 11.17% in 2025, even though declared inventory accuracy reached 97.39% in 2025. It was found that the manufacturing pharmaceutical industry directly loses sales in 31% of shelf out-of-stock cases, and expired drugs are the leading cause of operational shrinkage, generating estimated losses of R$ 1.4 billion per year in the country in 2025. International drug shortage data in Spain show that issues affected 3.5% of the national total of presentations in 2025, but these integrated models do not apply directly to Brazil due to fragmentation and the negative balance of independent pharmacy openings. In conclusion, data integration and granular sell-through monitoring per store are essential to mitigate logistical bottlenecks and financial losses in the national scenario."
+        ],
+        "keywords": [
+          "Pharmacy retail",
+          "Out-of-stock",
+          "Data integration",
+          "Purchasing planning",
+          "Supply chain"
+        ],
+        "pages": 21,
+        "bytes": 32349,
+        "file": "/estudos/arquivos/f904c00911f2/dinn-estoque-integrado-e-compras-estrategicas-no-varejo-en.pdf",
+        "cover": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/capa-en.webp",
+        "sample": [
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-en-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-en-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-en-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-en-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-en-5.webp",
+            "page": 9
+          }
+        ]
+      },
+      "es": {
+        "title": "Stock integrado y compras estratégicas en el retail farmacéutico",
+        "subtitle": "Cómo la falta de visibilidad del sell-out por punto de venta (PDV) compromete la planificación de compras y la disponibilidad de productos",
+        "abstract": [
+          "Analiza el impacto de la integración de datos de sell-in, sell-out y stock por punto de venta (PDV) en la precisión de la planificación de compras y en la reducción de roturas de stock en el retail farmacéutico de Brasil, con breves comparaciones con los mercados de España y de los Estados Unidos. El método consistió en una revisión bibliográfica y un estudio documental con búsqueda independiente en fuentes públicas de datos de mercado del periodo de 2020 a 2025, realizando la validación y el cruce de los hallazgos. Los resultados revelan que la rotura de stock consolidada en el retail farmacéutico brasileño osciló entre el 10,81% en 2024 y el 11,17% en 2025, a pesar de que la exactitud declarada en los stocks alcanzó el 97,39% en 2025. Se constató que la industria farmacéutica fabricante pierde directamente la venta en el 31% de los casos de rotura de stock en la góndola y que los medicamentos caducados son la mayor causa de merma operacional, generando pérdidas estimadas en R$ 1,4 mil millones al año en el país en 2025. Los datos internacionales de desabastecimiento en España muestran que los problemas afectaron al 3,5% del total nacional de presentaciones en 2025, pero estos modelos integrados no se aplican directamente a Brasil debido a la pulverización y al saldo negativo de apertura de farmacias independientes. Se concluye que la integración de datos y el seguimiento granular de la rotación por tienda son esenciales para mitigar los cuellos de botella logísticos y las pérdidas financieras en el escenario nacional."
+        ],
+        "keywords": [
+          "Retail farmacéutico",
+          "Rotura de stock",
+          "Integración de datos",
+          "Planificación de compras",
+          "Cadena de suministro"
+        ],
+        "pages": 21,
+        "bytes": 33747,
+        "file": "/estudos/arquivos/f904c00911f2/dinn-estoque-integrado-e-compras-estrategicas-no-varejo-es.pdf",
+        "cover": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/capa-es.webp",
+        "sample": [
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-es-1.webp",
+            "page": 1
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-es-2.webp",
+            "page": 4
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-es-3.webp",
+            "page": 7
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-es-4.webp",
+            "page": 8
+          },
+          {
+            "src": "/estudos/estoque-integrado-e-compras-estrategicas-no-varejo/amostra-es-5.webp",
+            "page": 9
           }
         ]
       }
