@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-14T12:00:00.000Z",
+  "version": 2,
+  "slides": [
+    {
+      "_key": "s01",
+      "kind": "capa",
+      "title": "Ruptura nas farmácias: o que os dados mostram em 2026",
+      "body": "Fixture de teste. A análise cruza disponibilidade, giro e preço em cinco regiões."
+    },
+    {
+      "_key": "s02",
+      "kind": "sumario",
+      "title": "O que você vai ler",
+      "body": "- Os números principais\n- Como a ruptura evolui\n- O que muda para quem decide\n- Em que fontes a análise se apoia"
+    },
+    {
+      "_key": "s03",
+      "kind": "indicadores",
+      "title": "A ruptura caiu em três de cada quatro regiões",
+      "body": "**Leitura.** Quatro números resumem o ano. A queda é maior no Sudeste.\n\n**Conclusão.** A reposição melhorou onde a cobertura já era alta.",
+      "visual": "{\"itens\":[{\"valor\":\"8,4%\",\"rotulo\":\"Ruptura média das farmácias\",\"nota\":\"Era 11,2% em 2025\",\"destaque\":true},{\"valor\":\"3 em 4\",\"rotulo\":\"Regiões com queda\",\"nota\":\"Quatro de cinco regiões\"},{\"valor\":\"19 dias\",\"rotulo\":\"Cobertura média de estoque\"},{\"valor\":\"+2,1 p.p.\",\"rotulo\":\"Ganho de disponibilidade\",\"nota\":\"Sobre 2025\"}],\"periodo\":\"jan a out de 2026\",\"fonte\":\"Fixture de teste\",\"natureza\":\"observado\"}"
+    },
+    {
+      "_key": "s04",
+      "kind": "grafico",
+      "title": "O Sudeste lidera a queda da ruptura",
+      "body": "**Leitura.** O Sudeste caiu mais que as outras regiões. O Norte quase não mudou.\n\n**Conclusão.** Priorize a reposição no Norte e no Nordeste.",
+      "visual": "{\"periodo\":\"jan a out de 2026\",\"base\":\"mesmo período de 2025\",\"fonte\":\"Fixture de teste, sem dado real\",\"natureza\":\"observado\",\"tipo\":\"barras\",\"unidade\":\"p.p.\",\"itens\":[{\"nome\":\"Sudeste\",\"valor\":4.1,\"destaque\":true},{\"nome\":\"Sul\",\"valor\":3.2},{\"nome\":\"Centro-Oeste\",\"valor\":2.6},{\"nome\":\"Nordeste\",\"valor\":1.4},{\"nome\":\"Norte\",\"valor\":0.4}]}"
+    },
+    {
+      "_key": "s05",
+      "kind": "grafico",
+      "title": "A ruptura cai desde abril, mas o genérico oscila",
+      "body": "**Leitura.** A linha roxa mostra o mercado. A laranja tracejada mostra os genéricos.\n\n**Conclusão.** O genérico pede revisão semanal de pedido.",
+      "visual": "{\"periodo\":\"mar a out de 2026\",\"base\":\"média móvel de 4 semanas\",\"fonte\":\"Fixture de teste, sem dado real\",\"natureza\":\"estimado\",\"tipo\":\"linha\",\"unidade\":\"%\",\"eixo\":[\"Mar\",\"Abr\",\"Mai\",\"Jun\",\"Jul\",\"Ago\",\"Set\",\"Out\"],\"series\":[{\"nome\":\"Mercado total\",\"valores\":[11.4,11.1,10.2,9.6,9.1,8.9,8.6,8.4]},{\"nome\":\"Genéricos\",\"valores\":[12.8,12.9,11.8,11.9,10.4,10.9,9.7,9.9],\"tracejada\":true}]}"
+    },
+    {
+      "_key": "s06",
+      "kind": "grafico",
+      "title": "Cinco de cada dez faltas vêm da distribuição",
+      "body": "**Leitura.** A distribuição pesa mais que a loja e o fabricante.\n\n**Conclusão.** Comece o diagnóstico pelo centro de distribuição.",
+      "visual": "{\"periodo\":\"jan a out de 2026\",\"base\":\"total de rupturas confirmadas\",\"fonte\":\"Fixture de teste, sem dado real\",\"natureza\":\"observado\",\"tipo\":\"rosca\",\"unidade\":\"%\",\"itens\":[{\"nome\":\"Distribuição\",\"valor\":48},{\"nome\":\"Loja\",\"valor\":27},{\"nome\":\"Fabricante\",\"valor\":17},{\"nome\":\"Outras causas\",\"valor\":8}],\"total\":{\"valor\":\"48%\",\"rotulo\":\"na distribuição\"}}"
+    },
+    {
+      "_key": "s07",
+      "kind": "grafico",
+      "title": "A disponibilidade subiu 2,1 pontos em um ano",
+      "body": "**Leitura.** A mesma escala vale para os dois anos. A barra de 2026 é maior.\n\n**Conclusão.** O ganho vale a pena, mas ainda deixa 8 em cada 100 prateleiras vazias.",
+      "visual": "{\"periodo\":\"jan a out de 2026\",\"base\":\"mesmo período de 2025\",\"fonte\":\"Fixture de teste, sem dado real\",\"natureza\":\"observado\",\"tipo\":\"antes_depois\",\"unidade\":\"%\",\"antes\":{\"rotulo\":\"Out de 2025\",\"valor\":89.5},\"depois\":{\"rotulo\":\"Out de 2026\",\"valor\":91.6},\"diferenca\":\"+2,1 p.p.\"}"
+    },
+    {
+      "_key": "s08",
+      "kind": "comparacao",
+      "title": "O que as fontes mostram e o que muda na decisão",
+      "body": "**Leitura.** À esquerda está o dado. À direita está a decisão que ele muda.\n\n**Conclusão.** Decida pelo recorte regional, não pela média nacional.",
+      "visual": "{\"colunas\":[{\"titulo\":\"O que as fontes mostram\",\"itens\":[\"A ruptura média caiu para 8,4%.\",\"O Norte quase não mudou.\",\"A distribuição causa quase metade das faltas.\"]},{\"titulo\":\"O que muda na decisão\",\"itens\":[\"Olhe a região, não a média do país.\",\"Reforce o pedido no Norte.\",\"Revise o centro de distribuição antes da loja.\"]}]}"
+    },
+    {
+      "_key": "s09",
+      "kind": "leitura",
+      "title": "Como ler o resultado",
+      "body": "**Leitura.** Cada sinal pede uma ação diferente.\n\n**Conclusão.** Aja primeiro no sinal vermelho do mapa de rupturas.",
+      "visual": "{\"linhas\":[{\"sinal\":\"Ruptura acima de 12%\",\"significa\":\"A loja perde venda toda semana.\",\"acao\":\"Reponha em até 3 dias.\"},{\"sinal\":\"Cobertura abaixo de 7 dias\",\"significa\":\"O estoque acaba antes do próximo pedido.\",\"acao\":\"Antecipe o pedido.\"},{\"sinal\":\"Giro caindo por 3 semanas\",\"significa\":\"A demanda mudou ou o preço subiu.\",\"acao\":\"Revise preço e mix.\"},{\"sinal\":\"Estoque parado perto de ruptura\",\"significa\":\"A mercadoria existe, mas está no lugar errado.\",\"acao\":\"Transfira entre lojas.\"}]}"
+    },
+    {
+      "_key": "s10",
+      "kind": "passos",
+      "title": "Três passos para agir nas próximas duas semanas",
+      "body": "**Primeiro**, escolha o recorte. **Depois**, leia o sinal. **Por fim**, aja na loja.",
+      "visual": "{\"itens\":[{\"titulo\":\"Escolha o recorte\",\"texto\":\"Pegue as cinco regiões e ordene pela ruptura.\"},{\"titulo\":\"Leia o sinal\",\"texto\":\"Compare cobertura, giro e preço com a média da carteira.\"},{\"titulo\":\"Aja na loja\",\"texto\":\"Reponha primeiro os produtos com ruptura acima de 12%.\"}]}"
+    },
+    {
+      "_key": "s11",
+      "kind": "secao",
+      "title": "Por que isso importa",
+      "body": "A falta de produto custa venda e confiança do paciente. O dado ajuda a agir antes."
+    },
+    {
+      "_key": "s12",
+      "kind": "citacao",
+      "title": "O que a análise diz",
+      "body": "Quem decide pela média nacional erra a região que mais precisa."
+    },
+    {
+      "_key": "s13",
+      "kind": "conclusao",
+      "title": "O que decidir agora",
+      "body": "**Decisão.** Reforçar a reposição no Norte e no Nordeste.\n\n**Indicador.** Ruptura média por região, toda semana.\n\n**Limite.** O recorte cobre 10 meses e cinco regiões."
+    },
+    {
+      "_key": "s14",
+      "kind": "fontes",
+      "title": "Em que a análise se apoia",
+      "body": "Base de 128 fatos conferidos em 24 fontes, de jan a out de 2026.\n\n- ANVISA, 2026: Boletim de abastecimento\n- IQVIA, 2026: Painel do varejo farmacêutico",
+      "visual": "{\"itens\":[{\"chamada\":\"ANVISA, 2026\",\"titulo\":\"Boletim de abastecimento de medicamentos\"},{\"chamada\":\"IQVIA, 2026\",\"titulo\":\"Painel do varejo farmacêutico\"},{\"chamada\":\"ABRAFARMA, 2026\",\"titulo\":\"Relatório semestral das redes\"},{\"chamada\":\"IBGE, 2025\",\"titulo\":\"Pesquisa de serviços de saúde\"}],\"fatos\":128,\"fontes\":24,\"periodo\":\"jan a out de 2026\"}"
+    },
+    {
+      "_key": "s15",
+      "kind": "fechamento",
+      "title": "Veja onde a ruptura atinge o seu produto",
+      "body": "A Dinn mostra, por região e por farmácia, onde agir primeiro. Fale com a gente."
+    }
+  ]
+}

@@ -985,7 +985,30 @@ export const ptBR = {
     downloadPdf: "Baixar PDF",
     downloadPptx: "Baixar PPTX",
     fullscreen: "Tela cheia",
-    exitFullscreen: "Sair da tela cheia"
+    exitFullscreen: "Sair da tela cheia",
+    visual: {
+      source: "Fonte",
+      period: "Período",
+      base: "Base",
+      observed: "Observado",
+      estimated: "Estimado",
+      before: "Antes",
+      after: "Depois",
+      difference: "Diferença",
+      viewTable: "Ver tabela",
+      viewChart: "Ver gráfico",
+      itemCol: "Item",
+      valueCol: "Valor",
+      signal: "Sinal",
+      meaning: "O que significa",
+      action: "O que fazer",
+      verifiedFacts: "Fatos conferidos",
+      sources: "Fontes",
+      sourcesList: "Fontes consultadas",
+      step: "Passo {n}",
+      chart: "Gráfico",
+      contactCta: "Fale com a Dinn"
+    }
   },
   studies: {
     name: "Relatórios e estudos de mercado",

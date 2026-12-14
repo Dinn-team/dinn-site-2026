@@ -985,7 +985,30 @@ export const enUS = {
     downloadPdf: "Download PDF",
     downloadPptx: "Download PPTX",
     fullscreen: "Full screen",
-    exitFullscreen: "Exit full screen"
+    exitFullscreen: "Exit full screen",
+    visual: {
+      source: "Source",
+      period: "Period",
+      base: "Base",
+      observed: "Observed",
+      estimated: "Estimated",
+      before: "Before",
+      after: "After",
+      difference: "Difference",
+      viewTable: "View table",
+      viewChart: "View chart",
+      itemCol: "Item",
+      valueCol: "Value",
+      signal: "Signal",
+      meaning: "What it means",
+      action: "What to do",
+      verifiedFacts: "Checked facts",
+      sources: "Sources",
+      sourcesList: "Sources used",
+      step: "Step {n}",
+      chart: "Chart",
+      contactCta: "Talk to Dinn"
+    }
   },
   studies: {
     name: "Market reports and studies",

@@ -1,11 +1,14 @@
 // PDF de uma apresentação: uma página 16:9 por slide, com as fontes da marca.
 // Gerado no build por /apresentacoes/<slug>.pdf (ver src/pages/**/[slug].pdf.ts).
 
-import { PDFDocument, PDFString, rgb, type PDFFont, type PDFImage, type PDFPage } from 'pdf-lib';
+import { PDFDocument, PDFString, type PDFFont, type PDFImage, type PDFPage } from 'pdf-lib';
 import fontkit from '@pdf-lib/fontkit';
 import type { DeckSlide, PresentationPost } from '@/lib/presentations';
 import { articlePath, type Lang } from '@/i18n/routes';
 import { presentationLabels } from '@/lib/presentations';
+import { contactUrl } from '@/lib/links';
+import { HTML_LANG } from '@/i18n/routes';
+import { drawVisual, hex as paletteHex, PALETTE, rect, type Kit, type Region } from '@/lib/presentation-pdf-visuals';
 import {
   backgroundJpeg,
   COLOR,
@@ -24,10 +27,7 @@ const K = 0.75; // pixel lógico (1280×720) para ponto do PDF (960×540)
 const PAGE_W = SLIDE.w * K;
 const PAGE_H = SLIDE.h * K;
 
-const hex = (value: string) => {
-  const n = parseInt(value, 16);
-  return rgb(((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255);
-};
+const hex = paletteHex;
 
 interface Fonts {
   inter: PDFFont;
@@ -97,7 +97,9 @@ export async function buildPresentationPdf(post: PresentationPost, lang: Lang, s
   };
 
   const articleUrl = new URL(articlePath(lang, post.slug.current), site).href;
+  const contactHref = new URL(contactUrl(`apresentacao-${post.slug.current}`), site).href;
   const total = post.slides.length;
+  const locale = HTML_LANG[lang];
 
   // Cada imagem é embutida uma vez, mesmo que várias páginas a usem.
   const images = new Map<Buffer, PDFImage>();
@@ -226,6 +228,15 @@ export async function buildPresentationPdf(post: PresentationPost, lang: Lang, s
     }
   }
 
+  const kitFor = (page: PDFPage): Kit => ({
+    page,
+    pageH: PAGE_H,
+    fonts,
+    locale,
+    labels: presentationLabels(lang).visual,
+    paras: (paras, box, style) => drawParas(page, paras, box, style),
+  });
+
   // ---- Um slide por página ----
   async function drawSlide(slide: DeckSlide, index: number) {
     const page = doc.addPage([PAGE_W, PAGE_H]);
@@ -265,17 +276,99 @@ export async function buildPresentationPdf(post: PresentationPost, lang: Lang, s
         await footer(page, index, 'light');
         break;
       }
-      default: {
-        page.drawImage(await jpg(await stripJpeg(post.gradient)), { x: 0, y: 0, width: 14 * K, height: PAGE_H });
+      case 'fechamento': {
+        page.drawImage(await jpg(await backgroundJpeg(post.gradient, 0.4)), { x: 0, y: 0, width: PAGE_W, height: PAGE_H });
+        drawParas(page, [{ runs: [{ text: slide.title }] }], { x: PAD, y: 100, w: 900, h: 290 }, {
+          font: 'display', size: 60, minSize: 34, lineHeight: 1.05, color: COLOR.white, valign: 'bottom',
+        });
+        drawParas(page, paras, { x: PAD, y: 410, w: 760, h: 100 }, {
+          font: 'inter', size: 24, minSize: 16, lineHeight: 1.4, color: COLOR.white, gap: 10,
+        });
+        // Um botão roxo com texto branco, que leva ao formulário de contato.
+        const label = presentationLabels(lang).visual.contactCta;
+        const size = 20;
+        const w = fonts.interBold.widthOfTextAtSize(label, size) + 72;
+        const h = 58;
+        const top = 530;
+        rect(kitFor(page), PAD, top, w, h, { color: PALETTE.primary, radius: h / 2 });
+        page.drawText(label, { x: (PAD + 36) * K, y: PAGE_H - (top + h / 2 + size * 0.35) * K, size: size * K, font: fonts.interBold, color: hex(COLOR.white) });
+        const link = doc.context.obj({
+          Type: 'Annot',
+          Subtype: 'Link',
+          Rect: [PAD * K, PAGE_H - (top + h) * K, (PAD + w) * K, PAGE_H - top * K],
+          Border: [0, 0, 0],
+          A: { Type: 'Action', S: 'URI', URI: PDFString.of(contactHref) },
+        });
+        page.node.addAnnot(doc.context.register(link));
+        await footer(page, index, 'light');
+        break;
+      }
+      case 'conclusao': {
+        page.drawRectangle({ x: 0, y: 0, width: PAGE_W, height: PAGE_H, color: hex(PALETTE.card) });
+        page.drawRectangle({ x: 0, y: 0, width: 14 * K, height: PAGE_H, color: hex(PALETTE.primary) });
         drawParas(page, [{ runs: [{ text: slide.title }] }], { x: PAD, y: 170, w: 420, h: 300 }, {
           font: 'display', size: 52, minSize: 30, lineHeight: 1.08, color: COLOR.text,
         });
         drawParas(page, paras, { x: 560, y: 176, w: 648, h: 430 }, {
-          font: 'inter', size: 24, minSize: 13, lineHeight: 1.5, color: COLOR.body, gap: 14,
+          font: 'inter', size: 26, minSize: 14, lineHeight: 1.45, color: COLOR.text, gap: 18,
         });
         await footer(page, index, 'dark');
+        break;
+      }
+      case 'indicadores':
+      case 'grafico':
+      case 'comparacao':
+      case 'passos':
+      case 'leitura':
+      case 'fontes': {
+        if (slide.visual) {
+          await drawDataSlide(page, slide, paras, index);
+          break;
+        }
+        await drawPlainSlide(page, slide, paras, index);
+        break;
+      }
+      default: {
+        await drawPlainSlide(page, slide, paras, index);
       }
     }
+  }
+
+  /** Slide de texto com a faixa do degradê na borda (seção, e dado sem visual). */
+  async function drawPlainSlide(page: PDFPage, slide: DeckSlide, paras: Para[], index: number) {
+    page.drawImage(await jpg(await stripJpeg(post.gradient)), { x: 0, y: 0, width: 14 * K, height: PAGE_H });
+    drawParas(page, [{ runs: [{ text: slide.title }] }], { x: PAD, y: 170, w: 420, h: 300 }, {
+      font: 'display', size: 52, minSize: 30, lineHeight: 1.08, color: COLOR.text,
+    });
+    drawParas(page, paras, { x: 560, y: 176, w: 648, h: 430 }, {
+      font: 'inter', size: 24, minSize: 13, lineHeight: 1.5, color: COLOR.body, gap: 14,
+    });
+    await footer(page, index, 'dark');
+  }
+
+  /** Slide de dado: título e texto à esquerda, o visual à direita, fundo claro. */
+  async function drawDataSlide(page: PDFPage, slide: DeckSlide, paras: Para[], index: number) {
+    const visual = slide.visual!;
+    if (slide.kind === 'fontes') {
+      page.drawRectangle({ x: 0, y: 0, width: PAGE_W, height: PAGE_H, color: hex(PALETTE.card) });
+    }
+    // Leitura e comparação dão mais largura ao visual (mesma proporção da página).
+    const wide = slide.kind === 'leitura' || slide.kind === 'comparacao';
+    const leftW = wide ? 380 : 470;
+    const rightX = PAD + leftW + 52;
+    drawParas(page, [{ runs: [{ text: slide.title }] }], { x: PAD, y: 96, w: leftW, h: 200 }, {
+      font: 'display', size: 40, minSize: 26, lineHeight: 1.1, color: COLOR.text, valign: 'bottom',
+    });
+    drawParas(page, paras, { x: PAD, y: 316, w: leftW, h: 290 }, {
+      font: 'inter', size: 21, minSize: 12, lineHeight: 1.45, color: COLOR.body, gap: 12,
+    });
+    const region: Region = { x: rightX, y: 100, w: SLIDE.w - PAD - rightX, h: 500 };
+    const kit = kitFor(page);
+    if (slide.visual?.kind === 'indicadores') {
+      kit.featuredBg = await jpg(await backgroundJpeg('roxo-noite', 0.38));
+    }
+    drawVisual(kit, visual, region);
+    await footer(page, index, 'dark');
   }
 
   for (let i = 0; i < post.slides.length; i++) await drawSlide(post.slides[i], i);

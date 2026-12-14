@@ -110,15 +110,21 @@ export type LineChartProps = {
   digits?: number;
   locale: string;
   on: boolean;
+  /** Formata cada valor (dica, resumo e eixo). Sem ela, vale `número + unit`. */
+  format?: (value: number) => string;
+  /** Sem a barra de cabeçalho (período, resumo e "Tabela"). Quem usa traz o seu. */
+  bare?: boolean;
+  /** Altura do desenho (unidades do viewBox). Padrão 230. */
+  height?: number;
 };
 
-export function LineChart({ title, labels, series, unit = '', digits = 0, locale, on }: LineChartProps) {
+export function LineChart({ title, labels, series, unit = '', digits = 0, locale, on, format, bare = false, height = 230 }: LineChartProps) {
   const uid = useId().replace(/:/g, '');
   const wrap = useRef<HTMLDivElement>(null);
   const [idx, setIdx] = useState<number | null>(null);
   const [table, setTable] = useState(false);
   const tx = textFor(locale);
-  const W = 640, H = 230, m = { l: 40, r: 18, t: 30, b: 12 };
+  const W = 640, H = height, m = { l: 40, r: 18, t: 30, b: 12 };
   const full = fillLabels(labels, locale).map((l) => l.replace('*', ''));
   const span = spanDays(labels);
   const n = series[0].values.length;
@@ -129,7 +135,7 @@ export function LineChart({ title, labels, series, unit = '', digits = 0, locale
   const X = (i: number) => m.l + 6 + (n === 1 ? 0 : (i / (n - 1)) * (W - m.l - m.r - 12));
   const Y = (v: number) => m.t + (1 - v / top) * (H - m.t - m.b);
   const pts = series.map((s) => s.values.map((v, i) => [X(i), Y(v)] as [number, number]));
-  const f = (v: number) => `${fmt(v, digits, locale)}${unit}`;
+  const f = format ?? ((v: number) => `${fmt(v, digits, locale)}${unit}`);
   const ticks = [0, top / 2, top];
 
   const lead = series[0];
@@ -162,12 +168,14 @@ export function LineChart({ title, labels, series, unit = '', digits = 0, locale
 
   return (
     <div className="ch">
-      <div className="ch-bar">
-        <p className="ch-range">{span === null ? `${full[0]} – ${full[last]}` : tx.days(span)}</p>
-        <p className="ch-sr">{summary}</p>
-        <button type="button" className="ch-toggle" aria-pressed={table} onClick={() => setTable((v) => !v)}>{table ? tx.chart : tx.table}</button>
-      </div>
-      {table ? (
+      {!bare && (
+        <div className="ch-bar">
+          <p className="ch-range">{span === null ? `${full[0]} – ${full[last]}` : tx.days(span)}</p>
+          <p className="ch-sr">{summary}</p>
+          <button type="button" className="ch-toggle" aria-pressed={table} onClick={() => setTable((v) => !v)}>{table ? tx.chart : tx.table}</button>
+        </div>
+      )}
+      {table && !bare ? (
         <div className="ch-table-wrap">
           <table className="ch-table">
             <thead><tr><th>{tx.col}</th>{series.map((s) => <th key={s.name}>{s.name}</th>)}</tr></thead>
@@ -197,7 +205,7 @@ export function LineChart({ title, labels, series, unit = '', digits = 0, locale
             {ticks.map((t) => (
               <g key={t}>
                 <line className="ch-grid" x1={m.l} x2={W - m.r} y1={Y(t)} y2={Y(t)} />
-                <text className="ch-t" x={m.l - 10} y={Y(t) + 4} textAnchor="end">{fmt(t, 0, locale)}{unit}</text>
+                <text className="ch-t" x={m.l - 10} y={Y(t) + 4} textAnchor="end">{format ? format(t) : `${fmt(t, 0, locale)}${unit}`}</text>
               </g>
             ))}
             {/* só a série em foco (a primeira) recebe preenchimento */}

@@ -1,0 +1,15 @@
+---
+// Só em desenvolvimento: abre o fixture da apresentação versão 2 sem Sanity.
+// Em produção `devPaths()` devolve lista vazia, então a página não entra no build
+// nem no sitemap.
+import PresentationPage from '@/components/blog/PresentationPage.astro';
+import { fixturePost, devPaths } from '@/lib/__fixtures__/deck-v2-post';
+
+export function getStaticPaths() {
+  return devPaths();
+}
+
+const post = fixturePost();
+---
+
+<PresentationPage post={post} lang="pt" others={[]} />
