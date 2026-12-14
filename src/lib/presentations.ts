@@ -1,7 +1,8 @@
 // Apresentações (decks de slides gerados dos artigos do blog).
 //
 // Cada artigo (documento `post` do Sanity) pode ter o campo `presentation`:
-//   { generatedAt, slides: [{ _key, kind, title, body }] }
+//   { generatedAt, version, slides: [{ _key, kind, title, body, visual? }] }
+// `visual` (versão 2) é uma string com JSON; ver presentation-visual.ts.
 // A apresentação usa o MESMO slug do artigo, no idioma dele. Só existe quando
 // há pelo menos 2 slides.
 //
@@ -21,6 +22,9 @@ import { es419 } from '@/i18n/locales/es';
 import { cleanPostText } from '@/lib/blog-clean';
 import { LANGS, presentationPath, presentationsPath, type Lang } from '@/i18n/routes';
 import type { BlogPostData } from '@/lib/blog';
+import { isVisualKind, parseVisual, type SlideVisual } from '@/lib/presentation-visual';
+
+export type { SlideVisual } from '@/lib/presentation-visual';
 
 type PresentationText = typeof ptBR.presentations;
 
@@ -37,8 +41,36 @@ export function presentationLabels(lang: Lang): PresentationText {
 /** Menor número de slides para a apresentação existir. */
 export const MIN_SLIDES = 2;
 
-export type SlideKind = 'capa' | 'sumario' | 'secao' | 'citacao';
-const KINDS: SlideKind[] = ['capa', 'sumario', 'secao', 'citacao'];
+export type SlideKind =
+  | 'capa'
+  | 'sumario'
+  | 'secao'
+  | 'citacao'
+  | 'indicadores'
+  | 'grafico'
+  | 'comparacao'
+  | 'passos'
+  | 'leitura'
+  | 'conclusao'
+  | 'fontes'
+  | 'fechamento';
+const KINDS: SlideKind[] = [
+  'capa',
+  'sumario',
+  'secao',
+  'citacao',
+  'indicadores',
+  'grafico',
+  'comparacao',
+  'passos',
+  'leitura',
+  'conclusao',
+  'fontes',
+  'fechamento',
+];
+
+/** Slides de dado: duas colunas, texto à esquerda e o visual à direita. */
+export const DATA_KINDS: readonly SlideKind[] = ['indicadores', 'grafico', 'comparacao', 'passos', 'leitura', 'fontes'];
 
 /** Slide como o Sanity entrega. Todos os campos podem faltar. */
 export interface RawSlide {
@@ -46,10 +78,13 @@ export interface RawSlide {
   kind?: string;
   title?: string;
   body?: string;
+  /** String com JSON (versão 2). Pode faltar ou vir inválida: o `body` basta. */
+  visual?: string;
 }
 
 export interface PresentationData {
   generatedAt?: string;
+  version?: number;
   slides?: RawSlide[];
 }
 
@@ -69,6 +104,8 @@ export interface DeckSlide {
   kind: SlideKind;
   title: string;
   blocks: SlideBlock[];
+  /** Dados do desenho do slide. Só existe quando o `visual` chegou válido. */
+  visual?: SlideVisual;
 }
 
 const LIST_MARKER = /^\s{0,3}[-*•]\s+(.*)$/;
@@ -156,7 +193,11 @@ export function deckSlides(presentation?: PresentationData | null): DeckSlide[] 
     if (!title) return;
     const kind = KINDS.includes(slide.kind as SlideKind) ? (slide.kind as SlideKind) : 'secao';
     const body = typeof slide.body === 'string' ? cleanBody(slide.body) : '';
-    slides.push({ key: slide._key || `slide-${index + 1}`, kind, title, blocks: parseSlideBody(body) });
+    const deck: DeckSlide = { key: slide._key || `slide-${index + 1}`, kind, title, blocks: parseSlideBody(body) };
+    // `visual` inválido some em silêncio: o slide mostra só o texto (o `body` basta).
+    const visual = isVisualKind(kind) ? parseVisual(kind, slide.visual, cleanPostText) : null;
+    if (visual) deck.visual = visual;
+    slides.push(deck);
   });
   return slides;
 }

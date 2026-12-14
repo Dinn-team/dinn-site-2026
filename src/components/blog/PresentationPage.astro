@@ -96,6 +96,10 @@ const deckLabels = {
   goTo: labels.goTo,
   fullscreen: labels.fullscreen,
   exitFullscreen: labels.exitFullscreen,
+  visual: labels.visual,
+  locale: HTML_LANG[lang],
+  // O formulário de contato só existe em /contato, para os três idiomas.
+  contactHref: contactUrl(`apresentacao-${slug}`),
 };
 
 const gradient = gradientSrc(post.gradient);

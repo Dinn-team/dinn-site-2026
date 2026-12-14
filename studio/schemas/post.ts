@@ -196,6 +196,13 @@ export default defineType({
                     type: 'datetime',
                 }),
                 defineField({
+                    name: 'version',
+                    title: 'Versão do formato',
+                    type: 'number',
+                    description: 'Gerado pelo Orion. 2 = slides com dados e gráficos.',
+                    readOnly: true,
+                }),
+                defineField({
                     name: 'slides',
                     title: 'Slides',
                     type: 'array',
@@ -215,6 +222,14 @@ export default defineType({
                                             { title: 'Sumário', value: 'sumario' },
                                             { title: 'Seção', value: 'secao' },
                                             { title: 'Citação', value: 'citacao' },
+                                            { title: 'Indicadores', value: 'indicadores' },
+                                            { title: 'Gráfico', value: 'grafico' },
+                                            { title: 'Comparação', value: 'comparacao' },
+                                            { title: 'Passos', value: 'passos' },
+                                            { title: 'Leitura', value: 'leitura' },
+                                            { title: 'Conclusão', value: 'conclusao' },
+                                            { title: 'Fontes', value: 'fontes' },
+                                            { title: 'Fechamento', value: 'fechamento' },
                                         ],
                                         layout: 'radio',
                                     },
@@ -234,6 +249,14 @@ export default defineType({
                                     rows: 6,
                                     description:
                                         'Markdown simples: parágrafos separados por linha em branco, itens de lista com "- " e **negrito**. Na citação, a frase sem aspas. Sem HTML, link nem imagem.',
+                                }),
+                                defineField({
+                                    name: 'visual',
+                                    title: 'Dados do visual',
+                                    type: 'text',
+                                    rows: 4,
+                                    description:
+                                        'Gerado pelo Orion, não edite à mão. JSON com os números do gráfico, dos indicadores ou da tabela. Se estiver inválido, o site mostra só o texto.',
                                 }),
                             ],
                             preview: {

@@ -9,6 +9,9 @@ import pptxgen from 'pptxgenjs';
 import type { DeckSlide, PresentationPost } from '@/lib/presentations';
 import { articlePath, type Lang } from '@/i18n/routes';
 import { presentationLabels } from '@/lib/presentations';
+import { contactUrl } from '@/lib/links';
+import { HTML_LANG } from '@/i18n/routes';
+import { drawVisual, PALETTE, type PptxKit } from '@/lib/presentation-pptx-visuals';
 import {
   backgroundJpeg,
   COLOR,
@@ -66,6 +69,7 @@ export async function buildPresentationPptx(post: PresentationPost, lang: Lang, 
   pptx.company = 'Dinn';
 
   const articleUrl = new URL(articlePath(lang, post.slug.current), site).href;
+  const contactHref = new URL(contactUrl(`apresentacao-${post.slug.current}`), site).href;
   const total = post.slides.length;
 
   const [logoLight, logoDark] = await Promise.all([logoPng('light'), logoPng('dark')]);
@@ -80,8 +84,9 @@ export async function buildPresentationPptx(post: PresentationPost, lang: Lang, 
       valign?: 'top' | 'middle' | 'bottom';
       lineHeight?: number;
       gap?: number;
-      align?: 'left' | 'right';
+      align?: 'left' | 'right' | 'center';
       link?: string;
+      bold?: boolean;
     },
   ) {
     slide.addText(content, {
@@ -98,6 +103,7 @@ export async function buildPresentationPptx(post: PresentationPost, lang: Lang, 
       lineSpacingMultiple: o.lineHeight ?? 1.15,
       paraSpaceAfter: o.gap ? Math.round(o.gap * PT) : 0,
       fit: 'shrink',
+      ...(o.bold ? { bold: true } : {}),
       ...(o.link ? { hyperlink: { url: o.link } } : {}),
     });
   }
@@ -127,6 +133,15 @@ export async function buildPresentationPptx(post: PresentationPost, lang: Lang, 
     );
   }
 
+  /** Slide de texto com a faixa do degradê na borda (seção, e dado sem visual). */
+  async function plainSlide(slide: pptxgen.Slide, _deckSlide: DeckSlide, title: TextRun[], paras: Para[], index: number) {
+    slide.background = { color: COLOR.white };
+    slide.addImage({ data: asData('jpeg', await stripJpeg(post.gradient)), x: 0, y: 0, w: 14 * IN, h: SLIDE.h * IN });
+    text(slide, title, { x: PAD, y: 170, w: 420, h: 300 }, { size: 50, color: COLOR.text, lineHeight: 1.0 });
+    text(slide, runs(paras, COLOR.body), { x: 560, y: 176, w: 648, h: 430 }, { size: 24, color: COLOR.body, lineHeight: 1.25, gap: 12 });
+    footer(slide, index, 'dark');
+  }
+
   async function addSlide(deckSlide: DeckSlide, index: number) {
     const slide = pptx.addSlide();
     const paras = slideParagraphs(deckSlide.blocks);
@@ -151,12 +166,64 @@ export async function buildPresentationPptx(post: PresentationPost, lang: Lang, 
         text(slide, runs(quoteParagraphs(deckSlide.blocks), COLOR.white), { x: 100, y: 180, w: 1080, h: 430 }, { size: 44, color: COLOR.white, lineHeight: 1.1, gap: 14 });
         footer(slide, index, 'light');
         break;
-      default:
-        slide.background = { color: COLOR.white };
-        slide.addImage({ data: asData('jpeg', await stripJpeg(post.gradient)), x: 0, y: 0, w: 14 * IN, h: SLIDE.h * IN });
+      case 'fechamento': {
+        slide.background = { data: asData('jpeg', await backgroundJpeg(post.gradient, 0.4)) };
+        text(slide, title, { x: PAD, y: 100, w: 900, h: 290 }, { size: 58, color: COLOR.white, valign: 'bottom', lineHeight: 1.0 });
+        text(slide, runs(paras, COLOR.white), { x: PAD, y: 410, w: 760, h: 100 }, { size: 24, color: COLOR.white, lineHeight: 1.2, gap: 10 });
+        // Um botão roxo com texto branco, que leva ao formulário de contato.
+        const label = presentationLabels(lang).visual.contactCta;
+        slide.addText(label, {
+          x: PAD * IN,
+          y: 530 * IN,
+          w: 300 * IN,
+          h: 58 * IN,
+          shape: pptx.ShapeType.roundRect,
+          rectRadius: 29 * IN,
+          fill: { color: PALETTE.primary },
+          line: { type: 'none' },
+          color: COLOR.white,
+          fontFace: FONT,
+          fontSize: Math.round(20 * PT),
+          bold: true,
+          align: 'center',
+          valign: 'middle',
+          margin: 0,
+          hyperlink: { url: contactHref },
+        });
+        footer(slide, index, 'light');
+        break;
+      }
+      case 'conclusao':
+        slide.background = { color: PALETTE.card };
+        slide.addShape(pptx.ShapeType.rect, { x: 0, y: 0, w: 14 * IN, h: SLIDE.h * IN, fill: { color: PALETTE.primary }, line: { type: 'none' } });
         text(slide, title, { x: PAD, y: 170, w: 420, h: 300 }, { size: 50, color: COLOR.text, lineHeight: 1.0 });
-        text(slide, runs(paras, COLOR.body), { x: 560, y: 176, w: 648, h: 430 }, { size: 24, color: COLOR.body, lineHeight: 1.25, gap: 12 });
+        text(slide, runs(paras, COLOR.text), { x: 560, y: 176, w: 648, h: 430 }, { size: 25, color: COLOR.text, lineHeight: 1.25, gap: 16 });
         footer(slide, index, 'dark');
+        break;
+      case 'indicadores':
+      case 'grafico':
+      case 'comparacao':
+      case 'passos':
+      case 'leitura':
+      case 'fontes': {
+        if (!deckSlide.visual) {
+          await plainSlide(slide, deckSlide, title, paras, index);
+          break;
+        }
+        // Slide de dado: título e texto à esquerda, o visual à direita, fundo claro.
+        slide.background = { color: deckSlide.kind === 'fontes' ? PALETTE.card : COLOR.white };
+        const wide = deckSlide.kind === 'leitura' || deckSlide.kind === 'comparacao';
+        const leftW = wide ? 380 : 470;
+        const rightX = PAD + leftW + 52;
+        text(slide, title, { x: PAD, y: 96, w: leftW, h: 200 }, { size: 38, color: COLOR.text, valign: 'bottom', lineHeight: 1.0 });
+        text(slide, runs(paras, COLOR.body), { x: PAD, y: 316, w: leftW, h: 290 }, { size: 20, color: COLOR.body, lineHeight: 1.2, gap: 10 });
+        const kit: PptxKit = { pptx, slide, text: (content, b, o) => text(slide, content, b, o), labels: presentationLabels(lang).visual, locale: HTML_LANG[lang] };
+        drawVisual(kit, deckSlide.visual, { x: rightX, y: 100, w: SLIDE.w - PAD - rightX, h: 500 });
+        footer(slide, index, 'dark');
+        break;
+      }
+      default:
+        await plainSlide(slide, deckSlide, title, paras, index);
     }
   }
 

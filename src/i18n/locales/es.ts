@@ -985,7 +985,30 @@ export const es419 = {
     downloadPdf: "Descargar PDF",
     downloadPptx: "Descargar PPTX",
     fullscreen: "Pantalla completa",
-    exitFullscreen: "Salir de pantalla completa"
+    exitFullscreen: "Salir de pantalla completa",
+    visual: {
+      source: "Fuente",
+      period: "Período",
+      base: "Base",
+      observed: "Observado",
+      estimated: "Estimado",
+      before: "Antes",
+      after: "Después",
+      difference: "Diferencia",
+      viewTable: "Ver tabla",
+      viewChart: "Ver gráfico",
+      itemCol: "Elemento",
+      valueCol: "Valor",
+      signal: "Señal",
+      meaning: "Qué significa",
+      action: "Qué hacer",
+      verifiedFacts: "Hechos verificados",
+      sources: "Fuentes",
+      sourcesList: "Fuentes consultadas",
+      step: "Paso {n}",
+      chart: "Gráfico",
+      contactCta: "Habla con Dinn"
+    }
   },
   studies: {
     name: "Informes y estudios de mercado",

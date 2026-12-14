@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Maximize2, Minimize2 } from 'lucide-react';
-import type { DeckSlide, Inline, SlideBlock } from '@/lib/presentations';
+import { DATA_KINDS, type DeckSlide, type Inline, type SlideBlock } from '@/lib/presentations';
+import { SlideVisualView, type VisualLabels } from '@/components/blog/PresentationVisuals';
 
 // Carrossel da apresentação (ilha React).
 //
@@ -20,6 +21,12 @@ export interface DeckLabels {
   goTo: string; // "Ir para o slide {n}"
   fullscreen: string;
   exitFullscreen: string;
+  /** Rótulos dos slides de dado (gráfico, tabela, rodapé de fonte). */
+  visual: VisualLabels;
+  /** Idioma dos números (`pt-BR`, `en`, `es-419`). */
+  locale: string;
+  /** Destino do botão do slide de fechamento (formulário de contato). */
+  contactHref: string;
 }
 
 interface Props {
@@ -71,6 +78,7 @@ function SlideView({
   hidden,
   labels,
   gradient,
+  locale,
 }: {
   slide: DeckSlide;
   index: number;
@@ -78,34 +86,58 @@ function SlideView({
   hidden: boolean;
   labels: DeckLabels;
   gradient: string;
+  locale: string;
 }) {
-  const dark = slide.kind === 'capa' || slide.kind === 'citacao';
+  const dark = slide.kind === 'capa' || slide.kind === 'citacao' || slide.kind === 'fechamento';
   const image = slide.kind === 'sumario' ? SUMMARY_GRADIENT : gradient;
   // O título da capa repete o h1 da página; os demais são h2.
   const Title = slide.kind === 'capa' ? 'p' : 'h2';
+  const data = DATA_KINDS.includes(slide.kind);
+  const title = <Title className="pr-slide-title">{slide.title}</Title>;
+  const body =
+    slide.blocks.length > 0 &&
+    (slide.kind === 'citacao' ? (
+      <blockquote className="pr-slide-body">
+        <Blocks blocks={slide.blocks} />
+      </blockquote>
+    ) : (
+      <div className="pr-slide-body">
+        <Blocks blocks={slide.blocks} />
+      </div>
+    ));
   return (
     <section
       id={`slide-${index + 1}`}
-      className={`pr-slide is-${slide.kind}`}
+      className={`pr-slide is-${slide.kind}${data ? ' is-data' : ''}`}
       style={{ '--pr-g': `url(${image})` } as React.CSSProperties}
       aria-roledescription="slide"
       aria-label={fill(labels.slideOf, { n: index + 1, total })}
       aria-hidden={hidden ? true : undefined}
       inert={hidden ? true : undefined}
     >
-      <div className="pr-slide-in">
-        <Title className="pr-slide-title">{slide.title}</Title>
-        {slide.blocks.length > 0 &&
-          (slide.kind === 'citacao' ? (
-            <blockquote className="pr-slide-body">
-              <Blocks blocks={slide.blocks} />
-            </blockquote>
-          ) : (
-            <div className="pr-slide-body">
-              <Blocks blocks={slide.blocks} />
-            </div>
-          ))}
-      </div>
+      {data && slide.visual ? (
+        // Slide de dado com visual válido: texto à esquerda, visual à direita.
+        // O texto fica no HTML de qualquer jeito (o `body` sempre basta sozinho).
+        <div className="pr-slide-in is-split">
+          <div className="pr-copy">
+            {title}
+            {body}
+          </div>
+          <div className="pr-viz">
+            <SlideVisualView visual={slide.visual} locale={locale} labels={labels.visual} />
+          </div>
+        </div>
+      ) : (
+        <div className="pr-slide-in">
+          {title}
+          {body}
+          {slide.kind === 'fechamento' && (
+            <a className="btn btn-primary pr-cta" href={labels.contactHref}>
+              {labels.visual.contactCta}
+            </a>
+          )}
+        </div>
+      )}
       <div className="pr-slide-foot" aria-hidden="true">
         <img
           className="pr-slide-logo"
@@ -276,6 +308,7 @@ export default function PresentationDeck({ slides, labels, gradient }: Props) {
                 hidden={ready && i !== current}
                 labels={labels}
                 gradient={gradient}
+                locale={labels.locale}
               />
             </div>
           ))}
