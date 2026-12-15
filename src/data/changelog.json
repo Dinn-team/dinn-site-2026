@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11",
-  "reviewedUntil": "2026-12-09",
+  "updatedAt": "2026-12-15",
+  "reviewedUntil": "2026-12-14",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -2199,6 +2199,11 @@
       "repo": "dinn-site-2026",
       "pr": 33,
       "date": "2026-12-08"
+    },
+    {
+      "repo": "dinn-manager-app",
+      "pr": 305,
+      "date": "2026-12-14"
     }
   ]
 }
