@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-16",
-  "reviewedUntil": "2026-12-15",
+  "reviewedUntil": "2026-12-16",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -2365,6 +2365,145 @@
         "repo": "dinn-manager-app",
         "pr": 318
       }
+    },
+    {
+      "id": "dinn-manager-app-339-1-melhoria-na-exibicao-de-avisos-no-mapa-d",
+      "date": "2026-12-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Melhoria na exibição de avisos no mapa da conversa",
+        "en": "Improved status display on the chat map",
+        "es": "Mejora en la visualización de avisos en el mapa del chat"
+      },
+      "summary": {
+        "pt": "Ajustamos a visualização das mensagens no mapa para evitar textos sobrepostos durante o carregamento. As informações sobre os pontos encontrados agora aparecem em uma única etiqueta organizada.",
+        "en": "We refined the map notifications to prevent overlapping text while loading. Details about discovered locations now appear in a single, well-organized label.",
+        "es": "Ajustamos los mensajes en el mapa para evitar textos superpuestos durante la carga. La información sobre los puntos encontrados ahora aparece en una sola etiqueta organizada."
+      },
+      "highlights": {
+        "pt": [
+          "Fim de textos sobrepostos no mapa",
+          "Acompanhamento do carregamento mais claro",
+          "Mensagens adaptadas ao que você pesquisou"
+        ],
+        "en": [
+          "No more overlapping text on the map",
+          "Clearer status while loading information",
+          "Messages tailored to your search"
+        ],
+        "es": [
+          "Sin textos superpuestos en el mapa",
+          "Seguimiento más claro durante la carga",
+          "Mensajes adaptados a tu búsqueda"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 339
+      }
+    },
+    {
+      "id": "dinn-manager-app-346-1-correcao-na-opcao-de-trocar-de-empresa-n",
+      "date": "2026-12-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Correção na opção de trocar de empresa no menu",
+        "en": "Fix for the switch company menu option",
+        "es": "Corrección en la opción de cambiar de empresa en el menú"
+      },
+      "summary": {
+        "pt": "Corrigimos um problema que ocultava a opção de alternar entre empresas no menu da plataforma. Agora, usuários com acesso a mais de uma organização podem alternar entre elas normalmente.",
+        "en": "We fixed an issue that hid the option to switch between companies in the platform menu. Users with access to multiple organizations can now switch between them normally.",
+        "es": "Corregimos un problema que ocultaba la opción de alternar entre empresas en el menú de la plataforma. Ahora, los usuarios con acceso a más de una organización pueden alternar entre ellas normalmente."
+      },
+      "highlights": {
+        "pt": [
+          "Acesso restaurado ao menu de troca de empresa"
+        ],
+        "en": [
+          "Restored access to the switch company menu"
+        ],
+        "es": [
+          "Acceso restablecido al menú de cambio de empresa"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 346
+      }
+    },
+    {
+      "id": "dinn-manager-app-337-1-consultas-de-buscas-por-bairro-no-chat-d",
+      "date": "2026-12-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Consultas de buscas por bairro no chat do Território",
+        "en": "Neighborhood search insights in Territory chat",
+        "es": "Consultas de búsquedas por barrio en el chat de Territorio"
+      },
+      "summary": {
+        "pt": "Agora você pode perguntar ao assistente de chat sobre a demanda de buscas em bairros, bricks ou raios selecionados. As respostas informam o período e o nível de cobertura para dar mais clareza às análises.",
+        "en": "You can now ask the chat assistant about search demand across neighborhoods, bricks, or custom radiuses. Responses include the analyzed period and coverage level to bring more clarity to your analysis.",
+        "es": "Ahora puede consultar al asistente de chat sobre la demanda de búsquedas en barrios, bricks o radios específicos. Las respuestas informan el período y el nivel de cobertura para aportar mayor claridad a sus análisis."
+      },
+      "highlights": {
+        "pt": [
+          "Dados de buscas por localidade disponíveis diretamente na conversa",
+          "Estimativas adaptadas para bairros, bricks e áreas de raio"
+        ],
+        "en": [
+          "Search demand data by location directly in chat conversations",
+          "Tailored estimates for neighborhoods, bricks, and custom radiuses"
+        ],
+        "es": [
+          "Datos de búsquedas por ubicación directamente en la conversación",
+          "Estimaciones adaptadas para barrios, bricks y áreas por radio"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 337
+      }
+    },
+    {
+      "id": "dinn-manager-app-342-1-mais-clareza-nos-indicadores-territoriai",
+      "date": "2026-12-16",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Mais clareza nos indicadores territoriais do chat",
+        "en": "Clearer territory indicators in chat",
+        "es": "Mayor claridad en los indicadores territoriales del chat"
+      },
+      "summary": {
+        "pt": "As consultas sobre territórios no chat agora trazem explicações mais detalhadas sobre as métricas exibidas. Ficou mais fácil entender a base de farmácias analisada e a abrangência regional dos dados de procura e Temperatura.",
+        "en": "Territory queries in chat now provide more detailed explanations for displayed metrics. It is now easier to understand the analyzed pharmacy sample and the regional scope of demand and Temperature data.",
+        "es": "Las consultas sobre territorios en el chat ahora ofrecen explicaciones más detalladas sobre las métricas mostradas. Ahora es más fácil entender la muestra de farmacias analizada y el alcance regional de los datos de demanda y Temperatura."
+      },
+      "highlights": {
+        "pt": [
+          "Exibição do total de farmácias consideradas na análise",
+          "Identificação clara da abrangência dos dados de procura",
+          "Explicação da Temperatura como um retrato atual da cidade"
+        ],
+        "en": [
+          "Display of the total number of pharmacies included in the analysis",
+          "Clear identification of the scope for demand data",
+          "Explanation of Temperature as a current city snapshot"
+        ],
+        "es": [
+          "Visualización del total de farmacias consideradas en el análisis",
+          "Identificación clara del alcance de los datos de demanda",
+          "Explicación de la Temperatura como una foto actual de la ciudad"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 342
+      }
     }
   ],
   "ignored": [
@@ -2417,6 +2556,16 @@
       "repo": "dinn-manager-app",
       "pr": 305,
       "date": "2026-12-14"
+    },
+    {
+      "repo": "dinn-manager-app",
+      "pr": 343,
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "dinn-manager-app",
+      "pr": 352,
+      "date": "2026-12-16"
     }
   ]
 }
