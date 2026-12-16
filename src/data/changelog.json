@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15",
-  "reviewedUntil": "2026-12-14",
+  "updatedAt": "2026-12-16",
+  "reviewedUntil": "2026-12-15",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -2151,6 +2151,219 @@
       "source": {
         "repo": "dinn-manager-app",
         "pr": 303
+      }
+    },
+    {
+      "id": "dinn-manager-app-308-1-nova-visualizacao-da-ficha-do-estabeleci",
+      "date": "2026-12-15",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Nova visualização da ficha do estabelecimento no mapa",
+        "en": "New establishment details view on the map",
+        "es": "Nueva vista de la ficha del establecimiento en el mapa"
+      },
+      "summary": {
+        "pt": "Ao explorar o território no computador, os detalhes de farmácias e centros de distribuição agora abrem no painel lateral direito. O assistente continua visível e acompanha automaticamente o local selecionado.",
+        "en": "When exploring your territory on desktop, store and distribution center details now open in the right side panel. The assistant stays visible and automatically recognizes the selected location.",
+        "es": "Al explorar el territorio en la computadora, los detalles de farmacias y centros de distribución ahora se abren en el panel derecho. El asistente permanece visible y reconoce automáticamente el lugar seleccionado."
+      },
+      "highlights": {
+        "pt": [
+          "Ficha do ponto de venda no painel lateral direito",
+          "Navegação integrada com o assistente"
+        ],
+        "en": [
+          "Establishment details in the right side panel",
+          "Seamless integration with the assistant"
+        ],
+        "es": [
+          "Ficha del punto de venta en el panel derecho",
+          "Navegación integrada con el asistente"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 308
+      }
+    },
+    {
+      "id": "dinn-manager-app-311-1-novo-cartao-de-interesse-de-busca-no-cha",
+      "date": "2026-12-15",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo cartão de interesse de busca no chat",
+        "en": "New consumer search interest card in chat",
+        "es": "Nueva tarjeta de interés de búsqueda en el chat"
+      },
+      "summary": {
+        "pt": "As respostas sobre buscas do consumidor no chat agora contam com um cartão visual dedicado. Acompanhe com mais clareza o histórico de interesse, projeções e sinais de demanda de produtos e categorias.",
+        "en": "Chat responses regarding consumer searches now feature a dedicated visual card. Easily track search interest history, projections, and demand signals for products and categories.",
+        "es": "Las respuestas sobre búsquedas del consumidor en el chat ahora incluyen una tarjeta visual dedicada. Siga con mayor claridad el historial de interés, proyecciones y señales de demanda de productos y categorías."
+      },
+      "highlights": {
+        "pt": [
+          "Histórico mensal e projeção de interesse",
+          "Indicadores de tendência de alta, queda ou estabilidade",
+          "Nível de confiança e fontes das estimativas"
+        ],
+        "en": [
+          "Monthly search history and interest projections",
+          "Trend indicators for growth, decline, or stability",
+          "Confidence level and sources for estimations"
+        ],
+        "es": [
+          "Historial mensual y proyección de interés",
+          "Indicadores de tendencia de alza, caída o estabilidad",
+          "Nivel de confianza y fuentes de las estimaciones"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 311
+      }
+    },
+    {
+      "id": "dinn-manager-app-313-1-melhoria-visual-no-grafico-de-previsao-d",
+      "date": "2026-12-15",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Melhoria visual no gráfico de previsão de buscas",
+        "en": "Visual update to the search forecast chart",
+        "es": "Mejora visual en el gráfico de pronóstico de búsquedas"
+      },
+      "summary": {
+        "pt": "Atualizamos as cores do gráfico de buscas para tornar a visualização mais clara e padronizada. Agora, as projeções futuras contam com uma diferenciação visual mais nítida em relação aos dados já medidos.",
+        "en": "We updated the search chart colors to make visualization clearer and more standardized. Future projections now have a clearer visual distinction from measured data.",
+        "es": "Actualizamos los colores del gráfico de búsquedas para que la visualización sea más clara y estandarizada. Ahora, las proyecciones futuras tienen una diferenciación visual más nítida respecto a los datos medidos."
+      },
+      "highlights": {
+        "pt": [
+          "Nova cor lilás tracejada para indicar previsões de buscas",
+          "Melhor distinção visual entre valores medidos e projeções"
+        ],
+        "en": [
+          "New dashed lilac styling to indicate search forecasts",
+          "Clearer visual distinction between measured values and projections"
+        ],
+        "es": [
+          "Nuevo estilo lila discontinuo para señalar los pronósticos de búsqueda",
+          "Mayor diferenciación visual entre valores medidos y proyecciones"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 313
+      }
+    },
+    {
+      "id": "dinn-manager-app-317-1-novo-ranking-em-barras-e-comparacao-de-s",
+      "date": "2026-12-15",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo ranking em barras e comparação de séries",
+        "en": "New bar ranking and series comparison",
+        "es": "Nuevo ranking en barras y comparación de series"
+      },
+      "summary": {
+        "pt": "Agora você conta com visualização em barras para analisar rankings e uma ferramenta para acompanhar a evolução de diferentes séries de dados lado a lado. Essas novidades facilitam a leitura do desempenho e a identificação de tendências comerciais.",
+        "en": "You can now use bar charts to analyze rankings and a dedicated tool to track the evolution of different data series side by side. These updates make it easier to read performance and identify commercial trends.",
+        "es": "Ahora cuenta con visualización en barras para analizar rankings y una herramienta para seguir la evolución de diferentes series de datos lado a lado. Estas novedades facilitan la lectura del desempeño y la identificación de tendencias comerciales."
+      },
+      "highlights": {
+        "pt": [
+          "Nova visualização de rankings em gráficos de barras",
+          "Comparação direta entre diferentes séries de dados"
+        ],
+        "en": [
+          "New ranking visualization with bar charts",
+          "Direct comparison across different data series"
+        ],
+        "es": [
+          "Nueva visualización de rankings en gráficos de barras",
+          "Comparación directa entre diferentes series de datos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 317
+      }
+    },
+    {
+      "id": "dinn-manager-app-318-1-graficos-visuais-nas-respostas-do-assist",
+      "date": "2026-12-15",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Gráficos visuais nas respostas do assistente",
+        "en": "Visual charts in assistant conversations",
+        "es": "Gráficos visuales en las respuestas del asistente"
+      },
+      "summary": {
+        "pt": "O assistente agora apresenta análises com gráficos diretamente na conversa, adaptando a visualização ao tipo de dado solicitado. É possível alternar para a visualização em tabela para conferir os números detalhados.",
+        "en": "The assistant now displays visual charts directly in chat responses, selecting the best visualization for each analysis. You can also switch to a table view to inspect the detailed figures.",
+        "es": "El asistente ahora muestra gráficos visuales directamente en la conversación, adaptando el formato al análisis solicitado. También puede cambiar a la vista de tabla para revisar las cifras en detalle."
+      },
+      "highlights": {
+        "pt": [
+          "Formatos variados como linhas, barras, roscas e rankings",
+          "Botão para alternar entre gráfico e tabela de dados",
+          "Destaque visual para médias, picos e projeções"
+        ],
+        "en": [
+          "Multiple formats including lines, bars, donuts, and rankings",
+          "Button to toggle between chart and data table",
+          "Visual highlights for averages, peaks, and forecasts"
+        ],
+        "es": [
+          "Formatos variados como líneas, barras, anillos y rankings",
+          "Botón para alternar entre gráfico y tabla de datos",
+          "Destacados visuales para promedios, picos y proyecciones"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 318
+      }
+    },
+    {
+      "id": "dinn-manager-app-318-2-visao-diaria-na-demanda-de-buscas",
+      "date": "2026-12-15",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Visão diária na demanda de buscas",
+        "en": "Daily view in search demand trends",
+        "es": "Vista diaria en la demanda de búsquedas"
+      },
+      "summary": {
+        "pt": "O cartão de buscas do consumidor agora traz a evolução diária dos últimos 90 dias para acompanhar variações de interesse. É possível alternar entre visões diárias, semanais e mensais, além de explorar termos de intenção de compra.",
+        "en": "The consumer search card now offers daily trends for the past 90 days to track shifts in demand. You can switch between daily, weekly, and monthly views, as well as review purchase intent searches.",
+        "es": "La tarjeta de búsquedas del consumidor ahora ofrece la evolución diaria de los últimos 90 días para seguir cambios de interés. Puede alternar entre vistas diarias, semanales y mensuales, además de consultar términos de intención de compra."
+      },
+      "highlights": {
+        "pt": [
+          "Acompanhamento diário e semanal dos últimos 90 dias",
+          "Comparações de 7 e 28 dias com identificação de picos",
+          "Lista de buscas relacionadas à intenção do consumidor"
+        ],
+        "en": [
+          "Daily and weekly tracking over the last 90 days",
+          "7 and 28-day comparisons with peak highlights",
+          "List of consumer intent search queries"
+        ],
+        "es": [
+          "Seguimiento diario y semanal de los últimos 90 días",
+          "Comparativas de 7 y 28 días con identificación de picos",
+          "Lista de búsquedas relacionadas con la intención de compra"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 318
       }
     }
   ],
