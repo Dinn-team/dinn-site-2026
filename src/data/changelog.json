@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16",
-  "reviewedUntil": "2026-12-16",
+  "updatedAt": "2026-12-21",
+  "reviewedUntil": "2026-12-19",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -2503,6 +2503,108 @@
       "source": {
         "repo": "dinn-manager-app",
         "pr": 342
+      }
+    },
+    {
+      "id": "dinn-manager-app-360-1-escolha-do-estilo-de-resposta-nos-insigh",
+      "date": "2026-12-19",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Escolha do estilo de resposta nos Insights",
+        "en": "Response style selection in Insights",
+        "es": "Selección de estilo de respuesta en Insights"
+      },
+      "summary": {
+        "pt": "Agora você pode alternar entre respostas diretas, equilibradas ou analíticas diretamente no menu. Sua escolha fica salva automaticamente para as próximas consultas.",
+        "en": "You can now switch between direct, balanced, or analytical responses right from the menu. Your choice is automatically saved for future queries.",
+        "es": "Ahora puede alternar entre respuestas directas, equilibradas o analíticas directamente desde el menú. Su preferencia se guarda automáticamente para próximas consultas."
+      },
+      "highlights": {
+        "pt": [
+          "Estilos Direto, Equilibrado e Analítico",
+          "Preferência salva automaticamente"
+        ],
+        "en": [
+          "Direct, Balanced, and Analytical styles",
+          "Preference saved automatically"
+        ],
+        "es": [
+          "Estilos Directo, Equilibrado y Analítico",
+          "Preferencia guardada automáticamente"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 360
+      }
+    },
+    {
+      "id": "dinn-manager-app-360-2-mais-detalhes-na-consulta-de-estoque-por",
+      "date": "2026-12-19",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Mais detalhes na consulta de estoque por loja",
+        "en": "More details when checking store inventory",
+        "es": "Más detalles en la consulta de inventario por tienda"
+      },
+      "summary": {
+        "pt": "A exibição de estoque agora informa a origem e a data de atualização dos dados em cada loja. Ficou mais simples identificar faixas estimadas e saldos obtidos por consulta ao vivo.",
+        "en": "Store inventory results now display the data source and update date for each location. It is also clearer to tell estimated ranges apart from live query balances.",
+        "es": "La visualización de existencias ahora muestra el origen y la fecha de actualización de cada tienda. Resulta más sencillo identificar estimaciones y saldos obtenidos por consulta en vivo."
+      },
+      "highlights": {
+        "pt": [
+          "Data e fonte por loja",
+          "Distinção entre estimativas e consulta ao vivo"
+        ],
+        "en": [
+          "Date and source visible per store",
+          "Clear distinction between estimates and live query balances"
+        ],
+        "es": [
+          "Fecha y origen visibles por tienda",
+          "Distinción entre estimaciones y consulta en vivo"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 360
+      }
+    },
+    {
+      "id": "dinn-manager-app-360-3-definicao-de-area-de-atuacao-para-usuari",
+      "date": "2026-12-19",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Definição de área de atuação para usuários",
+        "en": "Coverage area assignment for users",
+        "es": "Asignación de área de cobertura para usuarios"
+      },
+      "summary": {
+        "pt": "Administradores agora podem indicar a área de atuação de cada membro da equipe no cadastro de usuários. O ajuste facilita a organização interna sem alterar as permissões de acesso.",
+        "en": "Administrators can now set each team member's coverage area directly in the user profile. This simplifies team organization without altering access permissions.",
+        "es": "Los administradores ahora pueden indicar el área de cobertura de cada miembro del equipo en el perfil de usuario. El ajuste facilita la organización interna sin modificar los permisos de acceso."
+      },
+      "highlights": {
+        "pt": [
+          "Definição direta no cadastro",
+          "Sem impacto nas permissões"
+        ],
+        "en": [
+          "Direct assignment in user profile",
+          "No impact on permissions"
+        ],
+        "es": [
+          "Definición directa en el perfil",
+          "Sin impacto en los permisos"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 360
       }
     }
   ],
