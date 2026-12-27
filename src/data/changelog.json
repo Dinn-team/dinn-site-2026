@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21",
-  "reviewedUntil": "2026-12-19",
+  "updatedAt": "2026-12-27",
+  "reviewedUntil": "2026-12-21",
   "note": "Camada de tratamento: cada item é a reescrita editorial de uma publicação em produção (branch main). 'status' controla a exibição: published aparece no site; draft fica oculto até revisão. 'source' é interno e nunca é exibido. 'reviewedUntil' marca até quando as publicações já foram avaliadas (tratadas ou descartadas por serem internas). Atualize com: node scripts/changelog-sync.mjs --write",
   "entries": [
     {
@@ -2605,6 +2605,77 @@
       "source": {
         "repo": "dinn-manager-app",
         "pr": 360
+      }
+    },
+    {
+      "id": "dinn-manager-app-362-1-novo-cartao-de-consulta-de-estoque-por-p",
+      "date": "2026-12-21",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Novo cartão de consulta de estoque por produto",
+        "en": "New stock lookup card per product",
+        "es": "Nueva tarjeta de consulta de stock por producto"
+      },
+      "summary": {
+        "pt": "A visualização de estoque individual agora traz as informações organizadas de forma mais clara e direta. Você confere o nome, código EAN e o status de disponibilidade por farmácia em um único lugar.",
+        "en": "The single-product stock view now organizes information more clearly and directly. Check the product name, EAN code, and availability status per pharmacy in one place.",
+        "es": "La vista de stock individual ahora organiza la información de forma más clara y directa. Consulte el nombre, código EAN y el estado de disponibilidad por farmacia en un solo lugar."
+      },
+      "highlights": {
+        "pt": [
+          "Nome e EAN do produto reunidos no cabeçalho",
+          "Confirmações de consulta ao vivo em destaque",
+          "Quantidade, data e situação detalhadas por farmácia"
+        ],
+        "en": [
+          "Product name and EAN code together in the header",
+          "Live query confirmations highlighted at the top",
+          "Detailed quantity, date, and status per pharmacy"
+        ],
+        "es": [
+          "Nombre y EAN del producto reunidos en el encabezado",
+          "Confirmaciones de consulta en vivo destacadas",
+          "Cantidad, fecha y estado detallados por farmacia"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 362
+      }
+    },
+    {
+      "id": "dinn-manager-app-363-1-exibicao-mais-clara-de-estoque-zerado",
+      "date": "2026-12-21",
+      "area": "platform",
+      "status": "published",
+      "title": {
+        "pt": "Exibição mais clara de estoque zerado",
+        "en": "Clearer display for out-of-stock items",
+        "es": "Visualización más clara del stock en cero"
+      },
+      "summary": {
+        "pt": "Ajustamos o indicador de estoque para exibir claramente zero unidades quando o produto estiver indisponível. Isso evita a exibição inadequada de quantidade mínima para itens sem estoque.",
+        "en": "We updated the stock indicator to clearly display zero units when an item is confirmed unavailable. This prevents minimum quantity symbols from appearing on out-of-stock products.",
+        "es": "Ajustamos el indicador de stock para mostrar claramente cero unidades cuando el producto no está disponible. Esto evita la visualización inadecuada de cantidades mínimas en artículos agotados."
+      },
+      "highlights": {
+        "pt": [
+          "Identificação mais precisa de itens sem estoque",
+          "Fim da exibição de quantidade mínima para estoque zero"
+        ],
+        "en": [
+          "More accurate identification of out-of-stock items",
+          "Removal of minimum quantity symbols for zero stock"
+        ],
+        "es": [
+          "Identificación más precisa de artículos sin stock",
+          "Eliminación de símbolos de cantidad mínima en stock cero"
+        ]
+      },
+      "source": {
+        "repo": "dinn-manager-app",
+        "pr": 363
       }
     }
   ],
